@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Du Fil A Recoudre · Couturière à Saint-Jacques-de-la-Lande</title>
+<meta name="description" content="Du Fil A Recoudre, Linda, couturière : retouches et créations sur mesure, allée George Sand, Saint-Jacques-de-la-Lande (près de Rennes).">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1E2740">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231E2740'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-style='italic' font-size='36' fill='%23F4EEE3' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../_commun/maquette.css">
+<style>
+/* Inspiration Awwwards (sans copie) : Meiko Tailor et The Tailor (ateliers de tailleur : grande typo éditoriale,
+   le geste du métier mis en scène, étapes numérotées), Galia Lahav House of Couture (robes de mariée : avis
+   présentés comme des citations, beaucoup d'air). Repris : titre serif italique géant, fil rouge qui se coud
+   à l'écran, parcours en 3 étapes pour le devis par photo.
+   Couleurs : le métier (encre et fil rouge) et la Bretagne (bleu marine, lin). */
+:root{--bg:#F4EEE3;--paper:#FFFBF4;--ink:#1E2740;--soft:#5D6377;--line:rgba(30,39,64,.13);--accent:#C8392B;--accent-ink:#FFFBF4;--accent-text:#B23022;--dark:#1E2740;--dark-ink:#F4EEE3;--f-display:"Instrument Serif",Georgia,serif;--f-body:Inter}
+.brand{font:italic 400 25px/1 "Instrument Serif"}
+.hero h1{font-family:"Instrument Serif";font-style:italic;font-weight:400;letter-spacing:-.02em;line-height:.92}
+.hero h1 em,.h2 em{color:var(--accent-text)}
+.h2{font-weight:400}
+.card h3,.box h3{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-size:27px}
+.num{font:500 12px/1 Inter;letter-spacing:.22em;color:var(--accent-text);display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.num:after{content:"";flex:1;max-width:120px;border-top:1.5px dashed currentColor;opacity:.6}
+.hero .wrap{display:grid;gap:30px;align-items:center}
+.hero .pill{margin-bottom:14px}
+.who{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:8px 14px;border-radius:999px;background:rgba(200,57,43,.09);color:var(--accent-text);font-size:14px;font-weight:500}
+.sig{position:relative;max-width:440px;width:100%;margin:0 auto;aspect-ratio:1}
+.sig svg{position:absolute;inset:0;width:100%;height:100%}
+.sig .thread{stroke-dasharray:1400;stroke-dashoffset:1400;animation:sew 3.6s .4s cubic-bezier(.5,.1,.3,1) forwards}
+@keyframes sew{to{stroke-dashoffset:0}}
+.sig .needle{animation:dip 2.4s ease-in-out infinite;transform-origin:300px 120px}
+@keyframes dip{50%{transform:translate(-6px,8px) rotate(-4deg)}}
+.sig .spool{animation:turn 9s linear infinite;transform-origin:120px 300px}
+@keyframes turn{to{transform:rotate(360deg)}}
+.tag{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:13px;box-shadow:0 18px 30px -22px rgba(30,39,64,.6);animation:float 6s ease-in-out infinite}
+.tag b{display:block;font:italic 400 30px/1 "Instrument Serif"}
+.tag.t1{right:0;bottom:6%}
+.tag.t2{left:0;top:6%;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-10px)}}
+/* couture qui défile */
+.seam{overflow:hidden;background:var(--ink);color:var(--dark-ink);padding:14px 0;border-block:1px solid rgba(0,0,0,.2)}
+.seam div{display:flex;gap:34px;width:max-content;animation:slide 34s linear infinite;font:italic 400 24px/1 "Instrument Serif";white-space:nowrap}
+.seam span:nth-child(even){color:var(--accent);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+.quote-big{font:italic 400 clamp(28px,4.6vw,48px)/1.12 "Instrument Serif";letter-spacing:-.01em;max-width:940px}
+.quote-big:before{content:"“";color:var(--accent-text)}
+.quote-big:after{content:"”";color:var(--accent-text)}
+.revs{display:grid;gap:18px;margin-top:34px}
+@media (min-width:860px){.revs{grid-template-columns:repeat(2,1fr)}}
+.steps{display:grid;gap:14px;margin:22px 0 6px;padding:0;counter-reset:s}
+.steps li{list-style:none;display:flex;gap:14px;align-items:flex-start;color:inherit;opacity:.92}
+.steps li:before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;border:1.5px dashed var(--accent);color:var(--accent);display:grid;place-items:center;font:italic 400 18px/1 "Instrument Serif"}
+.price{display:inline-flex;align-items:baseline;gap:8px;margin-top:10px;font-size:14px;opacity:.85}
+.price b{font:italic 400 34px/1 "Instrument Serif";color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.seam div,.sig .needle,.sig .spool,.tag{animation:none}.sig .thread{animation:none;stroke-dashoffset:0}}
+@media (min-width:980px){.hero .wrap{grid-template-columns:1.1fr .9fr}.hero{padding:54px 0 80px}}
+</style>
+</head>
+<body>
+
+<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour Du Fil A Recoudre par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
+
+<nav class="nav"><div class="wrap">
+  <a href="#" class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1E2740"/><text x="17" y="24.5" font-family="Georgia" font-style="italic" font-size="20" fill="#F4EEE3" text-anchor="middle">F</text></svg>Du Fil A Recoudre</a>
+  <div class="links"><a href="#prestations">Prestations</a><a href="#atelier">L’atelier</a><a href="#avis">Avis</a><a href="#contact">Contact</a></div>
+  <a class="btn sm" href="tel:+33695775074"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill rv" data-status><i></i><span>5,0 sur 5 · 143 avis Google</span></span>
+      <p class="kick rv">Couturière · Saint-Jacques-de-la-Lande · près de Rennes</p>
+      <h1 class="hl">Du fil <em>à recoudre</em></h1>
+      <p class="lead rv">Retouches soignées, du pantalon de costume à la robe de mariée créée de toutes pièces. Linda vous écoute, vous conseille, et rend exactement le vêtement que vous imaginiez.</p>
+      <div class="ctas rv">
+        <a class="btn" href="tel:+33695775074"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 95 77 50 74</a>
+        <a class="btn ghost" href="sms:+33695775074">Envoyer un SMS</a>
+      </div>
+      <span class="who rv"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Linda, votre couturière, allée George Sand</span>
+    </div>
+    <div class="sig rv" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <circle cx="200" cy="200" r="170" fill="#1E2740" opacity=".07"/>
+        <!-- tissu plié -->
+        <path d="M70 230c40-24 90-30 140-18s100 8 130-12v90c-30 20-80 24-130 12s-100-6-140 18z" fill="#1E2740"/>
+        <path d="M70 230c40-24 90-30 140-18s100 8 130-12" fill="none" stroke="#F4EEE3" stroke-width="1.5" stroke-dasharray="7 7" opacity=".55"/>
+        <path d="M70 320c40-24 90-30 140-18s100 8 130-12" fill="none" stroke="#F4EEE3" stroke-width="1.5" stroke-dasharray="7 7" opacity=".35"/>
+        <!-- fil rouge qui coud -->
+        <path class="thread" d="M120 300c10-60 40-110 80-120s50 40 20 60-60-10-40-50 80-60 120-60" fill="none" stroke="#C8392B" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- aiguille -->
+        <g class="needle"><path d="M300 120l52-64" stroke="#1E2740" stroke-width="5" stroke-linecap="round"/><ellipse cx="346" cy="63" rx="3" ry="8" transform="rotate(39 346 63)" fill="#F4EEE3"/></g>
+        <!-- bobine -->
+        <g class="spool"><rect x="92" y="272" width="56" height="10" rx="3" fill="#1E2740"/><rect x="92" y="318" width="56" height="10" rx="3" fill="#1E2740"/><rect x="100" y="282" width="40" height="36" fill="#C8392B"/><path d="M100 290h40M100 298h40M100 306h40M100 314h40" stroke="#8F2318" stroke-width="1.5"/></g>
+      </svg>
+      <div class="tag t1"><b>5,0 sur 5</b>143 avis Google</div>
+      <div class="tag t2"><b>Sur mesure</b>retouches et créations</div>
+    </div>
+  </div>
+</header>
+
+<div class="seam" aria-hidden="true"><div>
+  <span>Retouches</span><span>✂</span><span>Ourlets</span><span>✂</span><span>Robes de mariée</span><span>✂</span><span>Costumes</span><span>✂</span><span>Créations sur mesure</span><span>✂</span>
+  <span>Retouches</span><span>✂</span><span>Ourlets</span><span>✂</span><span>Robes de mariée</span><span>✂</span><span>Costumes</span><span>✂</span><span>Créations sur mesure</span><span>✂</span>
+</div></div>
+
+<section id="prestations">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">01 · PRESTATIONS</span><h2 class="h2">Du petit ourlet <em>à la robe unique</em></h2></div><p>Vos prestations et vos prix s’afficheront ici, clairement : vos clients savent combien coûte une retouche avant même d’appeler.</p></div>
+    <div class="grid c3">
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/></svg></div><h3>Retouches</h3><ul><li>Pantalon de costume<span class="p"><span class="todo">prix</span></span></li><li><span class="todo">ourlet</span><span class="p"><span class="todo">prix</span></span></li><li><span class="todo">fermeture éclair</span><span class="p"><span class="todo">prix</span></span></li></ul></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6l-1 4 4 14H6l4-14z"/><path d="M9.5 7h5"/></svg></div><h3>Mariage</h3><ul><li>Robe de mariée sur mesure<span class="p"><span class="todo">sur devis</span></span></li><li>Robes de demoiselle d’honneur et du cortège<span class="p"><span class="todo">sur devis</span></span></li><li>Retouche de costume de mariage<span class="p"><span class="todo">prix</span></span></li></ul></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20 18.5 5.5"/><circle cx="19.5" cy="4.5" r="1.5"/><path d="M4 20c3-1 4-4 7-4s3 3 6 2"/></svg></div><h3>Créations</h3><ul><li><span class="todo">votre création</span><span class="p"><span class="todo">sur devis</span></span></li><li><span class="todo">votre création</span><span class="p"><span class="todo">sur devis</span></span></li><li><span class="todo">autre</span><span class="p"><span class="todo">prix</span></span></li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="atelier" style="padding-top:0">
+  <div class="wrap split">
+    <div class="gal rv">
+      <div class="ph wide"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vos photos ici</b><small>votre atelier</small></div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Une robe</b><small>que vous avez créée</small></div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Avant / après</b><small>une retouche</small></div></div>
+    </div>
+    <div class="rv">
+      <span class="num">02 · L’ATELIER</span>
+      <h2 class="h2">Linda, <em>à l’écoute</em></h2>
+      <p style="color:var(--soft);margin-top:16px">« Professionnelle, disponible et toujours solaire » : c’est ce que vos clients disent de vous. Ici, quelques lignes sur votre parcours, votre atelier et ce que vous aimez coudre. <span class="todo">votre texte</span></p>
+      <p style="color:var(--soft);margin-top:12px">Les photos de vos créations prendront place à côté : une robe de mariée, une retouche avant / après, votre machine.</p>
+    </div>
+  </div>
+</section>
+
+<section id="avis" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">03 · AVIS</span><h2 class="h2">5,0 sur 5, <em>143 avis Google</em></h2></div></div>
+    <p class="quote-big rv">Linda a su me confectionner exactement la robe que je souhaitais, elle a su adapter, respecter chacun de mes souhaits et me conseiller de sorte à créer la robe parfaite.</p>
+    <p class="rv" style="color:var(--soft);margin-top:12px">Ludivine Roussel · Avis Google · septembre 2026</p>
+    <div class="revs">
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Linda est une excellente couturière, très professionnelle, disponible et toujours solaire ! ☀️ Son travail est soigné et réalisé rapidement. […] Je recommande son travail les yeux fermés !</q><small>Lilas Lamy · Avis Google · septembre 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Je suis allé faire retoucher un pantalon de costume chez Linda […]. Le travail de reprise était important, mais elle a su parfaitement comprendre ce que je souhaitais. […] Le rendu final est exactement ce que j’espérais.</q><small>Alain Boursault · Avis Google · juillet 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>J'ai fait appel à cette couturière pour mon costume de mariage. De très bon conseil, et des finitions parfaites. Une vraie professionnelle […]</q><small>françois Jarry · Avis Google · juillet 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Je recommande Linda sans hésitation. Je suis très satisfaite de son travail de retouche, qui est toujours réalisé avec soin et professionnalisme. En plus de cela, elle est très gentille et à l’écoute.</q><small>Hanène · Avis Google · juin 2026</small></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="opt rv">
+      <span class="rib">Option</span>
+      <div class="in2">
+        <div>
+          <p class="kick" style="color:var(--accent)">Devis par photo du vêtement</p>
+          <h2 class="h2">Une photo, <em style="color:var(--accent)">un prix, un rendez-vous</em></h2>
+          <ol class="steps">
+            <li>Votre client photographie son vêtement et dit ce qu’il veut changer.</li>
+            <li>Vous recevez la demande par SMS et répondez avec un prix quand vous avez une minute.</li>
+            <li>Il passe à l’atelier en sachant déjà combien ça coûte : moins d’appels en pleine couture.</li>
+          </ol>
+          <p class="price"><b>250 €</b>le site avec cette fonction, une seule fois</p>
+          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire. La page simple n’en a pas besoin.</p>
+        </div>
+        <form data-demo>
+          <label>C’est pour<div class="chips"><button class="on">Une retouche</button><button>Un ourlet</button><button>Une création</button><button>Un mariage</button></div></label>
+          <label>La photo du vêtement<input type="file" accept="image/*"></label>
+          <label>Ce que vous voulez changer<input type="text" placeholder="Raccourcir de 3 cm, reprendre la taille…"></label>
+          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
+          <button class="btn acc" type="submit">Recevoir mon devis</button>
+          <p class="ok">Demande envoyée (démonstration). Linda vous répond avec un prix.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">04 · CONTACT</span><h2 class="h2">Passer <em>à l’atelier</em></h2></div></div>
+    <div class="grid c3">
+      <div class="box rv">
+        <h3>Horaires</h3>
+        <p class="muted" style="margin-top:8px"><span class="todo">vos jours et heures</span></p>
+        <p style="color:var(--soft);font-size:14px;margin-top:12px">Avec vos horaires, la page affiche toute seule « ouvert maintenant » ou « fermé ».</p>
+        <h3 style="margin-top:28px">Paiement</h3>
+        <p class="muted"><span class="todo">espèces, carte…</span></p>
+      </div>
+      <div class="box rv">
+        <h3>Adresse</h3>
+        <p>Allée George Sand<br>35136 Saint-Jacques-de-la-Lande</p>
+        <p style="margin-top:18px"><a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=Du+Fil+A+Recoudre&query_place_id=ChIJ2awKLmPhDkgRp7MKf9ePPFc" target="_blank" rel="noopener">Itinéraire</a></p>
+        <h3 style="margin-top:28px">Téléphone</h3>
+        <p><a href="tel:+33695775074" style="font-size:20px">06 95 77 50 74</a></p>
+        <p style="margin-top:14px"><a class="btn sm" href="sms:+33695775074">Envoyer un SMS</a></p>
+      </div>
+      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Du+Fil+A+Recoudre,+All%C3%A9e+George+Sand,+35136+Saint-Jacques-de-la-Lande&z=15&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Du Fil A Recoudre · Saint-Jacques-de-la-Lande</span>
+  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+33695775074"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+  <a href="sms:+33695775074"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg>SMS</a>
+</div>
+
+<script src="../_commun/maquette.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
