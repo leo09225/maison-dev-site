@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Amandine Lafosse Couture · Couturière à Nancy</title>
+<meta name="description" content="Amandine Lafosse Couture, couturière rue Claudot à Nancy : retouches, confection et créations sur mesure.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1F3329">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231F3329'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-style='italic' font-size='36' fill='%23D9B36C' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../_commun/maquette.css">
+<style>
+/* Inspiration Awwwards (sans copie) : sites de mode et d'ateliers primés en catégorie « Fashion » (grande typo
+   éditoriale, mots-clés en ligne qui défilent, beaucoup d'air, citations clientes mises en scène).
+   Repris : titre serif italique géant, chapitres numérotés en chiffres romains, chardon dessiné au fil.
+   Couleurs : Nancy et l'École de Nancy (Art nouveau : vert sauge, vert bouteille, bronze doré), le chardon
+   de Lorraine en signature. Volontairement différent des autres maquettes couture (fond lin + fil rouge). */
+:root{--bg:#ECEFE6;--paper:#F8F8F2;--ink:#1F3329;--soft:#56645B;--line:rgba(31,51,41,.14);--accent:#C89B4A;--accent-ink:#1F3329;--accent-text:#8A6424;--dark:#1F3329;--dark-ink:#ECEFE6;--f-display:Fraunces,Georgia,serif;--f-body:Inter}
+.brand{font:italic 400 24px/1 Fraunces}
+.hero h1{font-family:Fraunces;font-style:italic;font-weight:400;letter-spacing:-.03em;line-height:.9}
+.hero h1 em,.h2 em{color:var(--accent-text)}
+.h2{font-family:Fraunces;font-style:italic;font-weight:400}
+.card h3,.box h3{font-family:Fraunces;font-style:italic;font-weight:400;font-size:26px}
+.num{font:500 12px/1 Inter;letter-spacing:.24em;color:var(--accent-text);display:flex;align-items:center;gap:12px;margin-bottom:12px;text-transform:uppercase}
+.num:before{content:"";width:28px;height:28px;flex:none;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 26V12M14 12c-5-1-7-5-6-9 3 1 5 3 6 6 1-3 3-5 6-6 1 4-1 8-6 9z' fill='none' stroke='%238A6424' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E")}
+.hero{position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% auto;width:70vw;max-width:780px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(200,155,74,.16),transparent 65%);pointer-events:none}
+.hero .wrap{display:grid;gap:30px;align-items:center;position:relative}
+.hero .pill{margin-bottom:14px}
+.who{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:8px 14px;border-radius:999px;background:rgba(200,155,74,.16);color:var(--accent-text);font-size:14px;font-weight:500}
+/* signature : chardon de Lorraine brodé au fil d'or, dans une arche Art nouveau */
+.sig{position:relative;max-width:420px;width:100%;margin:0 auto;aspect-ratio:4/5}
+.sig svg{position:absolute;inset:0;width:100%;height:100%}
+.sig .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:sew 3.8s .3s cubic-bezier(.5,.1,.3,1) forwards}
+.sig .draw.d2{animation-delay:1.1s}.sig .draw.d3{animation-delay:1.8s}
+@keyframes sew{to{stroke-dashoffset:0}}
+.sig .needle{animation:dip 2.6s ease-in-out infinite;transform-origin:318px 90px}
+@keyframes dip{50%{transform:translate(-5px,9px) rotate(-5deg)}}
+.tag{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;box-shadow:0 18px 30px -22px rgba(31,51,41,.6);animation:float 6s ease-in-out infinite}
+.tag b{display:block;font:italic 400 28px/1 Fraunces}
+.tag.t1{right:-2%;bottom:10%}
+.tag.t2{left:-2%;top:12%;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-10px)}}
+/* bandeau de mots */
+.seam{overflow:hidden;background:var(--ink);color:var(--dark-ink);padding:15px 0}
+.seam div{display:flex;gap:30px;width:max-content;animation:slide 38s linear infinite;font:italic 400 23px/1 Fraunces;white-space:nowrap}
+.seam span:nth-child(even){color:var(--accent);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* prestations en liste éditoriale */
+.list{border-top:1px solid var(--line);margin-top:8px}
+.row{display:grid;grid-template-columns:54px 1fr;gap:6px 18px;padding:24px 0;border-bottom:1px solid var(--line)}
+.row .n{font:italic 400 30px/1 Fraunces;color:var(--accent-text)}
+.row h3{font:italic 400 clamp(26px,4vw,38px)/1.05 Fraunces;letter-spacing:-.01em}
+.row p{grid-column:2;color:var(--soft);max-width:620px}
+.row ul{grid-column:2;list-style:none;padding:0;margin:6px 0 0;display:grid;gap:6px}
+.row li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed var(--line);padding:6px 0;font-size:15px}
+@media (min-width:860px){.row{grid-template-columns:90px 1.1fr 1fr;align-items:start}.row p,.row ul{grid-column:auto}.row ul{margin:0}}
+.quote-big{font:italic 300 clamp(27px,4.4vw,46px)/1.14 Fraunces;letter-spacing:-.01em;max-width:960px}
+.quote-big:before{content:"« ";color:var(--accent-text)}
+.quote-big:after{content:" »";color:var(--accent-text)}
+.revs{display:grid;gap:18px;margin-top:34px}
+@media (min-width:860px){.revs{grid-template-columns:repeat(3,1fr)}}
+.steps{display:grid;gap:14px;margin:22px 0 6px;padding:0;counter-reset:s}
+.steps li{list-style:none;display:flex;gap:14px;align-items:flex-start;opacity:.92}
+.steps li:before{counter-increment:s;content:counter(s,upper-roman);flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font:italic 400 15px/1 Fraunces}
+.price{display:inline-flex;align-items:baseline;gap:8px;margin-top:10px;font-size:14px;opacity:.85}
+.price b{font:italic 400 34px/1 Fraunces;color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.seam div,.sig .needle,.tag{animation:none}.sig .draw{animation:none;stroke-dashoffset:0}}
+@media (min-width:980px){.hero .wrap{grid-template-columns:1.15fr .85fr}.hero{padding:54px 0 80px}}
+</style>
+</head>
+<body>
+
+<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour Amandine Lafosse Couture par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
+
+<nav class="nav"><div class="wrap">
+  <a href="#" class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1F3329"/><text x="17" y="24.5" font-family="Georgia" font-style="italic" font-size="20" fill="#D9B36C" text-anchor="middle">A</text></svg>Amandine Lafosse</a>
+  <div class="links"><a href="#prestations">Prestations</a><a href="#atelier">L’atelier</a><a href="#avis">Avis</a><a href="#contact">Contact</a></div>
+  <a class="btn sm" href="tel:+33649758999"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill rv" data-status><i></i><span>5,0 sur 5 · 17 avis Google</span></span>
+      <p class="kick rv">Couturière · rue Claudot · Nancy</p>
+      <h1 class="hl">Amandine <em>Lafosse</em> Couture</h1>
+      <p class="lead rv">Retouches, confection et créations sur mesure, au cœur de Nancy. Un travail de précision, des finitions impeccables et de bons conseils, pour un vêtement qui vous va vraiment.</p>
+      <div class="ctas rv">
+        <a class="btn" href="tel:+33649758999"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 49 75 89 99</a>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Amandine+Lafosse+Couture&query_place_id=ChIJo0tFgvGZlEcRDlbr_QHZy_c" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+      <span class="who rv"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Amandine, votre couturière à Nancy</span>
+    </div>
+    <div class="sig rv" aria-hidden="true">
+      <svg viewBox="0 0 400 500">
+        <!-- arche Art nouveau -->
+        <path d="M40 480V200C40 100 110 30 200 30s160 70 160 170v280z" fill="#1F3329"/>
+        <path d="M60 480V205C60 118 122 52 200 52s140 66 140 153v275" fill="none" stroke="#C89B4A" stroke-width="1.5" stroke-dasharray="6 7" opacity=".7"/>
+        <!-- tige et feuilles -->
+        <path class="draw" d="M200 470c-4-60 6-120 0-200" fill="none" stroke="#D9B36C" stroke-width="3.5" stroke-linecap="round"/>
+        <path class="draw d2" d="M198 400c-30-10-62-4-86 18 18-30 30-58 18-92 22 20 44 46 66 58M202 360c30-12 60-8 84 12-16-28-24-56-12-86-22 20-44 44-70 56" fill="none" stroke="#D9B36C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- fleur de chardon -->
+        <path class="draw d3" d="M200 270c-38 0-58-24-52-56 18 6 34 6 52 6s34 0 52-6c6 32-14 56-52 56z" fill="none" stroke="#D9B36C" stroke-width="2.6" stroke-linejoin="round"/>
+        <path class="draw d3" d="M162 230l14 14M180 226l8 16M200 224v18M220 226l-8 16M238 230l-14 14" stroke="#D9B36C" stroke-width="2" stroke-linecap="round"/>
+        <path class="draw d3" d="M152 210c6-34 8-60 10-82M170 206c2-36 6-66 14-92M190 204c0-40 2-72 6-100M210 204c0-40 2-70 4-98M230 206c2-34 8-62 18-88M248 210c4-28 12-50 22-72" fill="none" stroke="#B7C2B3" stroke-width="2" stroke-linecap="round"/>
+        <!-- aiguille et fil -->
+        <g class="needle"><path d="M318 90l40-50" stroke="#ECEFE6" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="353" cy="46" rx="2.5" ry="7" transform="rotate(39 353 46)" fill="#1F3329"/></g>
+        <path class="draw" d="M352 48c-40 30-90 20-110 60" fill="none" stroke="#C89B4A" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div class="tag t1"><b>5,0 sur 5</b>17 avis Google</div>
+      <div class="tag t2"><b>Sur mesure</b>retouches et créations</div>
+    </div>
+  </div>
+</header>
+
+<div class="seam" aria-hidden="true"><div>
+  <span>Retouches</span><span>✦</span><span>Ourlets</span><span>✦</span><span>Confection</span><span>✦</span><span>Créations sur mesure</span><span>✦</span><span>Nancy</span><span>✦</span>
+  <span>Retouches</span><span>✦</span><span>Ourlets</span><span>✦</span><span>Confection</span><span>✦</span><span>Créations sur mesure</span><span>✦</span><span>Nancy</span><span>✦</span>
+</div></div>
+
+<section id="prestations">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">I · Prestations</span><h2 class="h2">Du petit ourlet <em>à la pièce unique</em></h2></div><p>Vos prestations et vos prix s’afficheront ici : vos clients savent ce que coûte une retouche avant même d’appeler.</p></div>
+    <div class="list">
+      <article class="row rv"><span class="n">i.</span><h3>Retouches</h3><ul><li>Raccourcir un pantalon<span class="p"><span class="todo">prix</span></span></li><li>Reprendre une robe, une combinaison<span class="p"><span class="todo">prix</span></span></li><li><span class="todo">fermeture éclair, autre</span><span class="p"><span class="todo">prix</span></span></li></ul></article>
+      <article class="row rv"><span class="n">ii.</span><h3>Confection</h3><ul><li><span class="todo">ce que vous confectionnez</span><span class="p"><span class="todo">sur devis</span></span></li><li><span class="todo">autre</span><span class="p"><span class="todo">sur devis</span></span></li></ul></article>
+      <article class="row rv"><span class="n">iii.</span><h3>Créations sur mesure</h3><ul><li><span class="todo">votre spécialité</span><span class="p"><span class="todo">sur devis</span></span></li><li><span class="todo">autre création</span><span class="p"><span class="todo">sur devis</span></span></li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="atelier" style="padding-top:0">
+  <div class="wrap split">
+    <div class="gal rv">
+      <div class="ph wide"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vos photos ici</b><small>votre atelier rue Claudot</small></div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Une création</b><small>que vous avez cousue</small></div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Avant / après</b><small>une retouche</small></div></div>
+    </div>
+    <div class="rv">
+      <span class="num">II · L’atelier</span>
+      <h2 class="h2">Précision, <em>créativité</em> et le sourire</h2>
+      <p style="color:var(--soft);margin-top:16px">« Disponibilité et réactivité toujours avec le sourire », « l’ambiance superbe » : c’est ce que vos clients disent de votre atelier. Ici, quelques lignes sur votre parcours et ce que vous aimez coudre. <span class="todo">votre texte</span></p>
+      <p style="color:var(--soft);margin-top:12px">Vos photos prendront place à côté : l’atelier, une création, une retouche avant / après.</p>
+    </div>
+  </div>
+</section>
+
+<section id="avis" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">III · Avis</span><h2 class="h2">5,0 sur 5, <em>17 avis Google</em></h2></div></div>
+    <p class="quote-big rv">Plusieurs travaux de retouches voire de confection ces dernières années. La qualité est toujours parfaite et les prix très mesurés […]. Merci tout est juste parfait.</p>
+    <p class="rv" style="color:var(--soft);margin-top:12px">Vincent Kuntzmann · Avis Google · octobre 2026</p>
+    <div class="revs">
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Super couturière ! J'ai eu besoin de ses services pour raccourcir 2 pantalons fluides et rattraper le dos d'une combinaison en tissu satiné. Je suis vraiment très contente du travail qui en plus a été très rapide !</q><small>Elodie Tailleur · Avis Google · octobre 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>J’ai eu plusieurs fois recours aux services d’Amandine Lafosse Couture, pour des retouches simples et également pour des créations sur mesure. Professionnelle, disponible […], je vous la recommande vivement !</q><small>Matthieu Gilet · Avis Google · octobre 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>tres sastifait tarif raisonnable et a l'ecoute du client .travail de precision l'ambiance superbe et connait bien son travail […]</q><small>Medi Messadene · Avis Google · novembre 2026</small></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="opt rv">
+      <span class="rib">Option</span>
+      <div class="in2">
+        <div>
+          <p class="kick" style="color:var(--accent)">Rendez-vous de prise de mesures</p>
+          <h2 class="h2">Un créneau, <em style="color:var(--accent)">sans un coup de fil</em></h2>
+          <ol class="steps">
+            <li>Votre cliente choisit ce qu’elle veut : retouche, confection ou création.</li>
+            <li>Elle propose un jour et un moment, et décrit son projet en une ligne.</li>
+            <li>Vous recevez la demande par SMS et confirmez quand vous avez une minute : plus d’appels en pleine couture.</li>
+          </ol>
+          <p class="price"><b>250 €</b>le site avec cette fonction, une seule fois</p>
+          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire. La page simple n’en a pas besoin.</p>
+        </div>
+        <form data-demo>
+          <label>C’est pour<div class="chips"><button class="on">Une retouche</button><button>Une confection</button><button>Une création sur mesure</button></div></label>
+          <label>Le jour qui vous arrange<input type="date"></label>
+          <label>Plutôt<div class="chips"><button class="on">Le matin</button><button>L’après-midi</button><button>En fin de journée</button></div></label>
+          <label>Votre projet en une ligne<input type="text" placeholder="Une robe pour un mariage en juin…"></label>
+          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
+          <button class="btn acc" type="submit">Demander un rendez-vous</button>
+          <p class="ok">Demande envoyée (démonstration). Amandine vous confirme le créneau.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">IV · Contact</span><h2 class="h2">Passer <em>à l’atelier</em></h2></div></div>
+    <div class="grid c3">
+      <div class="box rv">
+        <h3>Horaires</h3>
+        <p class="muted" style="margin-top:8px"><span class="todo">vos jours et heures</span></p>
+        <p style="color:var(--soft);font-size:14px;margin-top:12px">Avec vos horaires, la page affiche toute seule « ouvert maintenant » ou « fermé ».</p>
+        <h3 style="margin-top:28px">Paiement</h3>
+        <p class="muted"><span class="todo">espèces, carte…</span></p>
+      </div>
+      <div class="box rv">
+        <h3>Adresse</h3>
+        <p>Rue Claudot<br>54000 Nancy</p>
+        <p style="margin-top:18px"><a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=Amandine+Lafosse+Couture&query_place_id=ChIJo0tFgvGZlEcRDlbr_QHZy_c" target="_blank" rel="noopener">Itinéraire</a></p>
+        <h3 style="margin-top:28px">Téléphone</h3>
+        <p><a href="tel:+33649758999" style="font-size:20px">06 49 75 89 99</a></p>
+        <p style="margin-top:14px"><a class="btn sm" href="sms:+33649758999">Envoyer un SMS</a></p>
+      </div>
+      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Amandine+Lafosse+Couture,+Rue+Claudot,+54000+Nancy&z=15&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Amandine Lafosse Couture · Nancy</span>
+  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+33649758999"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+  <a href="sms:+33649758999"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg>SMS</a>
+</div>
+
+<script src="../_commun/maquette.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
