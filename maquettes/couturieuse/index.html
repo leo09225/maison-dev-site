@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Couturieuse · Atelier de couture à Cannes</title>
+<meta name="description" content="Couturieuse, l'atelier de couture de Florence : retouches, créations sur mesure et cours de couture, 101 boulevard Carnot, Cannes.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1B2A4A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231B2A4A'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-style='italic' font-size='36' fill='%23F7F1EA' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../_commun/maquette.css">
+<style>
+/* Inspiration Awwwards, catégorie Fashion (sans copie) : Galia Lahav House of Couture (robes : beaucoup d'air,
+   avis présentés en grande citation), Edit Suits « Wedding collection » (sur-mesure de cérémonie, fiches nettes),
+   Oflyn (mode : grande typo italique, bandeau qui défile). Repris : titre italique géant, mannequin dessiné
+   au trait qui se « coud » à l'écran, parcours en 3 étapes pour le devis par photo.
+   Couleurs : Cannes et la Riviera (bleu nuit, ivoire) avec un rose poudré pour les robes de cérémonie. */
+:root{--bg:#F7F1EA;--paper:#FFFCF8;--ink:#1B2A4A;--soft:#5A6278;--line:rgba(27,42,74,.13);--accent:#C25A74;--accent-ink:#FFFCF8;--accent-text:#9E3B55;--dark:#1B2A4A;--dark-ink:#F7F1EA;--f-display:Fraunces,Georgia,serif;--f-body:Inter}
+.brand{font:italic 500 24px/1 Fraunces}
+.hero h1{font-family:Fraunces;font-style:italic;font-weight:400;letter-spacing:-.03em;line-height:.95}
+.hero h1 em,.h2 em{color:var(--accent-text)}
+.h2{font-family:Fraunces;font-style:italic;font-weight:400}
+.card h3,.box h3{font-family:Fraunces;font-style:italic;font-weight:500;font-size:25px}
+.num{font:500 12px/1 Inter;letter-spacing:.22em;color:var(--accent-text);display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.num:after{content:"";flex:1;max-width:120px;border-top:1.5px dashed currentColor;opacity:.6}
+.hero .wrap{display:grid;gap:30px;align-items:center}
+.hero .pill{margin-bottom:14px}
+.who{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:8px 14px;border-radius:999px;background:rgba(194,90,116,.1);color:var(--accent-text);font-size:14px;font-weight:500}
+.sig{position:relative;max-width:440px;width:100%;margin:0 auto;aspect-ratio:1}
+.sig svg{position:absolute;inset:0;width:100%;height:100%}
+.sig .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:sew 3.4s .3s cubic-bezier(.5,.1,.3,1) forwards}
+.sig .draw.d2{animation-delay:1.2s}
+@keyframes sew{to{stroke-dashoffset:0}}
+.sig .tape{animation:sway 5s ease-in-out infinite;transform-origin:200px 92px}
+@keyframes sway{50%{transform:rotate(2.5deg)}}
+.tag{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:13px;box-shadow:0 18px 30px -22px rgba(27,42,74,.6);animation:float 6s ease-in-out infinite}
+.tag b{display:block;font:italic 500 28px/1 Fraunces}
+.tag.t1{right:0;bottom:8%}
+.tag.t2{left:0;top:8%;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-10px)}}
+.seam{overflow:hidden;background:var(--ink);color:var(--dark-ink);padding:14px 0}
+.seam div{display:flex;gap:34px;width:max-content;animation:slide 34s linear infinite;font:italic 400 23px/1 Fraunces;white-space:nowrap}
+.seam span:nth-child(even){color:#E9A9B9;font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+.quote-big{font:italic 400 clamp(26px,4.4vw,46px)/1.14 Fraunces;letter-spacing:-.01em;max-width:960px}
+.quote-big:before{content:"“";color:var(--accent-text)}
+.quote-big:after{content:"”";color:var(--accent-text)}
+.revs{display:grid;gap:18px;margin-top:34px}
+@media (min-width:860px){.revs{grid-template-columns:repeat(2,1fr)}}
+.steps{display:grid;gap:14px;margin:22px 0 6px;padding:0;counter-reset:s}
+.steps li{list-style:none;display:flex;gap:14px;align-items:flex-start;color:inherit;opacity:.92}
+.steps li:before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;border:1.5px dashed var(--accent);color:var(--accent);display:grid;place-items:center;font:italic 500 17px/1 Fraunces}
+.price{display:inline-flex;align-items:baseline;gap:8px;margin-top:10px;font-size:14px;opacity:.85}
+.price b{font:italic 500 34px/1 Fraunces;color:#E9A9B9}
+.cours{display:grid;gap:10px;margin-top:14px}
+.badge{display:inline-block;margin-top:14px;padding:6px 12px;border-radius:999px;background:var(--ink);color:var(--dark-ink);font-size:13px}
+.hours td:last-child{text-align:right}
+@media (prefers-reduced-motion:reduce){.seam div,.sig .tape,.tag{animation:none}.sig .draw{animation:none;stroke-dashoffset:0}}
+@media (min-width:980px){.hero .wrap{grid-template-columns:1.1fr .9fr}.hero{padding:54px 0 80px}}
+</style>
+</head>
+<body>
+
+<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour l’atelier Couturieuse par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
+
+<nav class="nav"><div class="wrap">
+  <a href="#" class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1B2A4A"/><text x="17" y="24.5" font-family="Georgia" font-style="italic" font-size="20" fill="#F7F1EA" text-anchor="middle">C</text></svg>Couturieuse</a>
+  <div class="links"><a href="#prestations">Prestations</a><a href="#atelier">L’atelier</a><a href="#avis">Avis</a><a href="#contact">Contact</a></div>
+  <a class="btn sm" href="tel:+33662345831"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill rv" data-status><i></i><span>5,0 sur 5 · 10 avis Google</span></span>
+      <p class="kick rv">Atelier de couture · Cannes · boulevard Carnot</p>
+      <h1 class="hl">Couturieuse, <em>l’atelier de Florence</em></h1>
+      <p class="lead rv">Retouches précises, robes sur mesure pour les grands jours et cours de couture pour apprendre la machine. Un atelier au premier étage, à deux pas du centre de Cannes.</p>
+      <div class="ctas rv">
+        <a class="btn" href="tel:+33662345831"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 62 34 58 31</a>
+        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=101+boulevard+Carnot+06400+Cannes" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+      <span class="who rv"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Florence, votre couturière, 101 bd Carnot</span>
+    </div>
+    <div class="sig rv" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <circle cx="200" cy="200" r="170" fill="#1B2A4A" opacity=".07"/>
+        <!-- pied du mannequin -->
+        <path d="M200 300v62M164 370h72" stroke="#1B2A4A" stroke-width="6" stroke-linecap="round"/>
+        <!-- buste du mannequin -->
+        <path d="M200 60c-14 0-20 10-20 22v12c-34 6-52 24-52 52 0 34 18 54 22 84 3 22-6 44-6 70h112c0-26-9-48-6-70 4-30 22-50 22-84 0-28-18-46-52-52V82c0-12-6-22-20-22z" fill="#1B2A4A"/>
+        <!-- robe en cours, rose poudré -->
+        <path class="draw" d="M150 150c18 14 82 14 100 0l8 80c18 30 34 62 40 100H102c6-38 22-70 40-100z" fill="none" stroke="#E9A9B9" stroke-width="4" stroke-linejoin="round"/>
+        <path class="draw d2" d="M142 230c30 10 86 10 116 0M126 290c40 12 108 12 148 0" fill="none" stroke="#F7F1EA" stroke-width="1.6" stroke-dasharray="6 6"/>
+        <!-- mètre ruban -->
+        <g class="tape"><path d="M168 98c10 30 6 80-14 120M232 98c-10 30-6 80 14 120" fill="none" stroke="#C25A74" stroke-width="7" stroke-linecap="round"/><path d="M168 98c10 30 6 80-14 120M232 98c-10 30-6 80 14 120" fill="none" stroke="#FFFCF8" stroke-width="1.4" stroke-dasharray="2 8"/></g>
+        <!-- épingles -->
+        <circle cx="300" cy="120" r="7" fill="#C25A74"/><path d="M300 127l-14 34" stroke="#1B2A4A" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="96" cy="250" r="6" fill="#E9A9B9"/><path d="M96 256l10 30" stroke="#1B2A4A" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <div class="tag t1"><b>5,0 sur 5</b>10 avis Google</div>
+      <div class="tag t2"><b>Sur mesure</b>robes de cérémonie</div>
+    </div>
+  </div>
+</header>
+
+<div class="seam" aria-hidden="true"><div>
+  <span>Retouches</span><span>✂</span><span>Ourlets de pantalon</span><span>✂</span><span>Robes sur mesure</span><span>✂</span><span>Robes d’enfant</span><span>✂</span><span>Cours de couture</span><span>✂</span>
+  <span>Retouches</span><span>✂</span><span>Ourlets de pantalon</span><span>✂</span><span>Robes sur mesure</span><span>✂</span><span>Robes d’enfant</span><span>✂</span><span>Cours de couture</span><span>✂</span>
+</div></div>
+
+<section id="prestations">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">01 · PRESTATIONS</span><h2 class="h2">De l’ourlet <em>à la robe de princesse</em></h2></div><p>Vos prestations et vos prix s’afficheront ici, clairement : vos clients savent combien coûte une retouche avant même de monter à l’atelier.</p></div>
+    <div class="grid c3">
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/></svg></div><h3>Retouches</h3><ul><li>Rallonger un pantalon<span class="p"><span class="todo">prix</span></span></li><li>Reprendre une jupe<span class="p"><span class="todo">prix</span></span></li><li><span class="todo">fermeture éclair</span><span class="p"><span class="todo">prix</span></span></li></ul></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6l-1 4 4 14H6l4-14z"/><path d="M9.5 7h5"/></svg></div><h3>Sur mesure</h3><ul><li>Robe d’enfant, robe de princesse<span class="p"><span class="todo">sur devis</span></span></li><li>Robe assortie mère et fille pour un mariage<span class="p"><span class="todo">sur devis</span></span></li><li><span class="todo">votre création</span><span class="p"><span class="todo">sur devis</span></span></li></ul></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20 18.5 5.5"/><circle cx="19.5" cy="4.5" r="1.5"/><path d="M4 20c3-1 4-4 7-4s3 3 6 2"/></svg></div><h3>Cours de couture</h3><ul><li>Les bases de la machine à coudre, 2 h<span class="p"><span class="todo">prix</span></span></li><li><span class="todo">autre cours, stage</span><span class="p"><span class="todo">prix</span></span></li></ul><span class="badge">Débutants bienvenus</span></article>
+    </div>
+  </div>
+</section>
+
+<section id="atelier" style="padding-top:0">
+  <div class="wrap split">
+    <div class="gal rv">
+      <div class="ph wide"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vos photos ici</b><small>votre atelier</small></div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Une robe</b><small>que vous avez créée</small></div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Un cours</b><small>à la machine</small></div></div>
+    </div>
+    <div class="rv">
+      <span class="num">02 · L’ATELIER</span>
+      <h2 class="h2">Florence, <em>attentive et pédagogue</em></h2>
+      <p style="color:var(--soft);margin-top:16px">« Le sens du travail bien fait, jusque dans les détails » : c’est ce que vos clientes disent de vous. Ici, quelques lignes sur votre parcours, votre atelier du boulevard Carnot et ce que vous aimez coudre. <span class="todo">votre texte</span></p>
+      <p style="color:var(--soft);margin-top:12px">Les photos de vos créations prendront place à côté : une robe d’enfant, une retouche avant / après, un cours en cours.</p>
+    </div>
+  </div>
+</section>
+
+<section id="avis" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">03 · AVIS</span><h2 class="h2">5,0 sur 5, <em>10 avis Google</em></h2></div></div>
+    <p class="quote-big rv">Je rêvais que ma fille porte une robe identique à la mienne pour mon mariage... Et Florence la Couturieuse m'a permis de réaliser ce rêve !</p>
+    <p class="rv" style="color:var(--soft);margin-top:12px">Charlotte Robin · Avis Google · juillet 2026</p>
+    <div class="revs">
+      <figure class="rev rv"><div class="st">★★★★★</div><q>J’ai commandé une robe de princesse somptueuse pour ma petite fille 🩷 les détails et la finesse de l’exécution sont extraordinaires.</q><small>Léa Hagiage · Avis Google · août 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Un atelier que j’ai visité ce matin pour deux heures de cours afin de maîtriser les bases de la machine à coudre, je recommande totalement, personne claire, pédagogue et agréable. […]</q><small>Tendance Makeup · Avis Google · juillet 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Couturière très gentille et qui a le sens du travail bien fait, jusque dans les détails. Les retouches ont parfaitement été réalisées, encore merci pour la qualité de votre travail 🙌</q><small>Marian Goch · Avis Google · mai 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Je recommande cette couturière qui m’a fait de très bons travaux pour rallonger mes pantalons et reprendre une jupe bcp trop grande. Je suis très contente du résultat. Florence très attentive à nos besoin et d’une grande gentillesse […]</q><small>Laurence Lep · Avis Google · février 2026</small></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="opt rv">
+      <span class="rib">Option</span>
+      <div class="in2">
+        <div>
+          <p class="kick" style="color:#E9A9B9">Devis par photo du vêtement</p>
+          <h2 class="h2">Une photo, <em style="color:#E9A9B9">un prix, un rendez-vous</em></h2>
+          <ol class="steps">
+            <li>Votre cliente photographie son vêtement et dit ce qu’elle veut changer.</li>
+            <li>Vous recevez la demande avec la photo et répondez avec un prix quand vous avez une minute.</li>
+            <li>Elle monte à l’atelier en sachant déjà combien ça coûte : moins d’appels pendant vos cours et vos essayages.</li>
+          </ol>
+          <p class="price"><b>250 €</b>le site avec cette fonction, une seule fois</p>
+          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire. La page simple n’en a pas besoin.</p>
+        </div>
+        <form data-demo>
+          <label>C’est pour<div class="chips"><button class="on">Une retouche</button><button>Un ourlet</button><button>Une création</button><button>Un cours</button></div></label>
+          <label>La photo du vêtement<input type="file" accept="image/*"></label>
+          <label>Ce que vous voulez changer<input type="text" placeholder="Rallonger de 3 cm, reprendre la taille…"></label>
+          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
+          <button class="btn acc" type="submit">Recevoir mon devis</button>
+          <p class="ok">Demande envoyée (démonstration). Florence vous répond avec un prix.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">04 · CONTACT</span><h2 class="h2">Monter <em>à l’atelier</em></h2></div></div>
+    <div class="grid c3">
+      <div class="box rv">
+        <h3>Horaires</h3>
+        <table class="hours">
+          <tr data-day="1"><td>Lundi</td><td>17h30-18h30</td></tr>
+          <tr data-day="2"><td>Mardi</td><td>13h-14h · 17h-19h</td></tr>
+          <tr data-day="3"><td>Mercredi</td><td>Fermé</td></tr>
+          <tr data-day="4"><td>Jeudi</td><td>Fermé</td></tr>
+          <tr data-day="5"><td>Vendredi</td><td>13h30-18h</td></tr>
+          <tr data-day="6"><td>Samedi</td><td>9h30-18h</td></tr>
+          <tr data-day="0"><td>Dimanche</td><td>Fermé</td></tr>
+        </table>
+        <p style="color:var(--soft);font-size:13px;margin-top:10px">Horaires repris de votre fiche Google, à confirmer.</p>
+        <h3 style="margin-top:24px">Paiement</h3>
+        <p class="muted"><span class="todo">espèces, carte…</span></p>
+      </div>
+      <div class="box rv">
+        <h3>Adresse</h3>
+        <p>101 boulevard Carnot, 1er étage<br>06400 Cannes</p>
+        <p style="margin-top:18px"><a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=Atelier+de+couture+Couturieuse&query_place_id=ChIJ-xmVzIqBzhIRF7k6Kg9wI5M" target="_blank" rel="noopener">Itinéraire</a></p>
+        <h3 style="margin-top:28px">Téléphone</h3>
+        <p><a href="tel:+33662345831" style="font-size:20px">06 62 34 58 31</a></p>
+        <p style="margin-top:14px"><a class="btn sm" href="sms:+33662345831">Envoyer un SMS</a></p>
+      </div>
+      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=101+boulevard+Carnot,+06400+Cannes&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Couturieuse · Cannes</span>
+  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+33662345831"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+  <a href="sms:+33662345831"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg>SMS</a>
+</div>
+
+<script>window.HORAIRES={1:[["17:30","18:30"]],2:[["13:00","14:00"],["17:00","19:00"]],5:[["13:30","18:00"]],6:[["09:30","18:00"]]};</script>
+<script src="../_commun/maquette.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
