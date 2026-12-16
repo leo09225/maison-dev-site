@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Golden Needles · Tattoo shop à Valence</title>
+<meta name="description" content="Golden Needles, tattoo shop au 5 rue Chantal à Valence. Tatouages fins, floraux et covers, sur rendez-vous. 4,9/5 sur 307 avis Google.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0D0C0A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230D0C0A'/%3E%3Cpath d='M32 8v40M26 48l6 8 6-8' stroke='%23CFA34A' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../_commun/maquette.css">
+<style>
+:root{--bg:#0D0C0A;--paper:#16140F;--ink:#F1E9D6;--soft:#A69C86;--line:rgba(241,233,214,.13);--accent:#CFA34A;--accent-ink:#0D0C0A;--accent-text:#DDB65C;--dark:#F1E9D6;--dark-ink:#0D0C0A;--star:#DDB65C;--f-display:"Instrument Serif",Georgia,serif;--f-body:Inter}
+body{background:radial-gradient(1200px 600px at 80% -10%,rgba(207,163,74,.10),transparent 60%),var(--bg)}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.brand{font:800 17px/1 Archivo,sans-serif;font-stretch:125%;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font:800 clamp(52px,12.5vw,104px)/.86 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase}
+.hero h1 em{display:block;font:italic 400 .62em/1 var(--f-display);text-transform:none;letter-spacing:0;color:var(--accent-text);margin-top:.12em}
+.h2 em{color:var(--accent-text);font-style:italic}
+.hero .wrap{display:grid;gap:30px;align-items:center}
+.art{position:relative;max-width:440px;width:100%;margin:0 auto;aspect-ratio:1}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.badge{animation:spin 40s linear infinite;transform-origin:200px 200px}
+.badge text{font:600 13.5px Inter,sans-serif;letter-spacing:.32em;fill:var(--accent-text);text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rose path,.rose circle{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3.2s cubic-bezier(.4,.1,.2,1) forwards}
+.rose .g{stroke:var(--accent)}
+.rose path:nth-child(2n){animation-delay:.25s}.rose path:nth-child(3n){animation-delay:.5s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.needle{animation:buzz 2.4s 3s ease-in-out infinite}
+@keyframes buzz{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.tag{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:13px;color:var(--soft);box-shadow:0 18px 40px -20px #000}
+.tag b{display:block;font:italic 400 26px/1 var(--f-display);color:var(--accent-text)}
+.tag.t1{left:0;bottom:6%}.tag.t2{right:0;top:4%}
+.band{border-block:1px solid var(--line);overflow:hidden;padding:16px 0}
+.band div{display:flex;gap:40px;white-space:nowrap;width:max-content;animation:mq 38s linear infinite;font:800 26px Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:.02em}
+.band span:nth-child(even){font:italic 400 30px var(--f-display);text-transform:none;color:var(--accent-text)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.styles{display:grid;gap:14px}
+.sty{position:relative;border:1px solid var(--line);border-radius:22px;padding:26px 24px 24px;background:var(--paper);overflow:hidden;transition:border-color .3s,transform .3s}
+.sty:hover{border-color:var(--accent);transform:translateY(-3px)}
+.sty .n{font:800 13px Archivo,sans-serif;font-stretch:125%;color:var(--accent-text);letter-spacing:.1em}
+.sty h3{font:400 38px/1 var(--f-display);margin:14px 0 10px}
+.sty p{color:var(--soft);font-size:16px}
+.sty svg{position:absolute;right:-10px;bottom:-10px;width:120px;height:120px;opacity:.16;stroke:var(--accent);fill:none;stroke-width:1.4}
+.flash{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.flash .ph{min-height:0;aspect-ratio:3/4;border-radius:18px}
+.flash .ph:nth-child(1){grid-column:span 2;aspect-ratio:16/10}
+.steps{display:grid;gap:14px;counter-reset:s}
+.step{border-top:1px solid var(--line);padding:22px 0 6px;display:grid;grid-template-columns:64px 1fr;gap:10px}
+.step b{font:800 34px/1 Archivo,sans-serif;font-stretch:125%;color:var(--accent-text)}
+.step h3{font:400 30px/1.05 var(--f-display);margin-bottom:6px}
+.step p{color:var(--soft);font-size:16px}
+.step small{display:block;margin-top:6px;font-size:12px;color:var(--soft);opacity:.8}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.nums b{display:block;font:800 40px/1 Archivo,sans-serif;font-stretch:125%;color:var(--accent-text)}
+.nums span{font-size:14px;color:var(--soft)}
+.big{text-align:center;padding:20px 0 10px}
+.big q{display:block;font:italic 400 clamp(30px,5vw,54px)/1.12 var(--f-display);max-width:900px;margin:0 auto;quotes:"« " " »"}
+.big small{display:block;margin-top:16px;color:var(--soft);font-size:14px}
+.opt .kick{color:#8A6420}
+.opt .h2 em{color:#8A6420}
+.opt input,.opt select,.opt textarea,.opt .chips button{background:var(--bg);color:var(--ink);border-color:var(--line)}
+.opt .chips button.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.opt .ok{color:var(--accent-ink)}
+.drop{border:1.5px dashed var(--line);border-radius:12px;padding:16px;text-align:center;font-size:14px;letter-spacing:0;text-transform:none;font-weight:400;color:var(--soft)}
+.final{text-align:center;padding:90px 0}
+.final .h2{max-width:780px;margin:0 auto}
+.final .ctas{justify-content:center}
+.nav.solid{background:rgba(13,12,10,.85)}
+@media (min-width:760px){.styles{grid-template-columns:repeat(3,1fr)}.flash{grid-template-columns:repeat(4,1fr)}.flash .ph:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}.steps{grid-template-columns:repeat(3,1fr)}.step{grid-template-columns:1fr}}
+@media (min-width:980px){.hero .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.hero{padding:50px 0 90px}}
+@media (prefers-reduced-motion:reduce){.badge,.band div,.needle{animation:none}.rose path,.rose circle{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour Golden Needles par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
+
+<nav class="nav"><div class="wrap">
+  <a href="#" class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="none" stroke="#CFA34A" stroke-width="1.5"/><path d="M17 6v17M13.5 23l3.5 5 3.5-5" stroke="#CFA34A" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Golden Needles</a>
+  <div class="links"><a href="#styles">Styles</a><a href="#projet">Votre projet</a><a href="#avis">Avis</a><a href="#horaires">Horaires et accès</a></div>
+  <a class="btn sm acc" href="tel:+33660748772"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill rv" data-status><i></i><span>Lun, mar, jeu, ven, sam · 10h-17h</span></span>
+      <h1 class="hl">Golden Needles <em>tattoo shop à Valence</em></h1>
+      <p class="lead rv">Des traits fins, des fleurs, des covers. Un tatoueur à l’écoute, minutieux, qui prend le temps de comprendre votre projet avant de piquer. Rue Chantal, en plein Valence.</p>
+      <div class="ctas rv">
+        <a class="btn acc" href="tel:+33660748772"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 60 74 87 72</a>
+        <a class="btn ghost" href="#projet">Parler de mon projet</a>
+      </div>
+    </div>
+    <div class="art rv" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs><path id="circ" d="M200 200m-172 0a172 172 0 1 1 344 0a172 172 0 1 1-344 0"/></defs>
+        <g class="badge"><text><textPath href="#circ">Golden Needles · Tattoo shop · Valence · 4,9 sur 5 · </textPath></text></g>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="rgba(241,233,214,.12)"/>
+        <g class="rose" transform="translate(200 158) scale(1.22)">
+          <path d="M0-40c-22 0-34 16-30 32 4 16 22 24 34 18 14-6 18-24 8-34-8-8-22-6-24 4-2 8 6 14 12 10"/>
+          <path d="M-30-8c-14 6-24 22-16 40 8 18 34 26 54 16 22-12 26-40 12-58"/>
+          <path d="M-46 32c-10 10-6 26 8 32 18 8 44 2 60-12 14-12 16-30 6-42"/>
+          <path d="M28-30c10-14 30-12 36 2 6 16-6 34-22 40"/>
+          <path class="g" d="M0 64c-4 30-2 58 8 84"/>
+          <path class="g" d="M6 104c-18-8-40-6-54 8 18 10 40 8 54-8z"/>
+          <path class="g" d="M4 128c16-12 40-14 56-2-16 12-40 14-56 2z"/>
+        </g>
+        <g class="needle"><path d="M318 64l-58 58" stroke="#CFA34A" stroke-width="2.4" stroke-linecap="round"/><path d="M262 120l-12 12" stroke="#F1E9D6" stroke-width="1.2" stroke-linecap="round"/><circle cx="322" cy="60" r="7" fill="none" stroke="#CFA34A" stroke-width="2"/></g>
+      </svg>
+      <div class="tag t1"><b>4,9 / 5</b>307 avis Google</div>
+      <div class="tag t2"><b>Sur rendez-vous</b>projet défini ensemble</div>
+    </div>
+  </div>
+</header>
+
+<div class="band" aria-hidden="true"><div>
+  <span>Fine line</span><span>tatouage floral</span><span>Cover</span><span>premier tatouage</span><span>Valence</span><span>rue Chantal</span>
+  <span>Fine line</span><span>tatouage floral</span><span>Cover</span><span>premier tatouage</span><span>Valence</span><span>rue Chantal</span>
+</div></div>
+
+<section id="styles">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="kick">Styles</p><h2 class="h2">Ce qu’on vient <em>tatouer ici</em></h2></div>
+      <p>Les trois demandes qui reviennent dans vos avis. Chaque style pourra afficher vos réalisations et un prix de départ. <span class="todo">styles et tarifs à compléter</span></p>
+    </div>
+    <div class="styles">
+      <article class="sty rv"><span class="n">01</span><h3>Fin et délicat</h3><p>Des traits très fins, des détails précis : idéal pour un premier tatouage.</p><p style="margin-top:12px"><span class="todo">à partir de … €</span></p>
+        <svg viewBox="0 0 100 100"><path d="M10 90L90 10M30 90L90 30M10 70L70 10"/></svg></article>
+      <article class="sty rv"><span class="n">02</span><h3>Floral</h3><p>Fleurs, branches, compositions qui suivent le bras, en une ou plusieurs séances.</p><p style="margin-top:12px"><span class="todo">à partir de … €</span></p>
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="14"/><path d="M50 36c-10-20 10-30 0 0M64 50c20-10 30 10 0 0M50 64c10 20-10 30 0 0M36 50c-20 10-30-10 0 0"/></svg></article>
+      <article class="sty rv"><span class="n">03</span><h3>Cover</h3><p>Recouvrir un ancien tatouage par un nouveau dessin propre et soigné.</p><p style="margin-top:12px"><span class="todo">sur devis</span></p>
+        <svg viewBox="0 0 100 100"><rect x="18" y="18" width="64" height="64" rx="10"/><path d="M18 50h64M50 18v64"/></svg></article>
+    </div>
+  </div>
+</section>
+
+<section id="realisations" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><p class="kick">Réalisations</p><h2 class="h2">Le book, <em>bientôt ici</em></h2></div><p>Vos plus belles pièces, classées par style, en grand sur téléphone.</p></div>
+    <div class="flash rv">
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vos photos ici</b><small>votre plus belle pièce</small></div></div>
+      <div class="ph"><div><b>Fine line</b><small>photo</small></div></div>
+      <div class="ph"><div><b>Floral</b><small>photo</small></div></div>
+      <div class="ph"><div><b>Cover</b><small>avant / après</small></div></div>
+      <div class="ph"><div><b>Le shop</b><small>photo</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projet" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><p class="kick">Comment ça se passe</p><h2 class="h2">De l’idée <em>à la peau</em></h2></div></div>
+    <div class="steps">
+      <div class="step rv"><b>01</b><div><h3>Vous venez avec une idée</h3><p>Même vague, même pour un premier tatouage.</p><small>« Je suis venue avec l’idée d’un tatouage fin et délicat […] mon 1er tatouage en plus ! »</small></div></div>
+      <div class="step rv"><b>02</b><div><h3>On définit le projet ensemble</h3><p>Un rendez-vous pour comprendre ce que vous voulez et dessiner la pièce.</p><small>« Il a rapidement compris ce que je recherchais lorsqu’on s’est rencontré pour définir le projet »</small></div></div>
+      <div class="step rv"><b>03</b><div><h3>Le jour J</h3><p>Une séance au calme, où l’on prend soin de vous du début à la fin.</p><small>« il s’est assuré que j’allais bien régulièrement tout au long de la séance »</small></div></div>
+    </div>
+    <div class="nums rv">
+      <div><b>4,9</b><span>note Google</span></div>
+      <div><b>307</b><span>avis clients</span></div>
+      <div><b>5 j</b><span>sur 7, 10h-17h</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="avis" style="padding-top:0">
+  <div class="wrap">
+    <div class="big rv">
+      <q>Un travail de grande qualité avec un résultat magnifique ! On ressent vraiment la passion pour son métier.</q>
+      <small>Jacky S. · avis Google · 28 novembre 2026</small>
+    </div>
+    <div class="head rv" style="margin-top:56px"><div><p class="kick">Avis clients</p><h2 class="h2">4,9 sur 5, <em>307 avis</em></h2></div></div>
+    <div class="grid c2">
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Très satisfait de mon expérience, pour un cover ! […] Le résultat est vraiment propre, les détails sont soignés et le rendu est au rendez-vous.</q><small>Adam L. · avis Google · 20 octobre 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Je suis venue pour un tatouage floral et je suis super contente de l’expérience ! […] Je recommande et je reviendrai sûrement finir le bras 😉</q><small>Morgane C. · avis Google · 18 septembre 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Les traits sont très fins, les détails des fleurs sont magnifiques et le rendu est vraiment élégant.</q><small>Marie B. · avis Google · 22 août 2026</small></figure>
+      <figure class="rev rv"><div class="st">★★★★★</div><q>Un tatoueur très professionnel, à l’écoute, attentif et minutieux. Il travaille avec beaucoup de délicatesse et apporte un véritable soin à chaque détail.</q><small>Jacky S. · avis Google · 28 novembre 2026</small></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="opt rv">
+      <span class="rib">Option</span>
+      <div class="in2">
+        <div>
+          <p class="kick">Demande de projet en ligne</p>
+          <h2 class="h2">Votre idée arrive <em>déjà prête</em></h2>
+          <p>Pendant que vous tatouez, vous ne pouvez pas répondre au téléphone. Avec ce formulaire, le client envoie son idée, l’endroit, la taille et une photo d’inspiration. Vous recevez tout par mail ou SMS et vous rappelez quand vous avez fini.</p>
+          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire. La page simple n’en a pas besoin.</p>
+        </div>
+        <form data-demo>
+          <label>Style<div class="chips"><button class="on">Fin</button><button>Floral</button><button>Cover</button><button>Autre</button></div></label>
+          <label>Emplacement et taille<input type="text" placeholder="Avant-bras, 10 cm"></label>
+          <label>Photo d’inspiration<div class="drop">Déposer une image (démonstration)</div></label>
+          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
+          <button class="btn acc" type="submit">Envoyer mon projet</button>
+          <p class="ok">Projet envoyé (démonstration). Golden Needles vous rappelle pour fixer le rendez-vous.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="horaires" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><p class="kick">Horaires et accès</p><h2 class="h2">Passez <em>au shop</em></h2></div></div>
+    <div class="grid c3">
+      <div class="box rv">
+        <h3>Horaires</h3>
+        <table class="hours">
+          <tr data-day="1"><td>Lundi</td><td>10h-17h</td></tr>
+          <tr data-day="2"><td>Mardi</td><td>10h-17h</td></tr>
+          <tr data-day="3"><td>Mercredi</td><td>Fermé</td></tr>
+          <tr data-day="4"><td>Jeudi</td><td>10h-17h</td></tr>
+          <tr data-day="5"><td>Vendredi</td><td>10h-17h</td></tr>
+          <tr data-day="6"><td>Samedi</td><td>10h-17h</td></tr>
+          <tr data-day="0"><td>Dimanche</td><td>Fermé</td></tr>
+        </table>
+        <p class="muted" style="margin-top:12px">Horaires de la fiche Google.</p>
+      </div>
+      <div class="box rv">
+        <h3>Adresse</h3>
+        <p>5 rue Chantal<br>26000 Valence</p>
+        <p style="margin-top:18px"><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=5+rue+Chantal+26000+Valence" target="_blank" rel="noopener">Itinéraire</a></p>
+        <h3 style="margin-top:28px">Téléphone</h3>
+        <p><a href="tel:+33660748772" style="font-size:20px">06 60 74 87 72</a></p>
+      </div>
+      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=5+rue+Chantal,+26000+Valence&z=15&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap rv">
+    <p class="kick">Golden Needles · Valence</p>
+    <h2 class="h2">Une idée de tatouage ? <em>Parlons-en.</em></h2>
+    <div class="ctas"><a class="btn acc" href="tel:+33660748772">06 60 74 87 72</a><a class="btn ghost" href="sms:+33660748772">Envoyer un SMS</a></div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Golden Needles · Tattoo shop · Valence</span>
+  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+33660748772"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+  <a href="sms:+33660748772"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg>SMS</a>
+</div>
+
+<script>window.HORAIRES={1:[["10:00","17:00"]],2:[["10:00","17:00"]],4:[["10:00","17:00"]],5:[["10:00","17:00"]],6:[["10:00","17:00"]]};</script>
+<script src="../_commun/maquette.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
