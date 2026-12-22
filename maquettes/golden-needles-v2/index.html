@@ -55,7 +55,7 @@ nav .tel:hover{background:var(--or);color:var(--k)}
 .m .cap{left:0;padding-left:16px}
 
 /* Première planche */
-.planche{padding:var(--g) var(--pad) 0;display:flex;height:calc(100svh - 95px);min-height:600px;max-height:900px}
+.planche{position:relative;padding:var(--g) var(--pad) 0;display:flex;height:calc(100svh - 95px);min-height:600px;max-height:900px}
 .planche>.g{flex:0 0 40%;--c:110px}
 .planche .dr{flex:1;display:flex;flex-direction:column;gap:var(--g);margin-left:calc(var(--g) - 110px);min-width:0;position:relative}
 .titre{flex:1.55;position:relative;background:var(--k);--p:polygon(110px 0,100% 0,100% 100%,47px 100%);clip-path:var(--p);min-height:0}
@@ -74,8 +74,8 @@ h1 .b{font-size:min(20.6cqw,18.3svh)}
 .bas{flex:1;display:flex;min-height:0;margin-left:0}
 .bas>.m{flex:1;--p:polygon(47px 0,100% 0,calc(100% - 47px) 100%,0 100%);--c:47px}
 .bas>.d{flex:1;--c:47px;margin-left:calc(var(--g) - 47px)}
-.sfx b{display:block;font-weight:400}.sfx b:nth-child(2){margin-left:-.12em}.sfx b:nth-child(3){margin-left:-.24em}
-.sfx{position:absolute;z-index:5;left:-3.2vw;top:4%;font:400 clamp(44px,6.4vw,104px)/.86 DelaSfx;color:#fff;-webkit-text-stroke:clamp(7px,.8vw,12px) var(--k);paint-order:stroke fill;transform:rotate(9deg);pointer-events:none}
+.sfx b{display:block;font-weight:400}.sfx b:nth-child(2){margin-left:.1em}.sfx b:nth-child(3){margin-left:.2em}
+.sfx{position:absolute;z-index:5;left:calc(var(--pad) + 1.6vw);top:4%;font:400 clamp(40px,4.4vw,72px)/.86 DelaSfx;color:#fff;-webkit-text-stroke:clamp(7px,.8vw,12px) var(--k);paint-order:stroke fill;transform:rotate(-7deg);pointer-events:none}
 
 /* Bandeau des faits */
 .faits{margin:var(--g) var(--pad) 0;border:var(--t) solid var(--k);display:grid;grid-template-columns:repeat(4,1fr)}
@@ -135,7 +135,7 @@ input::placeholder{color:#666}
 .bx{border:var(--t) solid var(--k);padding:clamp(22px,2.6vw,38px)}
 .bx h3{font-size:25px;margin-bottom:14px}
 .infos .plan{grid-row:span 2;padding:0;min-height:440px}
-.plan iframe{border:0;width:100%;height:100%;display:block;filter:grayscale(1) contrast(1.1)}
+.plan iframe{border:0;width:100%;height:100%;display:block;filter:grayscale(1) contrast(1.6) brightness(.86)}
 table{border-collapse:collapse;width:100%}
 td{padding:6px 0}td+td{text-align:right}
 tr.auj td{background:var(--or);font-weight:700;padding-inline:8px}
@@ -165,7 +165,7 @@ dialog button{background:var(--or);color:var(--k);border:0;padding:11px 18px;fon
 @keyframes vg{from{transform:translate(-14%,0);opacity:0}}
 @keyframes vd{from{transform:translate(14%,0);opacity:0}}
 @keyframes vb{from{transform:translate(0,22%);opacity:0}}
-@keyframes pop{from{transform:rotate(9deg) scale(2);opacity:0}}
+@keyframes pop{from{transform:rotate(-7deg) scale(2);opacity:0}}
 @keyframes bz{0%{translate:-2px 1px}100%{translate:2px -1px}}
 @supports (animation-timeline:view()){
 .anim .yeux i{animation:oeil linear both;animation-timeline:view()}
@@ -188,7 +188,7 @@ h1 .a{font-size:13.7cqw}h1 .b{font-size:20.6cqw}
 .bas{order:2;flex:none;height:62vw}
 .bas>.m,.bas>.d{--c:34px}.bas>.m{--p:polygon(0 0,100% 0,calc(100% - 34px) 100%,0 100%)}.bas>.d{margin-left:calc(var(--g) - 34px)}
 .bas .cap{font-size:13px;line-height:1.2;padding:6px 8px}
-.sfx{left:auto;right:26px;top:auto;bottom:calc(62vw + 74px);font-size:16vw}
+.sfx{left:20px;top:auto;bottom:calc(100vw + 34px);font-size:13vw}
 .planche{position:relative;overflow-x:clip}
 .planche .dr{position:static}
 .faits{grid-template-columns:1fr 1fr;margin-inline:10px}
@@ -225,9 +225,10 @@ footer{padding-bottom:100px}
 
 <main id="haut">
 <div class="planche">
+  <span class="sfx" aria-hidden="true"><b>ジ</b><b>ジ</b><b>ジ</b></span>
   <button class="case g" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjV735v4BbmhPHdAxJHXhU5aXUespF4ti9m2pw6AcWVlu2dhUrBurTwtvFxWxZtN4CfINpdbJ1Il23RssKUAqScqePV4haFj90wR4w91xyisYbeTWfmwjgWWCPRHxnJekSeafs=w1600" data-cap="Bakugo, My Hero Academia, en couleur" aria-label="Agrandir la photo : Bakugo, My Hero Academia, en couleur"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjV735v4BbmhPHdAxJHXhU5aXUespF4ti9m2pw6AcWVlu2dhUrBurTwtvFxWxZtN4CfINpdbJ1Il23RssKUAqScqePV4haFj90wR4w91xyisYbeTWfmwjgWWCPRHxnJekSeafs=w1400" alt="Tatouage réalisé par Golden Needles : Bakugo, My Hero Academia, en couleur" referrerpolicy="no-referrer" fetchpriority="high" style="object-position:60% 35%"><span class="cap">Bakugo, My Hero Academia, en couleur</span></span></button>
   <div class="dr">
-    <span class="sfx" aria-hidden="true"><b>ジ</b><b>ジ</b><b>ジ</b></span>
+    
     <div class="titre"><div class="f"></div><div class="tx">
       <h1><span class="a">Tatoueur</span><span class="b">manga</span></h1>
       <p class="sous">Tony tatoue vos héros d’anime à Valence. Et aussi du réalisme, du floral, de l’ornemental.</p>
