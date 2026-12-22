@@ -100,9 +100,9 @@ section{padding:clamp(80px,11vw,150px) var(--pad) 0}
 .avis{display:grid;grid-template-columns:repeat(12,1fr);gap:46px 26px}
 .bulle{position:relative;margin:0}
 .bulle blockquote{margin:0;border:var(--t) solid var(--k);border-radius:50%/46%;padding:clamp(34px,4vw,56px) clamp(38px,4.6vw,70px);font:700 italic clamp(18px,1.55vw,22px)/1.36 Bulle,cursive;text-align:center;background:#fff;position:relative;text-wrap:balance;display:grid;place-items:center;min-height:250px}
-.bulle svg{position:absolute;width:54px;height:50px;left:24%;top:calc(100% - 9px);overflow:visible}
+.bulle svg{position:absolute;width:54px;height:50px;left:40%;top:calc(100% - 5px);overflow:visible}
 .bulle .q{position:relative}
-.bulle figcaption{margin:22px 0 0 calc(24% + 66px);font-size:15px;line-height:1.4}
+.bulle figcaption{margin:22px 0 0 calc(40% + 66px);font-size:15px;line-height:1.4}
 .bulle figcaption b{display:block}
 .b1{grid-column:1/8}.b2{grid-column:8/13;margin-top:70px}.b3{grid-column:1/6;margin-top:-20px}.b4{grid-column:6/13;margin-top:20px}
 .b1{--f:var(--or)}
@@ -162,10 +162,10 @@ dialog button{background:var(--or);color:var(--k);border:0;padding:11px 18px;fon
 .anim .titre{animation:vd .5s .2s cubic-bezier(.16,1,.3,1) both}
 .anim .bas>*{animation:vb .5s .36s cubic-bezier(.16,1,.3,1) both}.anim .bas>.d{animation-delay:.46s}
 .anim .sfx{animation:pop .3s .75s cubic-bezier(.2,1.6,.4,1) both,bz .09s 1.1s steps(2) 26}
-@keyframes vg{from{transform:translate(-14%,0);opacity:0}}
-@keyframes vd{from{transform:translate(14%,0);opacity:0}}
-@keyframes vb{from{transform:translate(0,22%);opacity:0}}
-@keyframes pop{from{transform:rotate(-7deg) scale(2);opacity:0}}
+@keyframes vg{from{transform:translate(-5%,0)}}
+@keyframes vd{from{transform:translate(5%,0)}}
+@keyframes vb{from{transform:translate(0,9%)}}
+@keyframes pop{from{transform:rotate(-7deg) scale(1.6)}}
 @keyframes bz{0%{translate:-2px 1px}100%{translate:2px -1px}}
 @supports (animation-timeline:view()){
 .anim .yeux i{animation:oeil linear both;animation-timeline:view()}
@@ -220,7 +220,7 @@ footer{padding-bottom:100px}
 </style>
 </head>
 <body>
-<div class="md"><span>Maquette gratuite préparée pour Golden Needles</span><a href="https://maison-dev.com/">Maison Dev</a></div>
+<div class="md"><span>Maquette pour Golden Needles</span><a href="https://maison-dev.com/">Maison Dev</a></div>
 <nav><a class="nom" href="#haut">Golden Needles</a><a class="l" href="#book">Le book</a><a class="l" href="#avis">Avis</a><a class="l" href="#projet">Votre projet</a><a class="l" href="#infos">Horaires et adresse</a><a class="tel" href="tel:+33660748772">Appeler</a></nav>
 
 <main id="haut">
