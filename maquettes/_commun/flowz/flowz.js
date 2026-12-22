@@ -7,7 +7,8 @@
   const root = document.documentElement;
   root.classList.add('js');
 
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches && !/[?&]anim=1/.test(location.search);
+  root.classList.toggle('calm', reduce);
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   const hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
   const motion = hasGsap && !reduce;
@@ -151,34 +152,13 @@
   }));
   $$('form[data-demo]').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); const ok = $('.ok', f); if (ok) ok.hidden = false; }));
 
-  if (!motion) { startCycle(); return; }
-
-  /* =================== motion =================== */
-  root.classList.add('motion');
-  gsap.registerPlugin(ScrollTrigger);
-
-  if (typeof window.Lenis === 'function') {
-    lenis = new Lenis({ lerp: 0.1, smoothWheel: true });
-    lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add(time => lenis.raf(time * 1000));
-    gsap.ticker.lagSmoothing(0);
-  }
-  $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
-    const id = a.getAttribute('href');
-    if (!id || id.length < 2) return;
-    const target = document.querySelector(id);
-    if (!target) return;
-    e.preventDefault();
-    if (lenis) lenis.scrollTo(target, { duration: 1.6 }); else target.scrollIntoView({ behavior: 'smooth' });
-  }));
-
   /* ---------- hero: zoom through the logo flower ---------- */
   const hero = $('.hero'), stage = $('.hero__stage'), hsvg = $('.hero__svg');
   const hbg = $('.hero__photobg'), hshade = $('.hero__shade'), over = $('.hero__over');
   const hfade = $$('.hero__fade'), hstate = $('.hero__statement'), hdLogo = $('.hd__logo');
   const logos = $$('.hero__logo'), wins = $$('.hero__win');
   const uses = $$('.lg-u'), peaks = $$('.pk');
-  const zEase = gsap.parseEase('power1.inOut');
+  const zEase = t => (t < 0.5 ? 2 * t * t : 1 - 2 * (1 - t) * (1 - t));
   let hlogo = logos[0], hwin = wins[0], LW = 1, LH = 1, FCX = 0, FCY = 0, RMIN = 1;
   let W = 0, H = 0, A = 1, FX = 0, FY = 0, SMAX = 10, PX = 0, PY = 0, PW = 1, PH = 1;
 
@@ -246,6 +226,34 @@
     hshade.setAttribute('opacity', (clamp01((p - 0.55) / 0.35)).toFixed(3));
     hdLogo.style.opacity = p > 0.97 ? '1' : '0';
   }
+
+  if (!motion) {
+    heroLayout();
+    window.addEventListener('resize', heroLayout);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(heroLayout);
+    const top = () => { hdLogo.style.opacity = window.scrollY > hero.offsetHeight * 0.7 ? '1' : '0'; };
+    window.addEventListener('scroll', top, { passive: true }); top();
+    startCycle(); return;
+  }
+
+  /* =================== motion =================== */
+  root.classList.add('motion');
+  gsap.registerPlugin(ScrollTrigger);
+
+  if (typeof window.Lenis === 'function') {
+    lenis = new Lenis({ lerp: 0.1, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(time => lenis.raf(time * 1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+  $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    if (!id || id.length < 2) return;
+    const target = document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    if (lenis) lenis.scrollTo(target, { duration: 1.6 }); else target.scrollIntoView({ behavior: 'smooth' });
+  }));
 
   heroLayout();
   ScrollTrigger.create({ trigger: hero, start: 'top top', end: 'bottom bottom', onUpdate: self => heroRender(self.progress) });

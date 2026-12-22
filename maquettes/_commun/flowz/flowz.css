@@ -287,9 +287,7 @@ body.menu-open{overflow:hidden}
 .ft__legal{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;padding-block:22px max(22px,env(safe-area-inset-bottom,0px));margin-top:clamp(28px,4vw,48px);border-top:1px solid var(--line);color:var(--cream-2)}
 .ft__legal a:hover{color:var(--cream)}
 
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
-}
+.calm *,.calm *::before,.calm *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 /* ---------- compléments maquettes ---------- */
 .hero__svg{overflow:visible}
 .hero__logo[hidden],.hero__win[hidden]{display:none}
