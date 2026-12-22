@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash);
+if(/[?&]anim=1/.test(location.search)||!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Golden Needles · Tatoueur manga et anime à Valence</title>
+<meta name="description" content="Tony, tatoueur à Valence, spécialisé dans l’anime et le manga. Aussi réalisme, floral et ornemental. 5 rue de Chantal, 4,9/5 sur 307 avis Google.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#FFC400">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFC400'/%3E%3Cpath d='M52 8L24 36l4 4zM22 38l-12 18 18-12z' fill='%230B0B0B'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Dela;src:url(/fonts/dela-gothic-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:DelaSfx;src:url(/fonts/dela-gothic-one-sfx.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Zen;font-weight:400;src:url(/fonts/zen-kaku-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Zen;font-weight:700;src:url(/fonts/zen-kaku-700.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Bulle;src:url(/fonts/comic-neue-700-italic.woff2) format("woff2");font-display:swap}
+:root{--k:#0B0B0B;--w:#fff;--or:#FFC400;--gris:#5A5A5A;--g:10px;--t:4px;--c:64px;--pad:clamp(14px,2.4vw,34px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{background:var(--w);color:var(--k);font:400 17px/1.6 Zen,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Dela,sans-serif;font-weight:400;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(34px,6vw,84px)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--or);outline-offset:3px;box-shadow:0 0 0 3px var(--k)}
+
+.md{background:var(--k);color:#fff;font-size:13px;line-height:1.4;padding:8px var(--pad);display:flex;justify-content:space-between;gap:16px}
+.md a{white-space:nowrap}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:var(--t) solid var(--k);display:flex;align-items:center;gap:26px;padding:0 0 0 var(--pad);height:58px}
+nav .nom{font:400 19px/1 Dela;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .l{text-decoration:none;font-weight:700;font-size:16px}
+nav .l:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+nav .tel{align-self:stretch;display:flex;align-items:center;background:var(--k);color:#fff;padding:0 22px;font-weight:700;text-decoration:none}
+nav .tel:hover{background:var(--or);color:var(--k)}
+
+/* Une case de manga : contour noir + image, découpés sur le même biais */
+.case{position:relative;display:block;border:0;padding:0;background:var(--k);clip-path:var(--p);min-width:0;cursor:zoom-in;text-align:left}
+.case .in{position:absolute;inset:var(--t);clip-path:var(--p);overflow:hidden;background:#ddd radial-gradient(circle,#0B0B0B 1.3px,transparent 1.6px) 0 0/8px 8px}
+.case img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.case:hover img{transform:scale(1.04)}
+.case.ko img{visibility:hidden}
+.cap{position:absolute;left:0;bottom:0;background:#fff;border:solid var(--k);border-width:3px 3px 0 0;font-weight:700;font-size:14px;line-height:1.25;padding:7px 12px 8px;max-width:82%}
+.case.d .cap{left:var(--c)}
+.case:focus-visible{outline:0}.case:focus-visible .cap{background:var(--or)}
+.g{--p:polygon(0 0,100% 0,calc(100% - var(--c)) 100%,0 100%)}
+.m{--p:polygon(var(--c) 0,100% 0,calc(100% - var(--c)) 100%,0 100%)}
+.d{--p:polygon(var(--c) 0,100% 0,100% 100%,0 100%)}
+.cap{z-index:1}
+.rang{display:flex}
+.rang>*+*{margin-left:calc(var(--g) - var(--c))}
+.m .cap{left:0;padding-left:16px}
+
+/* Première planche */
+.planche{padding:var(--g) var(--pad) 0;display:flex;height:calc(100svh - 95px);min-height:600px;max-height:900px}
+.planche>.g{flex:0 0 40%;--c:110px}
+.planche .dr{flex:1;display:flex;flex-direction:column;gap:var(--g);margin-left:calc(var(--g) - 110px);min-width:0;position:relative}
+.titre{flex:1.55;position:relative;background:var(--k);--p:polygon(110px 0,100% 0,100% 100%,47px 100%);clip-path:var(--p);min-height:0}
+.titre .f{position:absolute;inset:var(--t);clip-path:var(--p);background:var(--or)}
+.titre .f:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#0B0B0B 2.3px,transparent 2.7px) 0 0/11px 11px;-webkit-mask:linear-gradient(325deg,#000 0,transparent 27%);mask:linear-gradient(325deg,#000 0,transparent 27%);opacity:.9}
+.titre .tx{position:absolute;inset:0;padding:clamp(18px,2.6vw,38px) clamp(18px,2.4vw,36px) clamp(18px,2.4vw,32px) 128px;display:flex;flex-direction:column;justify-content:flex-end;container-type:inline-size}
+h1{text-transform:uppercase;line-height:.92}
+h1 span{display:block;white-space:nowrap}
+h1 .a{font-size:min(13.7cqw,12.2svh)}
+h1 .b{font-size:min(20.6cqw,18.3svh)}
+.sous{font-size:clamp(16px,1.45vw,20px);line-height:1.45;font-weight:700;margin:16px 0 18px;max-width:34em}
+.act{display:flex;flex-wrap:wrap;gap:12px}
+.bt{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border:3px solid var(--k);background:var(--k);color:#fff;font-weight:700;font-size:18px;text-decoration:none;cursor:pointer}
+.bt.b{background:#fff;color:var(--k)}
+.bt:hover{background:#fff;color:var(--k)}.bt.b:hover{background:var(--k);color:#fff}
+.bas{flex:1;display:flex;min-height:0;margin-left:0}
+.bas>.m{flex:1;--p:polygon(47px 0,100% 0,calc(100% - 47px) 100%,0 100%);--c:47px}
+.bas>.d{flex:1;--c:47px;margin-left:calc(var(--g) - 47px)}
+.sfx b{display:block;font-weight:400}.sfx b:nth-child(2){margin-left:-.12em}.sfx b:nth-child(3){margin-left:-.24em}
+.sfx{position:absolute;z-index:5;left:-3.2vw;top:4%;font:400 clamp(44px,6.4vw,104px)/.86 DelaSfx;color:#fff;-webkit-text-stroke:clamp(7px,.8vw,12px) var(--k);paint-order:stroke fill;transform:rotate(9deg);pointer-events:none}
+
+/* Bandeau des faits */
+.faits{margin:var(--g) var(--pad) 0;border:var(--t) solid var(--k);display:grid;grid-template-columns:repeat(4,1fr)}
+.faits p{padding:16px 20px;line-height:1.4}
+.faits p+p{border-left:var(--t) solid var(--k)}
+.faits b{display:block;font:400 clamp(19px,1.7vw,25px)/1.2 Dela}
+
+section{padding:clamp(80px,11vw,150px) var(--pad) 0}
+.tete{display:grid;grid-template-columns:1.5fr 1fr;gap:20px 60px;align-items:end;margin-bottom:34px}
+.tete p{max-width:36em}
+.book{display:grid;gap:var(--g)}
+.r1{height:clamp(420px,47vw,680px)}.r1>:nth-child(1){flex:1.35}.r1>*{flex:1}
+.r2{height:clamp(420px,46vw,660px)}.r2>*{flex:1}.r2>:nth-child(2){flex:1.3}
+.r3{height:clamp(340px,34vw,500px)}.r3>*{flex:1}.r3>:nth-child(1){flex:1.25}
+
+/* Bande de regards */
+.yeux{display:flex;height:clamp(120px,17vw,250px);margin:0 calc(-1*var(--pad))}
+.yeux .case{flex:1;cursor:default}
+.yeux i{position:absolute;inset:0;background-repeat:no-repeat;filter:grayscale(1) contrast(1.15)}
+
+/* Avis en bulles */
+.avis{display:grid;grid-template-columns:repeat(12,1fr);gap:46px 26px}
+.bulle{position:relative;margin:0}
+.bulle blockquote{margin:0;border:var(--t) solid var(--k);border-radius:50%/46%;padding:clamp(34px,4vw,56px) clamp(38px,4.6vw,70px);font:700 italic clamp(18px,1.55vw,22px)/1.36 Bulle,cursive;text-align:center;background:#fff;position:relative;text-wrap:balance;display:grid;place-items:center;min-height:250px}
+.bulle svg{position:absolute;width:54px;height:50px;left:24%;top:calc(100% - 9px);overflow:visible}
+.bulle .q{position:relative}
+.bulle figcaption{margin:22px 0 0 calc(24% + 66px);font-size:15px;line-height:1.4}
+.bulle figcaption b{display:block}
+.b1{grid-column:1/8}.b2{grid-column:8/13;margin-top:70px}.b3{grid-column:1/6;margin-top:-20px}.b4{grid-column:6/13;margin-top:20px}
+.b1{--f:var(--or)}
+.b1 blockquote{font-size:clamp(20px,2vw,28px);background:var(--or)}
+
+/* Projet */
+.projet{margin-top:clamp(80px,11vw,150px);padding:clamp(60px,8vw,110px) var(--pad);background:var(--k);color:#fff;position:relative;overflow:hidden}
+.projet .duo{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(34px,5vw,80px);align-items:center;margin-top:40px}
+fieldset{border:0;padding:0;margin:0 0 26px;min-width:0}
+legend,.lab{font-weight:700;font-size:18px;margin-bottom:10px;display:block;padding:0}
+.ch{display:flex;flex-wrap:wrap;gap:9px}
+.ch label{position:relative;cursor:pointer}
+.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.ch span{display:block;border:3px solid #fff;padding:8px 16px;font-weight:700}
+.ch label:hover span{background:#333}
+.ch input:checked+span{background:var(--or);border-color:var(--or);color:var(--k)}
+.ch input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+input[type=range]{width:100%;max-width:440px;accent-color:var(--or);height:32px}
+input[type=text]{width:100%;max-width:520px;background:#fff;color:var(--k);border:0;font:inherit;padding:13px 16px}
+input::placeholder{color:#666}
+.msg{position:relative;color:var(--k)}
+.msg p{background:#fff;border-radius:50%/42%;padding:clamp(54px,6vw,84px) clamp(40px,5vw,72px);font:700 italic clamp(20px,1.9vw,27px)/1.35 Bulle,cursive;text-align:center;min-height:330px;display:grid;place-items:center}
+.msg svg{position:absolute;right:22%;top:calc(100% - 7px);width:60px;height:60px}
+.envoi{margin-top:58px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.projet .bt{background:var(--or);border-color:var(--or);color:var(--k)}.projet .bt:hover{background:#fff;border-color:#fff}
+.note{font-size:15px;color:#CFCFCF;max-width:34em}
+
+/* Infos */
+.infos{display:grid;grid-template-columns:1fr 1.6fr;gap:var(--g)}
+.bx{border:var(--t) solid var(--k);padding:clamp(22px,2.6vw,38px)}
+.bx h3{font-size:25px;margin-bottom:14px}
+.infos .plan{grid-row:span 2;padding:0;min-height:440px}
+.plan iframe{border:0;width:100%;height:100%;display:block;filter:grayscale(1) contrast(1.1)}
+table{border-collapse:collapse;width:100%}
+td{padding:6px 0}td+td{text-align:right}
+tr.auj td{background:var(--or);font-weight:700;padding-inline:8px}
+.etat{font-weight:700;margin-bottom:12px}
+.adr{font-size:19px;margin-bottom:18px}
+
+.fin{margin:var(--g) var(--pad) 0;position:relative;border:var(--t) solid var(--k);overflow:hidden;text-align:center;padding:clamp(80px,12vw,170px) 20px;background:repeating-conic-gradient(from 0deg at 50% 50%,#0B0B0B 0 .7deg,#fff .7deg 2.3deg,#0B0B0B 2.3deg 2.7deg,#fff 2.7deg 5.2deg)}
+.fin:before{content:"";position:absolute;inset:-6%;background:radial-gradient(closest-side,#fff 62%,transparent 100%)}
+.fin>*{position:relative}
+.fin h2{font-size:clamp(44px,9vw,132px)}
+.fin p{font-size:20px;font-weight:700;margin:14px 0 26px}
+.fin .act{justify-content:center}
+footer{padding:26px var(--pad) 34px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 30px;font-size:14px;color:var(--gris)}
+.appel{display:none}
+
+dialog{border:0;padding:0;margin:auto;background:none;max-width:100vw;max-height:100dvh}
+dialog::backdrop{background:rgba(11,11,11,.93)}
+dialog img{max-width:94vw;max-height:80dvh;border:var(--t) solid #fff}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#fff;padding-top:12px;font-weight:700}
+dialog button{background:var(--or);color:var(--k);border:0;padding:11px 18px;font-weight:700;cursor:pointer}
+
+/* Mouvement : les cases claquent en place, la machine vibre */
+.anim .planche>.g{animation:vg .5s .05s cubic-bezier(.16,1,.3,1) both}
+.anim .titre{animation:vd .5s .2s cubic-bezier(.16,1,.3,1) both}
+.anim .bas>*{animation:vb .5s .36s cubic-bezier(.16,1,.3,1) both}.anim .bas>.d{animation-delay:.46s}
+.anim .sfx{animation:pop .3s .75s cubic-bezier(.2,1.6,.4,1) both,bz .09s 1.1s steps(2) 26}
+@keyframes vg{from{transform:translate(-14%,0);opacity:0}}
+@keyframes vd{from{transform:translate(14%,0);opacity:0}}
+@keyframes vb{from{transform:translate(0,22%);opacity:0}}
+@keyframes pop{from{transform:rotate(9deg) scale(2);opacity:0}}
+@keyframes bz{0%{translate:-2px 1px}100%{translate:2px -1px}}
+@supports (animation-timeline:view()){
+.anim .yeux i{animation:oeil linear both;animation-timeline:view()}
+@keyframes oeil{from{transform:translateX(-5%) scale(1.12)}to{transform:translateX(5%) scale(1.12)}}
+}
+html:not(.anim){scroll-behavior:auto}
+
+@media (max-width:860px){
+:root{--c:34px;--g:7px;--t:3px}
+nav .l{display:none}nav .tel{padding:0 18px}
+.md span:first-child{flex:1}
+.planche{flex-direction:column;height:auto;max-height:none;min-height:0;gap:var(--g);padding-inline:10px}
+.planche .dr{margin:0;display:contents}
+.titre{order:0;flex:none;--p:polygon(0 0,100% 0,100% calc(100% - 26px),0 100%)}
+.titre .tx{position:relative;padding:22px 18px 44px}
+h1 .a{font-size:13.7cqw}h1 .b{font-size:20.6cqw}
+.sous{margin:12px 0 14px}
+.titre .tx .act .bt{flex:1;justify-content:center;padding:0 12px;white-space:nowrap}
+.planche>.g{order:1;flex:none;height:88vw;margin-top:-26px;--c:0px;--p:polygon(0 26px,100% 0,100% 100%,0 100%)}
+.bas{order:2;flex:none;height:62vw}
+.bas>.m,.bas>.d{--c:34px}.bas>.m{--p:polygon(0 0,100% 0,calc(100% - 34px) 100%,0 100%)}.bas>.d{margin-left:calc(var(--g) - 34px)}
+.bas .cap{font-size:13px;line-height:1.2;padding:6px 8px}
+.sfx{left:auto;right:26px;top:auto;bottom:calc(62vw + 74px);font-size:16vw}
+.planche{position:relative;overflow-x:clip}
+.planche .dr{position:static}
+.faits{grid-template-columns:1fr 1fr;margin-inline:10px}
+.faits p{padding:12px 14px;font-size:15px}
+.faits p:nth-child(3){border-left:0}.faits p:nth-child(n+3){border-top:var(--t) solid var(--k)}
+section{padding-inline:10px}
+.tete{grid-template-columns:1fr;padding-inline:6px}
+.r1,.r2,.r3{height:auto;flex-wrap:wrap;gap:var(--g) 0}
+.r1>*{height:66vw}
+.r1>:nth-child(1){flex:0 0 100%;height:104vw;--p:polygon(0 0,100% 0,100% 100%,0 100%)}
+.r1>:nth-child(n+2){flex:0 0 calc(50% + 13px)}
+.r1>:nth-child(2){margin-left:0;--p:polygon(0 0,100% 0,calc(100% - var(--c)) 100%,0 100%)}
+.r2>*{flex:0 0 100%!important;margin-left:0!important;height:100vw;--p:none;clip-path:none}
+.r2 .in,.r3 .in{clip-path:none}
+.r2.rang .cap,.r3.rang .cap{left:0}
+.r3{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}.r3>*{margin:0!important;height:62vw;clip-path:none}
+.yeux{margin-inline:-10px;flex-wrap:wrap;height:auto;gap:var(--g) 0}.yeux .case{flex:0 0 100%;height:27vw;margin:0!important;--p:none}.yeux .case:nth-child(3){display:none}
+.avis{display:block}.bulle{margin:0 0 34px!important}.bulle blockquote{border-radius:44px;padding:26px 22px;min-height:0;font-size:19px!important}
+.bulle svg{left:34px}.bulle figcaption{margin-left:100px;margin-top:14px}
+.projet{padding-inline:16px}.projet .duo{grid-template-columns:1fr}
+.msg p{border-radius:44px;min-height:220px;padding:34px 24px}
+.infos{grid-template-columns:1fr}.infos .plan{min-height:320px}
+.fin{margin-inline:10px}
+footer{padding-bottom:100px}
+.appel{display:grid;grid-template-columns:1fr 1fr;position:fixed;z-index:30;inset:auto 0 0;border-top:var(--t) solid var(--k);transform:translateY(110%);transition:transform .25s;padding-bottom:env(safe-area-inset-bottom);background:var(--k)}
+.appel.on{transform:none}
+.appel a{min-height:58px;display:grid;place-items:center;font-weight:700;font-size:18px;text-decoration:none;background:var(--k);color:#fff}.appel a+a{background:var(--or);color:var(--k)}
+}
+</style>
+</head>
+<body>
+<div class="md"><span>Maquette gratuite préparée pour Golden Needles</span><a href="https://maison-dev.com/">Maison Dev</a></div>
+<nav><a class="nom" href="#haut">Golden Needles</a><a class="l" href="#book">Le book</a><a class="l" href="#avis">Avis</a><a class="l" href="#projet">Votre projet</a><a class="l" href="#infos">Horaires et adresse</a><a class="tel" href="tel:+33660748772">Appeler</a></nav>
+
+<main id="haut">
+<div class="planche">
+  <button class="case g" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjV735v4BbmhPHdAxJHXhU5aXUespF4ti9m2pw6AcWVlu2dhUrBurTwtvFxWxZtN4CfINpdbJ1Il23RssKUAqScqePV4haFj90wR4w91xyisYbeTWfmwjgWWCPRHxnJekSeafs=w1600" data-cap="Bakugo, My Hero Academia, en couleur" aria-label="Agrandir la photo : Bakugo, My Hero Academia, en couleur"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjV735v4BbmhPHdAxJHXhU5aXUespF4ti9m2pw6AcWVlu2dhUrBurTwtvFxWxZtN4CfINpdbJ1Il23RssKUAqScqePV4haFj90wR4w91xyisYbeTWfmwjgWWCPRHxnJekSeafs=w1400" alt="Tatouage réalisé par Golden Needles : Bakugo, My Hero Academia, en couleur" referrerpolicy="no-referrer" fetchpriority="high" style="object-position:60% 35%"><span class="cap">Bakugo, My Hero Academia, en couleur</span></span></button>
+  <div class="dr">
+    <span class="sfx" aria-hidden="true"><b>ジ</b><b>ジ</b><b>ジ</b></span>
+    <div class="titre"><div class="f"></div><div class="tx">
+      <h1><span class="a">Tatoueur</span><span class="b">manga</span></h1>
+      <p class="sous">Tony tatoue vos héros d’anime à Valence. Et aussi du réalisme, du floral, de l’ornemental.</p>
+      <div class="act"><a class="bt" href="tel:+33660748772">06 60 74 87 72</a><a class="bt b" href="#book">Voir le book</a></div>
+    </div></div>
+    <div class="bas">
+      <button class="case m" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wjhotg4UZCC1rKUrYK3w0o8au9qs2NyOHS1XF4MWvt1NlYp8V-DZB78eoYLWuyUtfbbAZz8jyMmMsrTN3c8cffF28lph2drP3ZpO4-A-MZvYirmuYoP8hVXVlAb0hgTzX8skoL6dg=w1600" data-cap="Deux cases Dragon Ball, sur le mollet" aria-label="Agrandir la photo : Deux cases Dragon Ball, sur le mollet"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wjhotg4UZCC1rKUrYK3w0o8au9qs2NyOHS1XF4MWvt1NlYp8V-DZB78eoYLWuyUtfbbAZz8jyMmMsrTN3c8cffF28lph2drP3ZpO4-A-MZvYirmuYoP8hVXVlAb0hgTzX8skoL6dg=w1000" alt="Tatouage réalisé par Golden Needles : Deux cases Dragon Ball, sur le mollet" referrerpolicy="no-referrer" fetchpriority="high" style="object-position:50% 40%"><span class="cap">Deux cases Dragon Ball, sur le mollet</span></span></button>
+      <button class="case d" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjFbo37U9YZ31XvXNv19cQmjOpWhvzwViLYBkk8cMaYl-HwAwkc3KuCwwmccggHt0uNblJWtIRhdxnV_br6NCuoKVzU_k3gFsqBrApYDtlzZCKmiE0O2gNq2npLV7ZhDaZhTFXV=w1600" data-cap="Deku, My Hero Academia" aria-label="Agrandir la photo : Deku, My Hero Academia"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjFbo37U9YZ31XvXNv19cQmjOpWhvzwViLYBkk8cMaYl-HwAwkc3KuCwwmccggHt0uNblJWtIRhdxnV_br6NCuoKVzU_k3gFsqBrApYDtlzZCKmiE0O2gNq2npLV7ZhDaZhTFXV=w1000" alt="Tatouage réalisé par Golden Needles : Deku, My Hero Academia" referrerpolicy="no-referrer" fetchpriority="high" style="object-position:50% 42%"><span class="cap">Deku, My Hero Academia</span></span></button>
+    </div>
+  </div>
+</div>
+<div class="faits">
+  <p><b>4,9 sur 5</b>307 avis Google</p>
+  <p><b data-etat>10h à 17h</b>lun, mar, jeu, ven, sam</p>
+  <p><b>5 rue de Chantal</b>26000 Valence</p>
+  <p><b>Depuis Lyon</b>et la Bourgogne, des clients font la route</p>
+</div>
+
+<section id="book">
+  <div class="tete"><h2>Le book de Tony</h2><p>Ses pièces, photographiées au shop. Touchez une case pour voir la pièce en grand.</p></div>
+  <div class="book">
+    <div class="rang r1"><button class="case g" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgmp-r9eVgjKJqqN6qY4WCvxXI23O9eKuTru29uUZ9Ij8rw1pA6JyC_VtEA7LYGiGmPx2grPz4ZlUazSd9cbg4Rcs8Sa04dk_XxiGBUzn-YouWkqiEGl03ctEZbjUcV5dvy9piP=w1600" data-cap="Edward Elric, Fullmetal Alchemist" aria-label="Agrandir la photo : Edward Elric, Fullmetal Alchemist"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgmp-r9eVgjKJqqN6qY4WCvxXI23O9eKuTru29uUZ9Ij8rw1pA6JyC_VtEA7LYGiGmPx2grPz4ZlUazSd9cbg4Rcs8Sa04dk_XxiGBUzn-YouWkqiEGl03ctEZbjUcV5dvy9piP=w1400" alt="Tatouage réalisé par Golden Needles : Edward Elric, Fullmetal Alchemist" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 40%"><span class="cap">Edward Elric, Fullmetal Alchemist</span></span></button><button class="case m" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WinDVepKS-b-EhDKtj-rFhwSVNi6xxekWQzYoNCrMc0tQHww3X-LNCRGGI4n0QG-axRYNtMOcBfu6kf80vRdSxdE0iLVybXTIBUTeJjpMF2x6N3wvgBGhxjF87vluwm8GKh_8GeGKYtivZK=w1600" data-cap="Anime, sur le mollet" aria-label="Agrandir la photo : Anime, sur le mollet"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WinDVepKS-b-EhDKtj-rFhwSVNi6xxekWQzYoNCrMc0tQHww3X-LNCRGGI4n0QG-axRYNtMOcBfu6kf80vRdSxdE0iLVybXTIBUTeJjpMF2x6N3wvgBGhxjF87vluwm8GKh_8GeGKYtivZK=w900" alt="Tatouage réalisé par Golden Needles : Anime, sur le mollet" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 55%"><span class="cap">Anime, sur le mollet</span></span></button><button class="case d" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WiMDm29mPIZQrQH-zpkQrpnmQ0HBZixhdyNp2auE-srsOAsClMRloxax8O3HOaGEzat4Z1Zq4Yk4DNS-isWWUYB_KWHnsJw0GxMBjzo4_WuPzRoBwMyM0eAzQ51eTRTIjnzMIztbJXWlIKu=w1600" data-cap="Marque de Berserk et fleurs, sur la nuque" aria-label="Agrandir la photo : Marque de Berserk et fleurs, sur la nuque"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiMDm29mPIZQrQH-zpkQrpnmQ0HBZixhdyNp2auE-srsOAsClMRloxax8O3HOaGEzat4Z1Zq4Yk4DNS-isWWUYB_KWHnsJw0GxMBjzo4_WuPzRoBwMyM0eAzQ51eTRTIjnzMIztbJXWlIKu=w900" alt="Tatouage réalisé par Golden Needles : Marque de Berserk et fleurs, sur la nuque" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 45%"><span class="cap">Marque de Berserk et fleurs, sur la nuque</span></span></button></div>
+    <div class="rang yeux" aria-hidden="true">
+      <span class="case g"><span class="in"><i style="background-image:url(https://lh3.googleusercontent.com/grass-cs/AL4_8Wgmp-r9eVgjKJqqN6qY4WCvxXI23O9eKuTru29uUZ9Ij8rw1pA6JyC_VtEA7LYGiGmPx2grPz4ZlUazSd9cbg4Rcs8Sa04dk_XxiGBUzn-YouWkqiEGl03ctEZbjUcV5dvy9piP=w1600);background-size:250%;background-position:53% 31%"></i></span></span>
+      <span class="case m"><span class="in"><i style="background-image:url(https://lh3.googleusercontent.com/grass-cs/AL4_8WjFbo37U9YZ31XvXNv19cQmjOpWhvzwViLYBkk8cMaYl-HwAwkc3KuCwwmccggHt0uNblJWtIRhdxnV_br6NCuoKVzU_k3gFsqBrApYDtlzZCKmiE0O2gNq2npLV7ZhDaZhTFXV=w1600);background-size:250%;background-position:52% 47%"></i></span></span>
+      <span class="case d"><span class="in"><i style="background-image:url(https://lh3.googleusercontent.com/grass-cs/AL4_8WjUhelekv_1tFs9qT9gHpONzBhkdlpiqmVldc690CfNBPviqzeqqjuxXgk_z1xK49hc4Vn2t7Kr6AasLvbYZOKsoE09MYqENhU2GHfbC7vwQNeoO3PGQmvGMse16PVJVOFFS29FPXbNzCJr=w1600);background-size:250%;background-position:48% 30%"></i></span></span>
+    </div>
+    <div class="rang r2"><button class="case g" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjUhelekv_1tFs9qT9gHpONzBhkdlpiqmVldc690CfNBPviqzeqqjuxXgk_z1xK49hc4Vn2t7Kr6AasLvbYZOKsoE09MYqENhU2GHfbC7vwQNeoO3PGQmvGMse16PVJVOFFS29FPXbNzCJr=w1600" data-cap="Vampire" aria-label="Agrandir la photo : Vampire"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjUhelekv_1tFs9qT9gHpONzBhkdlpiqmVldc690CfNBPviqzeqqjuxXgk_z1xK49hc4Vn2t7Kr6AasLvbYZOKsoE09MYqENhU2GHfbC7vwQNeoO3PGQmvGMse16PVJVOFFS29FPXbNzCJr=w1200" alt="Tatouage réalisé par Golden Needles : Vampire" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 30%"><span class="cap">Vampire</span></span></button><button class="case d" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WiphZC8ynQRF_sh7D2B-8i8J5_yiCxnhQw0ACDP1MvJMv3fNGcDxjTCyS0rj-UqvmiUH_88C9HAYHyXPuqIRaUQt2i_fh-cYBkHM9K2j5VPFfrMTCIKuPdfESl1A_bL8wvhjZWkE88LFRUB=w1600" data-cap="Portrait et fleurs, sur le bras" aria-label="Agrandir la photo : Portrait et fleurs, sur le bras"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiphZC8ynQRF_sh7D2B-8i8J5_yiCxnhQw0ACDP1MvJMv3fNGcDxjTCyS0rj-UqvmiUH_88C9HAYHyXPuqIRaUQt2i_fh-cYBkHM9K2j5VPFfrMTCIKuPdfESl1A_bL8wvhjZWkE88LFRUB=w1200" alt="Tatouage réalisé par Golden Needles : Portrait et fleurs, sur le bras" referrerpolicy="no-referrer" loading="lazy" style="object-position:40% 45%"><span class="cap">Portrait et fleurs, sur le bras</span></span></button></div>
+    <div class="rang r3"><button class="case g" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgm1OV52po513Tx_OTDXj7uev4qti4NbDQMHEJCG05UuDInJR33firOxNefg6KlWNB6JkqcpHV0Z6A1jlkYvHxlB6znpxhwS2g0v5RhZkf8Cl59rLnuvsbAg9nZ_DMSIvOa3VjN00EqKQEx=w1600" data-cap="Un regard cadré entre les mains" aria-label="Agrandir la photo : Un regard cadré entre les mains"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgm1OV52po513Tx_OTDXj7uev4qti4NbDQMHEJCG05UuDInJR33firOxNefg6KlWNB6JkqcpHV0Z6A1jlkYvHxlB6znpxhwS2g0v5RhZkf8Cl59rLnuvsbAg9nZ_DMSIvOa3VjN00EqKQEx=w900" alt="Tatouage réalisé par Golden Needles : Un regard cadré entre les mains" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 50%"><span class="cap">Un regard cadré entre les mains</span></span></button><button class="case d" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WghCnF2jS4x0nslwDIZEbbVEIFoFjWZx6gyTclD6igVd-EDN6DZdFFu2jv1sBbH23pPWbAUbRjeW0giqeUj-CpYrKxN4RSPzmSTp4Nmu82fyiJO7dS5TNpj9uhJ7NinTZJLwpUllQ=w1600" data-cap="Un prénom, sur le poignet" aria-label="Agrandir la photo : Un prénom, sur le poignet"><span class="in"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WghCnF2jS4x0nslwDIZEbbVEIFoFjWZx6gyTclD6igVd-EDN6DZdFFu2jv1sBbH23pPWbAUbRjeW0giqeUj-CpYrKxN4RSPzmSTp4Nmu82fyiJO7dS5TNpj9uhJ7NinTZJLwpUllQ=w900" alt="Tatouage réalisé par Golden Needles : Un prénom, sur le poignet" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 60%"><span class="cap">Un prénom, sur le poignet</span></span></button></div>
+  </div>
+</section>
+
+<section id="avis">
+  <div class="tete"><h2>Ils sont passés sous l’aiguille</h2><p>Quelques-uns des 307 avis laissés sur Google.</p></div>
+  <div class="avis">
+    <figure class="bulle b1"><blockquote><span class="q">[…] l’aller / retour depuis Lyon pour que ce soit lui qui me tatoue. Je recommande vraiment Tony !!</span><svg viewBox="0 0 54 50" aria-hidden="true"><path d="M4 0Q14 30 48 48Q40 24 42 0" fill="var(--f,#fff)" stroke="#0B0B0B" stroke-width="4"/></svg></blockquote><figcaption><b>Justine B.</b>avis Google, mai 2026</figcaption></figure>
+    <figure class="bulle b2"><blockquote><span class="q">Très satisfait de mon expérience, pour un cover ! […] Le résultat est vraiment propre, les détails sont soignés et le rendu est au rendez-vous.</span><svg viewBox="0 0 54 50" aria-hidden="true"><path d="M4 0Q14 30 48 48Q40 24 42 0" fill="var(--f,#fff)" stroke="#0B0B0B" stroke-width="4"/></svg></blockquote><figcaption><b>Adam L.</b>avis Google, octobre 2026</figcaption></figure>
+    <figure class="bulle b3"><blockquote><span class="q">Il a rapidement compris ce que je recherchais lorsqu’on s’est rencontré pour définir le projet […]</span><svg viewBox="0 0 54 50" aria-hidden="true"><path d="M4 0Q14 30 48 48Q40 24 42 0" fill="var(--f,#fff)" stroke="#0B0B0B" stroke-width="4"/></svg></blockquote><figcaption><b>Morgane C., tatouage floral</b>avis Google, septembre 2026</figcaption></figure>
+    <figure class="bulle b4"><blockquote><span class="q">Les traits sont très fins, les détails des fleurs sont magnifiques et le rendu est vraiment élégant.</span><svg viewBox="0 0 54 50" aria-hidden="true"><path d="M4 0Q14 30 48 48Q40 24 42 0" fill="var(--f,#fff)" stroke="#0B0B0B" stroke-width="4"/></svg></blockquote><figcaption><b>Marie B., premier tatouage</b>avis Google, août 2026</figcaption></figure>
+  </div>
+</section>
+
+<div class="projet" id="projet">
+  <h2>Racontez votre projet</h2>
+  <div class="duo">
+    <form>
+      <fieldset><legend>Quel style ?</legend><div class="ch" data-k="style"></div></fieldset>
+      <fieldset><legend>Où sur le corps ?</legend><div class="ch" data-k="zone"></div></fieldset>
+      <fieldset><label class="lab" for="taille">Quelle taille ? <output id="tv">15 cm</output></label><input type="range" id="taille" min="3" max="40" value="15"></fieldset>
+      <label class="lab" for="idee">Votre idée</label><input type="text" id="idee" maxlength="90" placeholder="Un personnage, une scène, une fleur">
+    </form>
+    <div>
+      <div class="msg"><p id="msg" aria-live="polite"></p><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M6 0Q22 34 52 58Q46 26 50 0z" fill="#fff"/></svg></div>
+      <div class="envoi"><a class="bt" id="sms" href="sms:+33660748772">Envoyer par SMS à Tony</a><p class="note">Le message s’écrit tout seul et s’ouvre dans vos SMS. Vous pouvez y ajouter une image.</p></div>
+    </div>
+  </div>
+</div>
+
+<section id="infos">
+  <div class="tete"><h2>Venir au shop</h2></div>
+  <div class="infos">
+    <div class="bx"><h3>Horaires</h3><p class="etat" data-etat2></p><table>
+      <tr data-j="1"><td>Lundi</td><td>10h à 17h</td></tr><tr data-j="2"><td>Mardi</td><td>10h à 17h</td></tr><tr data-j="3"><td>Mercredi</td><td>Fermé</td></tr><tr data-j="4"><td>Jeudi</td><td>10h à 17h</td></tr><tr data-j="5"><td>Vendredi</td><td>10h à 17h</td></tr><tr data-j="6"><td>Samedi</td><td>10h à 17h</td></tr><tr data-j="0"><td>Dimanche</td><td>Fermé</td></tr></table></div>
+    <div class="bx plan"><iframe title="Plan : Golden Needles, 5 rue de Chantal, Valence" loading="lazy" src="https://www.google.com/maps?q=Golden+Needles+tattoo+shop,+5+Rue+Chantal,+26000+Valence&z=16&output=embed"></iframe></div>
+    <div class="bx"><h3>Adresse</h3><p class="adr">5 rue de Chantal<br>26000 Valence</p><div class="act"><a class="bt" href="https://www.google.com/maps/dir/?api=1&destination=Golden+Needles+tattoo+shop+5+Rue+Chantal+26000+Valence" target="_blank" rel="noopener">Itinéraire</a><a class="bt b" href="https://www.facebook.com/goldenneedlestattooshoptony/" target="_blank" rel="noopener">Facebook</a></div></div>
+  </div>
+</section>
+
+<div class="fin" style="margin-top:clamp(80px,11vw,150px)"><h2>À suivre…</h2><p>sur votre peau.</p><div class="act"><a class="bt" href="tel:+33660748772">Appeler Tony</a><a class="bt b" href="sms:+33660748772">Envoyer un SMS</a></div></div>
+</main>
+<footer><span>Golden Needles, tatoueur à Valence</span><span>Photos : fiche Google de Golden Needles. Maquette <a href="https://maison-dev.com/">Maison Dev</a>, page non référencée.</span></footer>
+<div class="appel"><a href="tel:+33660748772">Appeler</a><a href="#projet">Votre projet</a></div>
+<dialog aria-label="Photo en grand"><img alt="" referrerpolicy="no-referrer"><div><span></span><button type="button">Fermer</button></div></dialog>
+
+<script>
+(function(){
+var d=document,$=function(s){return d.querySelector(s)},$$=function(s){return [].slice.call(d.querySelectorAll(s))};
+// Photo indisponible : la case garde sa trame et sa légende
+$$('.case img').forEach(function(i){function ko(){i.closest('.case').classList.add('ko')}i.addEventListener('error',ko);if(i.complete&&!i.naturalWidth&&i.loading!=='lazy')ko()});
+var dl=$('dialog');
+$$('button.case').forEach(function(b){b.addEventListener('click',function(){var i=dl.querySelector('img');i.src=b.dataset.full;i.alt=b.dataset.cap;dl.querySelector('span').textContent=b.dataset.cap;dl.showModal()})});
+dl.addEventListener('click',function(e){if(e.target===dl||e.target.tagName==='BUTTON')dl.close()});
+// Ouvert ou fermé, à l'heure de Paris
+var n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Paris'})),j=n.getDay(),h=n.getHours(),ok=[1,2,4,5,6],noms=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],o=ok.indexOf(j)>-1&&h>=10&&h<17,t;
+if(o)t="Ouvert jusqu’à 17h";else if(ok.indexOf(j)>-1&&h<10)t='Ouvre à 10h';else{var k=j;do{k=(k+1)%7}while(ok.indexOf(k)<0);t='Ouvre '+(k===(j+1)%7?'demain':noms[k])+' à 10h'}
+$('[data-etat]').textContent=t;$('[data-etat2]').textContent=t+'.';var r=$('tr[data-j="'+j+'"]');if(r)r.className='auj';
+// Le projet s'écrit dans la bulle
+var C={style:[['Anime','un tatouage anime'],['Réalisme','un tatouage réaliste'],['Floral','un tatouage floral'],['Ornemental','un tatouage ornemental'],['Cover','un cover']],zone:[['Avant-bras','sur l’avant-bras'],['Bras','sur le bras'],['Mollet','sur le mollet'],['Cuisse','sur la cuisse'],['Dos','dans le dos'],['Nuque','sur la nuque']]};
+Object.keys(C).forEach(function(k){var b=$('[data-k='+k+']');C[k].forEach(function(c,i){var l=d.createElement('label'),p=d.createElement('input'),s=d.createElement('span');p.type='radio';p.name=k;p.value=i;p.checked=!i;s.textContent=c[0];l.append(p,s);b.append(l)})});
+function maj(){var v=function(k){return C[k][+$('input[name='+k+']:checked').value][1]},cm=$('#taille').value,id=$('#idee').value.trim();
+$('#tv').textContent=cm+' cm';var m='Bonjour Tony ! Je voudrais '+v('style')+' '+v('zone')+', d’environ '+cm+' cm.'+(id?' Mon idée : '+id+'.':'')+' On en parle ?';$('#msg').textContent=m;$('#sms').href='sms:+33660748772?&body='+encodeURIComponent(m)}
+$('form').addEventListener('input',maj);$('form').addEventListener('submit',function(e){e.preventDefault()});maj();
+var ap=$('.appel');addEventListener('scroll',function(){ap.classList.toggle('on',scrollY>520)},{passive:true});
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
