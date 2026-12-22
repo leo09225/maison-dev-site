@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Le Chalet des Essarts · Bar, restaurant, crêperie à Val-Cenis</title>
+<meta name="description" content="Le Chalet des Essarts à Val-Cenis Lanslevillard : bar, restaurant et crêperie au pied des pistes, terrasse ensoleillée face à la Dent Parrachée.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0B0E13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0E13'/%3E%3Cpath d='M8 52 28 12l10 18 5-3 13 25z' fill='%23F1ECE1'/%3E%3C/svg%3E">
+<link rel="preload" href="../../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../_commun/flowz/flowz.css">
+<style>
+/* Couleurs prises sur les photos du chalet : nuit, neige, ciel, soleil, rouge des rideaux */
+:root{--ink:#0B0E13;--ink-2:#151A22;--line:#29303B;--cream:#F1ECE1;--cream-2:#A7ABB0;--rose:#D5372B;--bleuet:#1B5FAF;--soleil:#F6BC2F;--paper:#E9E1D2;--paper-2:#FBF8F1;--paper-ink:#1A1713;--paper-ink-2:#655C4E}
+.hd__logo svg,.ft__logo{stroke:none}
+.ft__logo use{stroke-width:14}
+#lg-p{fill:none;stroke:currentColor;stroke-width:62;stroke-linejoin:round}
+.sticker svg{color:var(--rose)}
+/* la carte : trois grandes lignes */
+.carte__list{border-top:1px solid var(--line)}
+.carte__row{position:relative;display:grid;grid-template-columns:1fr;gap:10px;padding:clamp(24px,3.4vw,46px) 0;border-bottom:1px solid var(--line);align-items:baseline}
+.carte__row b{font-weight:900;font-stretch:125%;text-transform:uppercase;font-size:clamp(2.1rem,7vw,7rem);line-height:.92;letter-spacing:-.03em;transition:color .4s var(--ease),transform .7s var(--ease);display:block}
+.carte__row em{font-family:var(--f-serif);font-size:clamp(1.3rem,2.2vw,2.1rem);line-height:1.15;color:var(--cream-2);max-width:18em}
+.carte__row .peek{position:absolute;right:26%;top:50%;width:min(23vw,330px);aspect-ratio:4/3;overflow:hidden;transform:translateY(-50%) rotate(-5deg) scale(.7);opacity:0;pointer-events:none;transition:opacity .35s var(--ease),transform .6s var(--ease);z-index:2;box-shadow:0 30px 70px var(--shadow)}
+.carte__row .peek img{width:100%;height:100%;object-fit:cover}
+.carte__note{margin-top:26px;color:var(--cream-2)}
+@media (min-width:900px){.carte__row{grid-template-columns:minmax(0,1fr) 19vw;gap:3vw}
+  .carte__row:hover b{color:var(--soleil);transform:translateX(1.4vw)}.carte__row:hover .peek{opacity:1;transform:translateY(-50%) rotate(-4deg) scale(1)}}
+/* la terrasse */
+.mari .eyebrow,.mari .muted{color:var(--cream)}
+.mari .eyebrow .fl{color:var(--soleil)}
+.mari__a{aspect-ratio:4/3}
+.mari .sticker--sun svg{color:var(--soleil)}
+.mari .sticker{width:132px;height:132px;left:-34px;top:-46px;text-align:center;line-height:1.25}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags li{padding:9px 14px;border:1px solid var(--line);border-radius:999px;font-family:var(--f-mono);font-size:.75rem;letter-spacing:.03em}
+/* rendez-vous */
+.rdv{display:grid;gap:clamp(18px,2vw,30px)}
+.aff{position:relative;overflow:hidden;min-height:clamp(420px,46vw,660px);padding:clamp(22px,2.6vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:30px;container-type:inline-size}
+.aff--mar{background:var(--soleil);color:var(--ink)}
+.aff--jeu{background:var(--rose);color:var(--cream)}
+.aff__top{display:flex;justify-content:space-between;gap:12px}
+.aff__day{font-weight:900;font-stretch:125%;text-transform:uppercase;font-size:21cqw;line-height:.82;letter-spacing:-.045em;margin-left:-.04em}
+.aff__day i{display:block;font-family:var(--f-serif);font-weight:500;font-stretch:100%;text-transform:none;font-size:.44em;letter-spacing:-.01em;line-height:1.05;margin-left:.1em}
+.aff p:last-child{font-size:clamp(1.05rem,1.3vw,1.25rem);line-height:1.45;max-width:32ch}
+.aff .deco{position:absolute;width:62cqw;height:62cqw;right:-16cqw;top:-10cqw;opacity:.14;animation:spin 60s linear infinite}
+.aff__in{position:relative}
+@media (min-width:900px){.rdv{grid-template-columns:5fr 7fr}}
+#r-h .title__noun{font-size:clamp(2.2rem,9.6vw,9.6rem)}
+/* billet de réservation */
+.billet{position:relative;margin-top:clamp(18px,2vw,30px);display:grid;background:var(--cream);color:var(--ink)}
+.billet__txt{padding:clamp(24px,3vw,48px);display:grid;gap:18px;align-content:space-between}
+.billet__txt h3{font-size:var(--t-2);line-height:1.02;font-weight:900;font-stretch:125%;text-transform:uppercase;letter-spacing:-.025em}
+.billet__txt h3 em{font-family:var(--f-serif);font-weight:500;font-stretch:100%;text-transform:none;letter-spacing:-.01em;display:block;font-size:1.1em}
+.billet__txt p{color:#4E4A42;max-width:42ch}
+.billet form{padding:clamp(24px,3vw,48px);border-top:2px dashed rgba(11,14,19,.3);display:grid;gap:18px}
+.billet label,.billet .lab{display:grid;gap:9px;font-family:var(--f-mono);font-size:var(--t-label);letter-spacing:.08em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-width:46px;height:44px;padding:0 15px;border:1px solid rgba(11,14,19,.35);font-family:var(--f-mono);font-size:.85rem;transition:background .3s,color .3s}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.billet input{height:48px;width:100%;border:0;border-bottom:1px solid rgba(11,14,19,.45);background:none;font:500 1.05rem var(--f-display);color:inherit;border-radius:0}
+.billet .btn{border-color:var(--ink);background:var(--ink);color:var(--cream);justify-self:start}
+.billet .btn::before{background:var(--rose)}
+.billet .ok{font-weight:600}
+@media (min-width:900px){.billet{grid-template-columns:5fr 7fr}.billet form{border-top:0;border-left:2px dashed rgba(11,14,19,.3)}}
+.atelier .title{color:var(--paper-ink)}
+.svc li{min-height:84px}
+.credit{color:var(--cream-2);max-width:62ch;font-size:.85rem;margin-top:26px}
+@media (max-width:759px){
+  .title__noun{font-size:clamp(2.2rem,11.4vw,6rem)}
+  .mari .sticker{width:104px;height:104px;left:auto;right:-4px;top:-56px}
+  #r-h .title__noun{font-size:9.4vw}
+}
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false"><defs>
+  <path id="lg-l" pathLength="1000" d="M0 1200V698.5H535.7V823.2H180.8V888H486.9V1006.1H180.8V1075.4H541.5V1200ZM873.3 1208.7Q808.4 1208.7 752.3 1201.1Q696.2 1193.4 653.9 1174.9Q611.7 1156.3 587.6 1123.1Q563.5 1089.9 563.5 1039.7Q563.5 1038.2 563.5 1035.6Q563.5 1033.1 564.3 1030.2H739.9Q739.2 1033.1 739.2 1035.6Q739.2 1038.2 739.2 1040.4Q739.2 1062.2 753.8 1073.9Q768.4 1085.6 794.6 1089.6Q820.8 1093.6 855.1 1093.6Q868.9 1093.6 883.9 1093.2Q898.8 1092.9 913 1091Q927.2 1089.2 938.5 1085.6Q949.8 1081.9 956.8 1075.7Q963.7 1069.5 963.7 1060.1Q963.7 1046.9 947.3 1039.7Q930.9 1032.4 902.8 1028.4Q874.8 1024.3 840.1 1020.7Q805.5 1017.1 768.4 1011.2Q731.2 1005.4 696.6 994.8Q661.9 984.3 633.9 966Q605.8 947.8 589.4 919.4Q573 891 573 850.1Q573 806.4 596 775.8Q618.9 745.2 658.3 726.2Q697.7 707.3 748.7 698.5Q799.7 689.8 855.1 689.8Q911.9 689.8 961.9 698.2Q1011.8 706.6 1050.1 724.8Q1088.3 743 1110.2 772.5Q1132.1 802 1132.1 844.3V853.1H957.9V850.1Q957.9 835.6 948.4 824.3Q938.9 813 917.8 806Q896.6 799.1 862.4 799.1Q827.4 799.1 804.1 803.5Q780.7 807.9 769.4 815.5Q758.2 823.2 758.2 831.9Q758.2 845 774.6 852.3Q791 859.6 819 863.6Q847.1 867.6 881.7 871.3Q916.3 874.9 953.5 880.4Q990.7 885.9 1025.3 895.7Q1059.9 905.5 1088 923Q1116 940.5 1132.4 967.5Q1148.8 994.5 1148.8 1033.8Q1148.8 1095.8 1112.7 1134.4Q1076.7 1173 1014.3 1190.9Q952 1208.7 873.3 1208.7ZM1480.6 1208.7Q1415.7 1208.7 1359.6 1201.1Q1303.5 1193.4 1261.2 1174.9Q1218.9 1156.3 1194.9 1123.1Q1170.8 1089.9 1170.8 1039.7Q1170.8 1038.2 1170.8 1035.6Q1170.8 1033.1 1171.6 1030.2H1347.2Q1346.5 1033.1 1346.5 1035.6Q1346.5 1038.2 1346.5 1040.4Q1346.5 1062.2 1361.1 1073.9Q1375.6 1085.6 1401.9 1089.6Q1428.1 1093.6 1462.4 1093.6Q1476.2 1093.6 1491.2 1093.2Q1506.1 1092.9 1520.3 1091Q1534.5 1089.2 1545.8 1085.6Q1557.1 1081.9 1564 1075.7Q1571 1069.5 1571 1060.1Q1571 1046.9 1554.6 1039.7Q1538.2 1032.4 1510.1 1028.4Q1482 1024.3 1447.4 1020.7Q1412.8 1017.1 1375.6 1011.2Q1338.5 1005.4 1303.8 994.8Q1269.2 984.3 1241.2 966Q1213.1 947.8 1196.7 919.4Q1180.3 891 1180.3 850.1Q1180.3 806.4 1203.3 775.8Q1226.2 745.2 1265.6 726.2Q1304.9 707.3 1356 698.5Q1407 689.8 1462.4 689.8Q1519.2 689.8 1569.1 698.2Q1619.1 706.6 1657.3 724.8Q1695.6 743 1717.5 772.5Q1739.3 802 1739.3 844.3V853.1H1565.1V850.1Q1565.1 835.6 1555.7 824.3Q1546.2 813 1525 806Q1503.9 799.1 1469.7 799.1Q1434.7 799.1 1411.3 803.5Q1388 807.9 1376.7 815.5Q1365.4 823.2 1365.4 831.9Q1365.4 845 1381.8 852.3Q1398.2 859.6 1426.3 863.6Q1454.3 867.6 1489 871.3Q1523.6 874.9 1560.8 880.4Q1597.9 885.9 1632.6 895.7Q1667.2 905.5 1695.2 923Q1723.3 940.5 1739.7 967.5Q1756.1 994.5 1756.1 1033.8Q1756.1 1095.8 1720 1134.4Q1683.9 1173 1621.6 1190.9Q1559.3 1208.7 1480.6 1208.7Z"/><path id="lg-r" pathLength="1000" d="M2856.1 1200V698.5H3290.5Q3346.6 698.5 3384.2 721.9Q3421.7 745.2 3440.6 783.1Q3459.6 821 3459.6 864.7Q3459.6 915 3437.4 954Q3415.1 993 3372.1 1016.3L3471.3 1200H3267.9L3192.1 1043.3H3036.1V1200ZM3036.1 918.7H3227.1Q3247.5 918.7 3261.3 905.9Q3275.2 893.1 3275.2 870.6Q3275.2 855.2 3268.6 844.7Q3262.1 834.1 3251.5 828.6Q3240.9 823.2 3227.1 823.2H3036.1ZM3706.1 1200V836.3H3493.3V698.5H4098.9V836.3H3886.1V1200ZM4430.7 1208.7Q4365.8 1208.7 4309.7 1201.1Q4253.6 1193.4 4211.3 1174.9Q4169 1156.3 4145 1123.1Q4120.9 1089.9 4120.9 1039.7Q4120.9 1038.2 4120.9 1035.6Q4120.9 1033.1 4121.7 1030.2H4297.3Q4296.6 1033.1 4296.6 1035.6Q4296.6 1038.2 4296.6 1040.4Q4296.6 1062.2 4311.2 1073.9Q4325.8 1085.6 4352 1089.6Q4378.2 1093.6 4412.5 1093.6Q4426.3 1093.6 4441.3 1093.2Q4456.2 1092.9 4470.4 1091Q4484.6 1089.2 4495.9 1085.6Q4507.2 1081.9 4514.2 1075.7Q4521.1 1069.5 4521.1 1060.1Q4521.1 1046.9 4504.7 1039.7Q4488.3 1032.4 4460.2 1028.4Q4432.2 1024.3 4397.5 1020.7Q4362.9 1017.1 4325.8 1011.2Q4288.6 1005.4 4254 994.8Q4219.3 984.3 4191.3 966Q4163.2 947.8 4146.8 919.4Q4130.4 891 4130.4 850.1Q4130.4 806.4 4153.4 775.8Q4176.3 745.2 4215.7 726.2Q4255.1 707.3 4306.1 698.5Q4357.1 689.8 4412.5 689.8Q4469.3 689.8 4519.3 698.2Q4569.2 706.6 4607.5 724.8Q4645.7 743 4667.6 772.5Q4689.5 802 4689.5 844.3V853.1H4515.3V850.1Q4515.3 835.6 4505.8 824.3Q4496.3 813 4475.2 806Q4454 799.1 4419.8 799.1Q4384.8 799.1 4361.5 803.5Q4338.1 807.9 4326.8 815.5Q4315.6 823.2 4315.6 831.9Q4315.6 845 4332 852.3Q4348.3 859.6 4376.4 863.6Q4404.5 867.6 4439.1 871.3Q4473.7 874.9 4510.9 880.4Q4548.1 885.9 4582.7 895.7Q4617.3 905.5 4645.4 923Q4673.4 940.5 4689.8 967.5Q4706.2 994.5 4706.2 1033.8Q4706.2 1095.8 4670.1 1134.4Q4634.1 1173 4571.7 1190.9Q4509.4 1208.7 4430.7 1208.7Z"/>
+  <path id="lg-p" pathLength="1000" d="M1686 1200L1847 872L1915 821L1977 658L2046 601L2219 70L2287 166L2343 296L2399 324L2498 567L2579 635L2666 782L2734 827L2926 1200Z"/><path id="lg-s" pathLength="1000" d="M2046 601L2219 70L2287 166L2343 296L2399 324L2498 567L2430 522L2387 658L2312 499L2250 703L2194 522L2120 635Z"/>
+  <path id="win-w" d="M1686 1200L1847 872L1915 821L1977 658L2046 601L2219 70L2287 166L2343 296L2399 324L2498 567L2579 635L2666 782L2734 827L2926 1200Z"/><path id="win-n" d="M30 1000L152 727L204 685L251 549L303 502L434 60L486 140L528 248L570 272L646 474L707 530L773 652L824 690L970 1000Z"/>
+  <symbol id="mk" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0 50 50)"><path d="M50 50V6M50 24 36 12M50 24 64 12"/></g><g transform="rotate(60 50 50)"><path d="M50 50V6M50 24 36 12M50 24 64 12"/></g><g transform="rotate(120 50 50)"><path d="M50 50V6M50 24 36 12M50 24 64 12"/></g><g transform="rotate(180 50 50)"><path d="M50 50V6M50 24 36 12M50 24 64 12"/></g><g transform="rotate(240 50 50)"><path d="M50 50V6M50 24 36 12M50 24 64 12"/></g><g transform="rotate(300 50 50)"><path d="M50 50V6M50 24 36 12M50 24 64 12"/></g></g></symbol>
+  <symbol id="mk-solid" viewBox="0 0 100 100"><path fill="currentColor" d="M50.0 1.0L58.7 12.0L71.3 5.9L74.3 19.5L88.3 19.4L85.1 33.1L97.8 39.1L89.0 50.0L97.8 60.9L85.1 66.9L88.3 80.6L74.3 80.5L71.3 94.1L58.7 88.0L50.0 99.0L41.3 88.0L28.7 94.1L25.7 80.5L11.7 80.6L14.9 66.9L2.2 60.9L11.0 50.0L2.2 39.1L14.9 33.1L11.7 19.4L25.7 19.5L28.7 5.9L41.3 12.0Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 12 12"><path d="M2 10 10 2M3.5 2H10v6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+</defs></svg>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><div class="cursor__flower"><svg style="color:var(--rose)"><use href="#mk-solid"/></svg><span class="cursor__label">Glisser</span></div></div>
+
+<header class="hd" id="hd">
+  <a class="hd__logo" href="#top" aria-label="Le Chalet des Essarts, retour en haut"><svg class="" viewBox="0 30 4706 1190" aria-hidden="true"><use href="#lg-l"/><use href="#lg-r"/><use href="#lg-p"/><use href="#lg-s"/></svg></a>
+  <nav class="hd__nav" aria-label="Sections"><a href="#chalet">Le chalet</a><a href="#carte">La carte</a><a href="#terrasse">La terrasse</a><a href="#rendez-vous">Rendez-vous</a></nav>
+  <div class="hd__right">
+    <a class="pill" href="tel:+33613826626" data-magnetic>Appeler<svg class="arr" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <button class="hd__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Menu" hidden>
+  <a href="#chalet">Le chalet</a><a href="#carte">La carte</a><a href="#terrasse">La terrasse</a><a href="#rendez-vous">Rendez-vous</a><a href="#photos">Photos</a><a href="#infos">Venir</a>
+  <p class="menu__foot mono">Tous les jours de 9h à 17h</p>
+</nav>
+
+<div class="site"><div class="bgtint" aria-hidden="true"></div>
+<main>
+  <section class="hero" id="top" aria-labelledby="h1">
+    <h1 class="sr-only" id="h1">Le Chalet des Essarts, bar, restaurant et crêperie à Val-Cenis</h1>
+    <div class="hero__stage">
+      <svg class="hero__svg" viewBox="0 0 4706 1200" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="win" clipPathUnits="userSpaceOnUse"><use class="hero__win" data-geo="wide" href="#win-w"/><use class="hero__win" data-geo="narrow" href="#win-n" style="display:none"/></clipPath>
+          <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-opacity=".25"/><stop offset=".55" stop-opacity=".42"/><stop offset="1" stop-opacity=".92"/></linearGradient>
+        </defs>
+        <g class="hero__photos" clip-path="url(#win)">
+          <rect class="hero__photobg" x="1686" y="70" width="1240" height="1130"/>
+          <image class="hero__img is-on" href="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980786-diaporama.jpg" data-hd="https://static.apidae-tourisme.com/filestore/objets-touristiques/images/50/63/32980786.jpg" x="1686" y="70" width="1240" height="1130" preserveAspectRatio="xMidYMid slice" data-ratio="1.3333" data-fx="0.62" data-fy="0.5" data-name="Les transats" data-kind="au bord des pistes"/>
+          <image class="hero__img" href="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980216-diaporama.jpg" x="1686" y="70" width="1240" height="1130" preserveAspectRatio="xMidYMid slice" data-ratio="1.3333" data-fx="0.38" data-fy="0.4" data-name="La baie vitrée" data-kind="sur la Dent Parrachée"/>
+          <image class="hero__img" href="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/35411720-diaporama.jpg" data-hd="https://static.apidae-tourisme.com/filestore/objets-touristiques/images/8/87/35411720.jpg" x="1686" y="70" width="1240" height="1130" preserveAspectRatio="xMidYMid slice" data-ratio="1.3333" data-fx="0.55" data-fy="0.55" data-name="L’entrée" data-kind="sous la neige"/>
+          <image class="hero__img" href="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980791-diaporama.jpg" data-hd="https://static.apidae-tourisme.com/filestore/objets-touristiques/images/55/63/32980791.jpg" x="1686" y="70" width="1240" height="1130" preserveAspectRatio="xMidYMid slice" data-ratio="1.3333" data-fx="0.6" data-fy="0.6" data-name="La salle" data-kind="et sa charpente"/>
+          <rect class="hero__shade" x="1686" y="70" width="1240" height="1130" fill="url(#shade)" opacity="0"/>
+        </g>
+        <g class="hero__logo" data-geo="wide" data-box="4706 1200 2306 929 150 1686 70 1240 1130" data-over="20 650 300" fill="currentColor"><path class="lg-u" pathLength="1000" d="M0 1200V698.5H535.7V823.2H180.8V888H486.9V1006.1H180.8V1075.4H541.5V1200ZM873.3 1208.7Q808.4 1208.7 752.3 1201.1Q696.2 1193.4 653.9 1174.9Q611.7 1156.3 587.6 1123.1Q563.5 1089.9 563.5 1039.7Q563.5 1038.2 563.5 1035.6Q563.5 1033.1 564.3 1030.2H739.9Q739.2 1033.1 739.2 1035.6Q739.2 1038.2 739.2 1040.4Q739.2 1062.2 753.8 1073.9Q768.4 1085.6 794.6 1089.6Q820.8 1093.6 855.1 1093.6Q868.9 1093.6 883.9 1093.2Q898.8 1092.9 913 1091Q927.2 1089.2 938.5 1085.6Q949.8 1081.9 956.8 1075.7Q963.7 1069.5 963.7 1060.1Q963.7 1046.9 947.3 1039.7Q930.9 1032.4 902.8 1028.4Q874.8 1024.3 840.1 1020.7Q805.5 1017.1 768.4 1011.2Q731.2 1005.4 696.6 994.8Q661.9 984.3 633.9 966Q605.8 947.8 589.4 919.4Q573 891 573 850.1Q573 806.4 596 775.8Q618.9 745.2 658.3 726.2Q697.7 707.3 748.7 698.5Q799.7 689.8 855.1 689.8Q911.9 689.8 961.9 698.2Q1011.8 706.6 1050.1 724.8Q1088.3 743 1110.2 772.5Q1132.1 802 1132.1 844.3V853.1H957.9V850.1Q957.9 835.6 948.4 824.3Q938.9 813 917.8 806Q896.6 799.1 862.4 799.1Q827.4 799.1 804.1 803.5Q780.7 807.9 769.4 815.5Q758.2 823.2 758.2 831.9Q758.2 845 774.6 852.3Q791 859.6 819 863.6Q847.1 867.6 881.7 871.3Q916.3 874.9 953.5 880.4Q990.7 885.9 1025.3 895.7Q1059.9 905.5 1088 923Q1116 940.5 1132.4 967.5Q1148.8 994.5 1148.8 1033.8Q1148.8 1095.8 1112.7 1134.4Q1076.7 1173 1014.3 1190.9Q952 1208.7 873.3 1208.7ZM1480.6 1208.7Q1415.7 1208.7 1359.6 1201.1Q1303.5 1193.4 1261.2 1174.9Q1218.9 1156.3 1194.9 1123.1Q1170.8 1089.9 1170.8 1039.7Q1170.8 1038.2 1170.8 1035.6Q1170.8 1033.1 1171.6 1030.2H1347.2Q1346.5 1033.1 1346.5 1035.6Q1346.5 1038.2 1346.5 1040.4Q1346.5 1062.2 1361.1 1073.9Q1375.6 1085.6 1401.9 1089.6Q1428.1 1093.6 1462.4 1093.6Q1476.2 1093.6 1491.2 1093.2Q1506.1 1092.9 1520.3 1091Q1534.5 1089.2 1545.8 1085.6Q1557.1 1081.9 1564 1075.7Q1571 1069.5 1571 1060.1Q1571 1046.9 1554.6 1039.7Q1538.2 1032.4 1510.1 1028.4Q1482 1024.3 1447.4 1020.7Q1412.8 1017.1 1375.6 1011.2Q1338.5 1005.4 1303.8 994.8Q1269.2 984.3 1241.2 966Q1213.1 947.8 1196.7 919.4Q1180.3 891 1180.3 850.1Q1180.3 806.4 1203.3 775.8Q1226.2 745.2 1265.6 726.2Q1304.9 707.3 1356 698.5Q1407 689.8 1462.4 689.8Q1519.2 689.8 1569.1 698.2Q1619.1 706.6 1657.3 724.8Q1695.6 743 1717.5 772.5Q1739.3 802 1739.3 844.3V853.1H1565.1V850.1Q1565.1 835.6 1555.7 824.3Q1546.2 813 1525 806Q1503.9 799.1 1469.7 799.1Q1434.7 799.1 1411.3 803.5Q1388 807.9 1376.7 815.5Q1365.4 823.2 1365.4 831.9Q1365.4 845 1381.8 852.3Q1398.2 859.6 1426.3 863.6Q1454.3 867.6 1489 871.3Q1523.6 874.9 1560.8 880.4Q1597.9 885.9 1632.6 895.7Q1667.2 905.5 1695.2 923Q1723.3 940.5 1739.7 967.5Q1756.1 994.5 1756.1 1033.8Q1756.1 1095.8 1720 1134.4Q1683.9 1173 1621.6 1190.9Q1559.3 1208.7 1480.6 1208.7Z"/><path class="lg-u" pathLength="1000" d="M2856.1 1200V698.5H3290.5Q3346.6 698.5 3384.2 721.9Q3421.7 745.2 3440.6 783.1Q3459.6 821 3459.6 864.7Q3459.6 915 3437.4 954Q3415.1 993 3372.1 1016.3L3471.3 1200H3267.9L3192.1 1043.3H3036.1V1200ZM3036.1 918.7H3227.1Q3247.5 918.7 3261.3 905.9Q3275.2 893.1 3275.2 870.6Q3275.2 855.2 3268.6 844.7Q3262.1 834.1 3251.5 828.6Q3240.9 823.2 3227.1 823.2H3036.1ZM3706.1 1200V836.3H3493.3V698.5H4098.9V836.3H3886.1V1200ZM4430.7 1208.7Q4365.8 1208.7 4309.7 1201.1Q4253.6 1193.4 4211.3 1174.9Q4169 1156.3 4145 1123.1Q4120.9 1089.9 4120.9 1039.7Q4120.9 1038.2 4120.9 1035.6Q4120.9 1033.1 4121.7 1030.2H4297.3Q4296.6 1033.1 4296.6 1035.6Q4296.6 1038.2 4296.6 1040.4Q4296.6 1062.2 4311.2 1073.9Q4325.8 1085.6 4352 1089.6Q4378.2 1093.6 4412.5 1093.6Q4426.3 1093.6 4441.3 1093.2Q4456.2 1092.9 4470.4 1091Q4484.6 1089.2 4495.9 1085.6Q4507.2 1081.9 4514.2 1075.7Q4521.1 1069.5 4521.1 1060.1Q4521.1 1046.9 4504.7 1039.7Q4488.3 1032.4 4460.2 1028.4Q4432.2 1024.3 4397.5 1020.7Q4362.9 1017.1 4325.8 1011.2Q4288.6 1005.4 4254 994.8Q4219.3 984.3 4191.3 966Q4163.2 947.8 4146.8 919.4Q4130.4 891 4130.4 850.1Q4130.4 806.4 4153.4 775.8Q4176.3 745.2 4215.7 726.2Q4255.1 707.3 4306.1 698.5Q4357.1 689.8 4412.5 689.8Q4469.3 689.8 4519.3 698.2Q4569.2 706.6 4607.5 724.8Q4645.7 743 4667.6 772.5Q4689.5 802 4689.5 844.3V853.1H4515.3V850.1Q4515.3 835.6 4505.8 824.3Q4496.3 813 4475.2 806Q4454 799.1 4419.8 799.1Q4384.8 799.1 4361.5 803.5Q4338.1 807.9 4326.8 815.5Q4315.6 823.2 4315.6 831.9Q4315.6 845 4332 852.3Q4348.3 859.6 4376.4 863.6Q4404.5 867.6 4439.1 871.3Q4473.7 874.9 4510.9 880.4Q4548.1 885.9 4582.7 895.7Q4617.3 905.5 4645.4 923Q4673.4 940.5 4689.8 967.5Q4706.2 994.5 4706.2 1033.8Q4706.2 1095.8 4670.1 1134.4Q4634.1 1173 4571.7 1190.9Q4509.4 1208.7 4430.7 1208.7Z"/><path class="cap" d="M2046 601L2219 70L2287 166L2343 296L2399 324L2498 567L2430 522L2387 658L2312 499L2250 703L2194 522L2120 635Z" stroke="currentColor" stroke-width="31" stroke-linejoin="round"/><path class="pk" pathLength="1000" stroke-width="62" d="M1686 1200L1847 872L1915 821L1977 658L2046 601L2219 70L2287 166L2343 296L2399 324L2498 567L2579 635L2666 782L2734 827L2926 1200Z"/></g>
+        <g class="hero__logo" data-geo="narrow" data-box="1000 1190 500 774 125 30 60 940 940" data-over="6 10 128" fill="currentColor" hidden><path class="lg-u" pathLength="1000" d="M0 1190V1074.3H123.6V1103.1H41.7V1118H112.3V1145.3H41.7V1161.2H125V1190ZM201.5 1192Q186.5 1192 173.6 1190.3Q160.6 1188.5 150.9 1184.2Q141.1 1179.9 135.6 1172.3Q130 1164.6 130 1153Q130 1152.7 130 1152.1Q130 1151.5 130.2 1150.8H170.7Q170.6 1151.5 170.6 1152.1Q170.6 1152.7 170.6 1153.2Q170.6 1158.2 173.9 1160.9Q177.3 1163.6 183.3 1164.5Q189.4 1165.4 197.3 1165.4Q200.5 1165.4 203.9 1165.4Q207.4 1165.3 210.7 1164.9Q214 1164.4 216.6 1163.6Q219.2 1162.8 220.8 1161.3Q222.4 1159.9 222.4 1157.7Q222.4 1154.7 218.6 1153Q214.8 1151.3 208.3 1150.4Q201.8 1149.5 193.9 1148.6Q185.9 1147.8 177.3 1146.4Q168.7 1145.1 160.7 1142.7Q152.7 1140.2 146.3 1136Q139.8 1131.8 136 1125.3Q132.2 1118.7 132.2 1109.3Q132.2 1099.2 137.5 1092.1Q142.8 1085.1 151.9 1080.7Q161 1076.3 172.7 1074.3Q184.5 1072.3 197.3 1072.3Q210.4 1072.3 221.9 1074.2Q233.5 1076.1 242.3 1080.3Q251.1 1084.6 256.2 1091.4Q261.2 1098.2 261.2 1107.9V1109.9H221V1109.3Q221 1105.9 218.8 1103.3Q216.6 1100.7 211.8 1099.1Q206.9 1097.5 199 1097.5Q190.9 1097.5 185.5 1098.5Q180.1 1099.5 177.5 1101.3Q174.9 1103.1 174.9 1105.1Q174.9 1108.1 178.7 1109.8Q182.5 1111.5 189 1112.4Q195.5 1113.3 203.4 1114.2Q211.4 1115 220 1116.3Q228.6 1117.5 236.6 1119.8Q244.6 1122.1 251 1126.1Q257.5 1130.1 261.3 1136.4Q265.1 1142.6 265.1 1151.7Q265.1 1166 256.8 1174.9Q248.4 1183.8 234 1187.9Q219.7 1192 201.5 1192ZM341.6 1192Q326.7 1192 313.7 1190.3Q300.8 1188.5 291 1184.2Q281.3 1179.9 275.7 1172.3Q270.2 1164.6 270.2 1153Q270.2 1152.7 270.2 1152.1Q270.2 1151.5 270.3 1150.8H310.9Q310.7 1151.5 310.7 1152.1Q310.7 1152.7 310.7 1153.2Q310.7 1158.2 314 1160.9Q317.4 1163.6 323.5 1164.5Q329.5 1165.4 337.4 1165.4Q340.6 1165.4 344.1 1165.4Q347.5 1165.3 350.8 1164.9Q354.1 1164.4 356.7 1163.6Q359.3 1162.8 360.9 1161.3Q362.5 1159.9 362.5 1157.7Q362.5 1154.7 358.7 1153Q354.9 1151.3 348.4 1150.4Q342 1149.5 334 1148.6Q326 1147.8 317.4 1146.4Q308.8 1145.1 300.8 1142.7Q292.9 1140.2 286.4 1136Q279.9 1131.8 276.1 1125.3Q272.3 1118.7 272.3 1109.3Q272.3 1099.2 277.6 1092.1Q282.9 1085.1 292 1080.7Q301.1 1076.3 312.9 1074.3Q324.6 1072.3 337.4 1072.3Q350.5 1072.3 362.1 1074.2Q373.6 1076.1 382.4 1080.3Q391.2 1084.6 396.3 1091.4Q401.3 1098.2 401.3 1107.9V1109.9H361.1V1109.3Q361.1 1105.9 359 1103.3Q356.8 1100.7 351.9 1099.1Q347 1097.5 339.1 1097.5Q331 1097.5 325.7 1098.5Q320.3 1099.5 317.7 1101.3Q315.1 1103.1 315.1 1105.1Q315.1 1108.1 318.8 1109.8Q322.6 1111.5 329.1 1112.4Q335.6 1113.3 343.6 1114.2Q351.6 1115 360.1 1116.3Q368.7 1117.5 376.7 1119.8Q384.7 1122.1 391.2 1126.1Q397.6 1130.1 401.4 1136.4Q405.2 1142.6 405.2 1151.7Q405.2 1166 396.9 1174.9Q388.6 1183.8 374.2 1187.9Q359.8 1192 341.6 1192ZM410.3 1190 466.3 1074.3H512L568 1190H523.5L516.6 1174.7H459.9L453.2 1190ZM472.5 1145.9H504L495.9 1126.4Q495.4 1125.1 494.5 1122.8Q493.7 1120.5 492.7 1117.7Q491.7 1114.8 490.8 1112Q489.8 1109.1 489 1106.8H487.8Q486.8 1109.6 485.5 1113.3Q484.1 1117 482.8 1120.5Q481.6 1124.1 480.6 1126.4ZM573.1 1190V1074.3H673.3Q686.3 1074.3 694.9 1079.7Q703.6 1085.1 708 1093.8Q712.4 1102.5 712.4 1112.6Q712.4 1124.2 707.2 1133.2Q702.1 1142.2 692.2 1147.6L715 1190H668.1L650.6 1153.8H614.6V1190ZM614.6 1125.1H658.7Q663.4 1125.1 666.6 1122.1Q669.8 1119.2 669.8 1114Q669.8 1110.5 668.3 1108Q666.8 1105.6 664.3 1104.3Q661.9 1103.1 658.7 1103.1H614.6ZM769.2 1190V1106.1H720.1V1074.3H859.9V1106.1H810.8V1190ZM936.4 1192Q921.5 1192 908.5 1190.3Q895.6 1188.5 885.8 1184.2Q876.1 1179.9 870.5 1172.3Q865 1164.6 865 1153Q865 1152.7 865 1152.1Q865 1151.5 865.1 1150.8H905.7Q905.5 1151.5 905.5 1152.1Q905.5 1152.7 905.5 1153.2Q905.5 1158.2 908.8 1160.9Q912.2 1163.6 918.3 1164.5Q924.3 1165.4 932.2 1165.4Q935.4 1165.4 938.9 1165.4Q942.3 1165.3 945.6 1164.9Q948.9 1164.4 951.5 1163.6Q954.1 1162.8 955.7 1161.3Q957.3 1159.9 957.3 1157.7Q957.3 1154.7 953.5 1153Q949.7 1151.3 943.2 1150.4Q936.8 1149.5 928.8 1148.6Q920.8 1147.8 912.2 1146.4Q903.6 1145.1 895.6 1142.7Q887.7 1140.2 881.2 1136Q874.7 1131.8 870.9 1125.3Q867.1 1118.7 867.1 1109.3Q867.1 1099.2 872.4 1092.1Q877.7 1085.1 886.8 1080.7Q895.9 1076.3 907.7 1074.3Q919.4 1072.3 932.2 1072.3Q945.3 1072.3 956.9 1074.2Q968.4 1076.1 977.2 1080.3Q986 1084.6 991.1 1091.4Q996.1 1098.2 996.1 1107.9V1109.9H955.9V1109.3Q955.9 1105.9 953.8 1103.3Q951.6 1100.7 946.7 1099.1Q941.8 1097.5 933.9 1097.5Q925.8 1097.5 920.5 1098.5Q915.1 1099.5 912.5 1101.3Q909.9 1103.1 909.9 1105.1Q909.9 1108.1 913.6 1109.8Q917.4 1111.5 923.9 1112.4Q930.4 1113.3 938.4 1114.2Q946.4 1115 954.9 1116.3Q963.5 1117.5 971.5 1119.8Q979.5 1122.1 986 1126.1Q992.4 1130.1 996.2 1136.4Q1000 1142.6 1000 1151.7Q1000 1166 991.7 1174.9Q983.4 1183.8 969 1187.9Q954.6 1192 936.4 1192Z"/><path class="cap" d="M303 502L434 60L486 140L528 248L570 272L646 474L594 436L561 549L505 417L458 586L415 436L359 530Z" stroke="currentColor" stroke-width="20" stroke-linejoin="round"/><path class="pk" pathLength="1000" stroke-width="40" d="M30 1000L152 727L204 685L251 549L303 502L434 60L486 140L528 248L570 272L646 474L707 530L773 652L824 690L970 1000Z"/></g>
+      </svg>
+      <p class="hero__over hero__fade" aria-hidden="true">Le Chalet des</p>
+      <div class="hero__count" aria-hidden="true"><span class="mono">Ouverture du chalet</span><b>000</b></div>
+      <div class="hero__ui">
+        <p class="hero__statement" aria-hidden="true"><span class="st-a">La pause</span><span class="st-b">au pied des pistes.</span></p>
+        <div class="hero__bar">
+          <p class="hero__cap mono"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span class="hero__capname">Les transats</span><span class="hero__capkind">au bord des pistes</span></p>
+          <p class="hero__meta mono hero__fade"><span class="status" data-status data-hors="Fermé, à la saison prochaine"><i></i><span>Tous les jours de 9h à 17h</span></span></p>
+        </div>
+        <a class="hero__cue mono hero__fade" href="#chalet"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Entrer</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__band"><div class="marquee__track"><div class="marquee__set"><span>Crêperie</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Restaurant</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Bar</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Terrasse au soleil</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Accessible à ski</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Transats</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg></div><div class="marquee__set"><span>Crêperie</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Restaurant</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Bar</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Terrasse au soleil</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Accessible à ski</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg><span>Transats</span><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg></div></div></div></div>
+
+  <section class="sec" id="chalet" aria-labelledby="c-h">
+    <div class="wrap mani">
+      <div>
+        <p class="eyebrow" id="c-h"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Lanslevillard, Val-Cenis</p>
+        <p class="mani__text" style="margin-top:28px">Un cachet <em>typiquement savoyard</em>, une ambiance <em>familiale</em>, une cuisine simple et de qualité. Et la Dent Parrachée <em>en face</em>.</p>
+      </div>
+      <div class="mani__side">
+        <p>Sur la route du col du Mont-Cenis, le chalet vous attend pour une pause resto ou bar, en famille ou entre amis. On y arrive en voiture, en poussette ou directement à ski.</p>
+        <p class="mani__sign mono"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Du 12 décembre au 16 avril</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="caps" aria-labelledby="caps-h">
+    <div class="caps__pin"><div class="caps__track">
+        <div class="caps__intro">
+          <p class="eyebrow"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Poussez la porte</p>
+          <h2 class="title" id="caps-h"><span class="title__art">à</span><span class="title__noun">l’intérieur</span></h2>
+          <p class="lede">Du bois, de la pierre, une grande baie sur la montagne.</p>
+          <p class="caps__hint mono">Défilez pour visiter<svg class="arr" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-arrow"/></svg></p>
+        </div>
+        <article class="card">
+          <div class="card__media"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/35411720-diaporama.jpg" width="800" height="600" alt="L’entrée du chalet sous la neige" loading="lazy" decoding="async"></div>
+          <p class="card__num mono"><span>N°01</span><span>L’entrée</span></p>
+          <h3 class="name">Sous la neige</h3>
+          <p class="card__mat">Bar · restaurant · crêperie</p>
+        </article>
+        <article class="card">
+          <div class="card__media"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980216-diaporama.jpg" width="800" height="600" alt="La salle à manger avec vue sur la Dent Parrachée" loading="lazy" decoding="async"></div>
+          <p class="card__num mono"><span>N°02</span><span>La baie</span></p>
+          <h3 class="name">La Dent Parrachée</h3>
+          <p class="card__mat">La montagne depuis votre table</p>
+        </article>
+        <article class="card">
+          <div class="card__media"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980791-diaporama.jpg" width="800" height="600" alt="La salle et sa charpente" loading="lazy" decoding="async"></div>
+          <p class="card__num mono"><span>N°03</span><span>La salle</span></p>
+          <h3 class="name">Sous la charpente</h3>
+          <p class="card__mat">Grandes tablées en bois</p>
+        </article>
+        <article class="card">
+          <div class="card__media"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980795-diaporama.jpg" width="450" height="600" alt="La salle et le bar" loading="lazy" decoding="async"></div>
+          <p class="card__num mono"><span>N°04</span><span>Le bar</span></p>
+          <h3 class="name">Au chaud</h3>
+          <p class="card__mat">Mur de pierre et comptoir</p>
+        </article>
+        <article class="card">
+          <div class="card__media"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980798-diaporama.jpg" width="450" height="600" alt="L’enseigne du Chalet des Essarts" loading="lazy" decoding="async"></div>
+          <p class="card__num mono"><span>N°05</span><span>L’enseigne</span></p>
+          <h3 class="name">Au bord des pistes</h3>
+          <p class="card__mat">Accessible à ski</p>
+        </article>
+        <div class="caps__end"><p class="name">On vous garde une table&nbsp;?</p><p class="muted">Tous les jours de 9h à 17h.</p><a class="btn btn--solid" href="tel:+33613826626">06 13 82 66 26</a></div>
+      </div>
+      <div class="caps__progress" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="carte" aria-labelledby="carte-h">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>À table</p><h2 class="title" id="carte-h"><span class="title__art">la</span><span class="title__noun">Carte</span></h2></div>
+      <div class="carte__list">
+        <div class="carte__row"><b>Crêpes</b><em>la crêperie du chalet, pour la pause en famille</em><span class="peek" aria-hidden="true"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980193-diaporama.jpg" width="800" height="600" alt="" loading="lazy" decoding="async"></span></div>
+        <div class="carte__row"><b>Savoyard</b><em>une cuisine traditionnelle, simple et de qualité</em><span class="peek" aria-hidden="true"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980791-diaporama.jpg" width="800" height="600" alt="" loading="lazy" decoding="async"></span></div>
+        <div class="carte__row"><b>Snack &amp; bar</b><em>sur la terrasse, dans un transat ou au comptoir</em><span class="peek" aria-hidden="true"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980795-diaporama.jpg" width="450" height="600" alt="" loading="lazy" decoding="async"></span></div>
+      </div>
+      <p class="carte__note mono">Vos plats et vos prix viendront s’inscrire ici</p>
+    </div>
+  </section>
+
+  <section class="mari sec" id="terrasse" aria-labelledby="t-h">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Plein soleil</p><h2 class="title" id="t-h"><span class="title__art">la</span><span class="title__noun">Terrasse</span></h2></div>
+      <div class="mari__grid">
+        <div class="mari__copy">
+          <p class="lede">Un transat, le soleil, les pistes devant. Skis aux pieds l’hiver, parasols et fleurs l’été.</p>
+          <ul class="tags"><li>Transats</li><li>Accessible à ski</li><li>Aire de jeux</li><li>Chaise bébé</li><li>Poussettes</li><li>Animaux acceptés</li><li>Parking à proximité</li></ul>
+          <a class="btn btn--solid" style="justify-self:start" href="https://www.google.com/maps/dir/?api=1&amp;destination=Le+Chalet+des+Essarts+RD1006+Lanslevillard+73480+Val-Cenis" target="_blank" rel="noopener">Itinéraire<svg class="arr" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="mari__collage">
+          <div class="mari__a" data-reveal-img><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980786-diaporama.jpg" width="800" height="600" alt="Les transats colorés devant le chalet, au bord des pistes" loading="lazy" decoding="async" class="fit" data-pimg data-hd="https://static.apidae-tourisme.com/filestore/objets-touristiques/images/50/63/32980786.jpg"></div>
+          <div class="mari__b" data-speed="1.12"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980194-diaporama.jpg" width="800" height="600" alt="Le chalet en été, avec vue sur la Dent Parrachée" loading="lazy" decoding="async" class="fit"></div>
+          <div class="mari__c" data-speed=".92"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980192-diaporama.jpg" width="800" height="600" alt="La terrasse aménagée, coin salon" loading="lazy" decoding="async" class="fit"></div>
+          <div class="sticker sticker--sun" aria-hidden="true"><svg><use href="#mk-solid"/></svg><span>Plein<br>soleil</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rendez-vous" aria-labelledby="r-h">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Chaque semaine</p><h2 class="title" id="r-h"><span class="title__art">les</span><span class="title__noun rdv-t">Rendez-vous</span></h2></div>
+      <div class="rdv">
+        <article class="aff aff--mar"><svg class="deco" aria-hidden="true"><use href="#mk-solid"/></svg>
+          <p class="aff__top mono"><span>Le magicien</span><span>13h à 17h</span></p>
+          <div class="aff__in"><h3 class="aff__day"><i>le</i>Mardi</h3></div>
+          <p>Un magicien est au chalet pour le plaisir des petits et des grands.</p></article>
+        <article class="aff aff--jeu"><svg class="deco" aria-hidden="true"><use href="#mk"/></svg>
+          <p class="aff__top mono"><span>Raquettes et repas montagnard</span><span>Sur réservation</span></p>
+          <div class="aff__in"><h3 class="aff__day"><i>le</i>Jeudi</h3></div>
+          <p>Une petite balade en raquettes, un diaporama sur le métier de guide de haute montagne, puis un repas montagnard.</p></article>
+      </div>
+      <div class="billet">
+        <div class="billet__txt"><h3>Réservez <em>votre jeudi</em></h3><p>Vos clients choisissent leur jeudi depuis leur téléphone, vous recevez la demande par SMS ou par mail, sans décrocher pendant le service.</p><p class="mono">Fonction en option</p></div>
+        <form data-demo>
+          <div class="lab">Quel jeudi ?<div class="chips" id="jeudis"></div></div>
+          <div class="lab">Combien de personnes ?<div class="chips"><button type="button" aria-pressed="false">1</button><button type="button" aria-pressed="true">2</button><button type="button" aria-pressed="false">3</button><button type="button" aria-pressed="false">4</button><button type="button" aria-pressed="false">5</button><button type="button" aria-pressed="false">6+</button></div></div>
+          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00" autocomplete="off"></label>
+          <button class="btn" type="submit">Demander ma place<svg class="arr" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="ok" role="status" hidden>Demande envoyée (démonstration). Le chalet confirme par SMS.</p>
+        </form>
+      </div>
+      <p class="credit">Programme de la saison 2025-2026, à confirmer pour cet hiver.</p>
+    </div>
+  </section>
+
+  <section class="atelier sec" id="photos" aria-labelledby="p-h">
+    <div class="wrap">
+      <div class="atelier__head"><p class="eyebrow"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Hiver comme été</p><h2 class="title" id="p-h"><span class="title__art">les</span><span class="title__noun">Souvenirs</span></h2>
+      <p class="atelier__hint mono">Attrapez les photos et déplacez-les</p></div>
+      <div class="board" data-cursor="Glisser">
+        <figure class="pin" tabindex="0" style="--x:1%;--y:3%;--w:38%;--r:-3deg"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980786-diaporama.jpg" width="800" height="600" alt="Les transats, côté pistes" loading="lazy" decoding="async"><figcaption>Les transats, côté pistes</figcaption></figure>
+        <figure class="pin" tabindex="0" style="--x:42%;--y:0%;--w:20%;--r:2.5deg"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980795-diaporama.jpg" width="450" height="600" alt="Le bar" loading="lazy" decoding="async"><figcaption>Le bar</figcaption></figure>
+        <figure class="pin" tabindex="0" style="--x:65%;--y:5%;--w:33%;--r:3deg"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980194-diaporama.jpg" width="800" height="600" alt="L’été au chalet" loading="lazy" decoding="async"><figcaption>L’été au chalet</figcaption></figure>
+        <figure class="pin" tabindex="0" style="--x:5%;--y:51%;--w:30%;--r:2deg"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980192-diaporama.jpg" width="800" height="600" alt="Le salon dehors" loading="lazy" decoding="async"><figcaption>Le salon dehors</figcaption></figure>
+        <figure class="pin" tabindex="0" style="--x:36%;--y:46%;--w:34%;--r:-2deg"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980216-diaporama.jpg" width="800" height="600" alt="La baie vitrée" loading="lazy" decoding="async"><figcaption>La baie vitrée</figcaption></figure>
+        <figure class="pin" tabindex="0" style="--x:76%;--y:46%;--w:19%;--r:-4deg"><img src="https://geotrek.auvergnerhonealpes-tourisme.com/media/paperclip/tourism_touristiccontent/8239/32980798-diaporama.jpg" width="450" height="600" alt="L’enseigne" loading="lazy" decoding="async"><figcaption>L’enseigne</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <ul class="svc"><li><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Tous les jours, 9h à 17h</li><li><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Titres-restaurant</li><li><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Chèques-Vacances</li><li><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>Français, anglais, italien</li></ul>
+</main>
+
+<footer class="ft" id="infos">
+  <div class="wrap">
+    <div class="ft__cta">
+      <p class="eyebrow"><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#mk"/></svg>À bientôt là-haut</p>
+      <h2 class="ft__big">Une place <em>au soleil&nbsp;?</em></h2>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn--solid" href="tel:+33613826626" data-magnetic>06 13 82 66 26</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Le+Chalet+des+Essarts+RD1006+Lanslevillard+73480+Val-Cenis" target="_blank" rel="noopener">Itinéraire<svg class="arr" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    </div>
+    <div class="ft__cols">
+      <div><h3>Horaires</h3><ul><li>Tous les jours de 9h à 17h</li><li class="muted">Du 12 décembre 2026 au 16 avril 2027</li></ul></div>
+      <div><h3>Adresse</h3><ul><li>Les Essarts, RD 1006</li><li>Lanslevillard, 73480 Val-Cenis</li><li class="muted">Sur la route du col du Mont-Cenis</li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="tel:+33613826626">06 13 82 66 26</a></li><li><a href="tel:+33689186863">06 89 18 68 63</a></li><li><a href="mailto:chaletdesessarts@gmail.com">chaletdesessarts@gmail.com</a></li></ul></div>
+      <div><h3>Paiement</h3><ul><li>Carte, espèces, chèques</li><li>Chèques-Vacances</li><li>Titres-restaurant</li></ul></div>
+    </div>
+    <svg class="ft__logo" viewBox="0 30 4706 1190" aria-hidden="true"><use href="#lg-l"/><use href="#lg-r"/><use href="#lg-p"/><use href="#lg-s"/></svg>
+    <p class="credit">Photos M. Gagnière et S. Cadoux, fiche de Haute Maurienne Vanoise Tourisme.</p>
+    <div class="ft__legal mono"><span>© Le Chalet des Essarts</span><span>Maquette gratuite préparée par <a href="https://maison-dev.com/" style="text-decoration:underline">Maison Dev</a>, page non référencée</span></div>
+  </div>
+</footer>
+</div>
+
+<div class="callbar"><a href="tel:+33613826626">Appeler</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Le+Chalet+des+Essarts+RD1006+Lanslevillard+73480+Val-Cenis" target="_blank" rel="noopener">Itinéraire<svg class="arr" viewBox="0 0 12 12" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+
+<script>
+(function(){var h=[["09:00","17:00"]];window.HORAIRES={0:h,1:h,2:h,3:h,4:h,5:h,6:h};window.SAISON={debut:"2026-12-12",fin:"2027-04-16"};
+var c=document.getElementById('jeudis'),d=new Date();d.setDate(d.getDate()+((4-d.getDay()+7)%7||7));
+for(var i=0;i<4;i++){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',String(i===0));b.textContent=d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'});c.appendChild(b);d.setDate(d.getDate()+7)}})();
+</script>
+<script src="../_commun/flowz/gsap.min.js"></script>
+<script src="../_commun/flowz/ScrollTrigger.min.js"></script>
+<script src="../_commun/flowz/lenis.min.js"></script>
+<script src="../_commun/flowz/flowz.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
