@@ -2,276 +2,71 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash);
+if(/[?&]anim=1/.test(location.search)||!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>O’uv By Sourire white · Bronzage, blanchiment dentaire et cils à Brest</title>
-<meta name="description" content="O’uv By Sourire white, institut de bronzage, blanchiment dentaire et extensions de cils au 152 rue Jean Jaurès à Brest. Du lundi au samedi.">
+<title>O’uv By Sourire white · Bronzage, blanchiment et cils à Brest</title>
+<meta name="description" content="Institut à Brest : bronzage UV, blanchiment dentaire, extensions de cils. 152 rue Jean Jaurès, 4,9 sur 5 sur 161 avis Google.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#2B1E16">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232B1E16'/%3E%3Ccircle cx='32' cy='30' r='12' fill='%23E9B44C'/%3E%3Cpath d='M20 42q12 10 24 0' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../_commun/maquette.css">
+<meta name="theme-color" content="#FF2FB3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Crect width='9' height='9' rx='2' fill='%23FF2FB3'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/tilt-neon.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../_commun/v2.css">
 <style>
-:root{--bg:#FBF8F3;--paper:#FFFFFF;--ink:#231812;--soft:#6F6157;--line:rgba(43,30,22,.12);--accent:#C8863A;--accent-ink:#fff;--accent-text:#9E6224;--dark:#2B1E16;--dark-ink:#FBF8F3;--star:#E9A93A;--f-display:"Instrument Serif",Georgia,serif;--f-body:Inter}
-.hero h1{font-weight:400;letter-spacing:-.01em}
-.hero h1 em{color:var(--accent-text)}
-.h2 em,.final .h2 em{color:var(--accent-text)}
-.hero{background:radial-gradient(120% 80% at 85% 20%,#FCE7C2 0,rgba(252,231,194,0) 60%),var(--bg)}
-.hero .wrap{display:grid;gap:36px;align-items:center}
-.sun{position:relative;max-width:460px;margin:0 auto;width:100%;aspect-ratio:1}
-.sun svg{position:absolute;inset:0;width:100%;height:100%}
-.sun .rays{transform-origin:200px 200px;animation:spin 70s linear infinite}
-.sun .glow{animation:pulse 5s ease-in-out infinite;transform-origin:200px 200px}
-.sun .smile{stroke-dasharray:240;stroke-dashoffset:240;animation:draw 1.6s .4s cubic-bezier(.3,.7,.2,1) forwards}
-.sun .lash{stroke-dasharray:40;stroke-dashoffset:40;animation:draw .7s forwards}
-.sun .lash:nth-of-type(2){animation-delay:.1s}.sun .lash:nth-of-type(3){animation-delay:.2s}.sun .lash:nth-of-type(4){animation-delay:.3s}.sun .lash:nth-of-type(5){animation-delay:.4s}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes pulse{50%{transform:scale(1.06);opacity:.75}}
-@keyframes draw{to{stroke-dashoffset:0}}
-.tag{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:13px;box-shadow:0 18px 30px -22px rgba(43,30,22,.55);animation:float 6s ease-in-out infinite}
-.tag b{display:block;font:400 24px/1.05 var(--f-display);color:var(--accent-text)}
-.tag.t1{left:-2%;bottom:8%}
-.tag.t2{right:-1%;top:6%;animation-delay:-3s}
-@keyframes float{50%{transform:translateY(-10px)}}
-.band{background:var(--dark);color:var(--dark-ink);overflow:hidden;padding:18px 0}
-.band div{display:flex;gap:36px;white-space:nowrap;font:italic 400 30px var(--f-display);width:max-content;animation:mq 40s linear infinite}
-.band span:nth-child(even){color:#E9B44C}
-@keyframes mq{to{transform:translateX(-50%)}}
-.trio{display:grid;gap:18px}
-.svc{position:relative;border-radius:26px;padding:30px 26px 26px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
-.svc .num{font:400 64px/1 var(--f-display);color:#EFE3D2;position:absolute;right:20px;top:14px}
-.svc h3{font:400 34px/1.05 var(--f-display);margin:46px 0 10px}
-.svc p{color:var(--soft);font-size:15px}
-.svc ul{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line)}
-.svc li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
-.svc .ico{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;position:absolute;left:26px;top:22px}
-.svc .ico svg{width:28px;height:28px}
-.svc.uv .ico{background:#FCE7C2;color:#9E6224}
-.svc.dent .ico{background:#EAF1F4;color:#2F5D72}
-.svc.cils .ico{background:#F3E4DE;color:#7A3E2E}
-.svc .q{margin-top:16px;font:italic 400 19px/1.3 var(--f-display);color:var(--ink)}
-.svc .q small{display:block;font:500 12px var(--f-body);color:var(--soft);margin-top:4px}
-.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
-.nums b{display:block;font:400 48px/1 var(--f-display);color:var(--dark)}
-.nums span{font-size:14px;color:var(--soft)}
-.atelier .gal .ph:nth-child(1){aspect-ratio:4/5}
-.big{text-align:center;padding:30px 0 10px}
-.big q{display:block;font:400 clamp(28px,4.6vw,48px)/1.15 var(--f-display);max-width:900px;margin:0 auto;quotes:"« " " »"}
-.big small{display:block;margin-top:16px;color:var(--soft);font-size:14px}
-.final{text-align:center;padding:90px 0;background:radial-gradient(80% 90% at 50% 100%,#FCE7C2 0,rgba(252,231,194,0) 70%)}
-.final .h2{max-width:760px;margin:0 auto}
-.final .ctas{justify-content:center}
-.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.slots button{border:1px solid rgba(255,255,255,.25);background:transparent;border-radius:12px;padding:9px 0;cursor:pointer;font-size:14px}
-.slots button.on{background:#E9B44C;color:#231812;border-color:#E9B44C}
-@media (min-width:860px){.trio{grid-template-columns:repeat(3,1fr)}}
-@media (min-width:980px){.hero .wrap{grid-template-columns:1.1fr .9fr}.hero{padding:54px 0 96px}}
-@media (prefers-reduced-motion:reduce){.sun .rays,.sun .glow,.band div,.tag{animation:none}.sun .smile,.sun .lash{animation:none;stroke-dashoffset:0}}
+@font-face{font-family:Tilt Neon;font-weight:400;src:url(/fonts/tilt-neon.woff2) format("woff2");font-display:swap}@font-face{font-family:Outfit;font-weight:400;src:url(/fonts/outfit-400.woff2) format("woff2");font-display:swap}@font-face{font-family:Outfit;font-weight:600;src:url(/fonts/outfit-600.woff2) format("woff2");font-display:swap}
+:root{--fond:#140A16;--encre:#fff;--acc:#FF2FB3;--tit:Tilt Neon;--txt:Outfit;--l:#FF8A1F;--trou:#2a1730}
+html[data-l="1"]{--l:#3D7BFF}html[data-l="2"]{--l:#FF2FB3}
+body{background:#140A16}
+.hero{position:relative;display:grid;grid-template-columns:1.45fr 1fr;gap:3vw;min-height:calc(100svh - 95px);padding:26px var(--pad);align-items:center;overflow:clip}
+.hero:before{content:"";position:absolute;right:-10%;top:-30%;width:85vw;height:85vw;background:radial-gradient(closest-side,var(--l),transparent);opacity:.42;transition:background .4s}
+.hero>*{position:relative}
+.mots button{display:block;background:none;border:0;padding:0;text-align:left;white-space:nowrap;font:400 clamp(50px,8vw,136px)/1.04 var(--tit);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.42);transition:color .25s}
+.mots button[aria-pressed=true]{color:#fff;-webkit-text-stroke:0;text-shadow:0 0 .06em #fff,0 0 .16em var(--l),0 0 .42em var(--l)}
+h1{font:400 clamp(19px,1.9vw,26px)/1.35 var(--txt);margin-bottom:16px;max-width:28em}
+.dit{min-height:5.2em;margin-top:20px;max-width:34em;font-size:20px}
+.dit b{display:block;font-weight:600;font-size:16px;margin-top:4px}
+.vue{height:min(74svh,680px);position:relative;border-radius:26px;overflow:hidden;box-shadow:0 0 0 3px #fff,0 0 34px 6px var(--l);transition:box-shadow .4s}
+.vue .ph{position:absolute;inset:0;height:100%;opacity:0;transition:opacity .5s}
+.vue .ph.on{opacity:1;z-index:2}
+.btn{border-radius:99px;margin-top:14px}
+.lieu{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:16px;align-items:stretch}
+.lieu h2{grid-column:1/-1;margin-bottom:20px;max-width:14em}
+.lieu .ph{border-radius:26px;aspect-ratio:3/4}
+.lieu .ph:nth-of-type(2){margin-top:46px}
+.avis{background:#FF2FB3;color:#140A16;display:grid;grid-template-columns:repeat(3,1fr);gap:4vw}
+.avis h2{grid-column:1/-1}
+.avis p{font-size:22px;line-height:1.4}.avis p+p{font-size:16px;font-weight:600;margin-top:12px}
+.rdv{background:#fff;color:#140A16;--encre:#140A16;display:grid;grid-template-columns:1.2fr 1fr;gap:6vw}
+.rdv h2{grid-column:1/-1}.rdv .btn{width:100%;background:#140A16;color:#fff}.rad span{border-radius:99px}.rdv .rad input:checked+span{color:#140A16}
+.venir{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.venir h2{margin-bottom:20px}.venir p{margin:14px 0}.venir .ph{border-radius:26px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:22px;gap:22px;min-height:0}.mots button{font-size:15.5vw}.dit{font-size:18px;margin-top:14px}.vue{height:auto;aspect-ratio:4/5}
+.lieu{grid-template-columns:1fr 1fr;gap:10px}.lieu .ph:nth-of-type(2){margin:0}.lieu .ph:nth-of-type(3){grid-column:1/-1}.avis,.rdv,.venir{grid-template-columns:1fr;gap:28px}}
 </style>
 </head>
 <body>
-
-<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour O’uv By Sourire white par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
-
-<nav class="nav"><div class="wrap">
-  <a href="#" class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2B1E16"/><circle cx="17" cy="15" r="6.5" fill="#E9B44C"/><path d="M10.5 22q6.5 5 13 0" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>O’uv By Sourire white</a>
-  <div class="links"><a href="#prestations">Prestations</a><a href="#institut">L’institut</a><a href="#avis">Avis</a><a href="#horaires">Horaires et accès</a></div>
-  <a class="btn sm" href="tel:+33773875937"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-</div></nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div>
-      <span class="pill rv" data-status><i></i><span>Du lundi au samedi · rue Jean Jaurès</span></span>
-      <h1 class="hl">Bonne mine, <em>sourire éclatant</em> et regard de biche, à Brest</h1>
-      <p class="lead rv">Bronzage UV, blanchiment dentaire et extensions de cils, au même endroit. Une équipe souriante qui vous met à l’aise dès que vous passez la porte.</p>
-      <div class="ctas rv">
-        <a class="btn acc" href="tel:+33773875937"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>07 73 87 59 37</a>
-        <a class="btn ghost" href="sms:+33773875937">Prendre rendez-vous par SMS</a>
-      </div>
-    </div>
-    <div class="sun rv" aria-hidden="true">
-      <svg viewBox="0 0 400 400">
-        <defs>
-          <radialGradient id="core" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#FFE3A3"/><stop offset=".6" stop-color="#E9B44C"/><stop offset="1" stop-color="#C8863A"/></radialGradient>
-          <radialGradient id="halo"><stop offset="0" stop-color="#F7C97A" stop-opacity=".55"/><stop offset="1" stop-color="#F7C97A" stop-opacity="0"/></radialGradient>
-        </defs>
-        <circle class="glow" cx="200" cy="200" r="190" fill="url(#halo)"/>
-        <g class="rays" stroke="#C8863A" stroke-width="2.4" stroke-linecap="round" opacity=".7">
-          <g id="ray"><path d="M200 34v34"/></g>
-          <use href="#ray" transform="rotate(20 200 200)"/><use href="#ray" transform="rotate(40 200 200)"/><use href="#ray" transform="rotate(60 200 200)"/><use href="#ray" transform="rotate(80 200 200)"/><use href="#ray" transform="rotate(100 200 200)"/><use href="#ray" transform="rotate(120 200 200)"/><use href="#ray" transform="rotate(140 200 200)"/><use href="#ray" transform="rotate(160 200 200)"/><use href="#ray" transform="rotate(180 200 200)"/><use href="#ray" transform="rotate(200 200 200)"/><use href="#ray" transform="rotate(220 200 200)"/><use href="#ray" transform="rotate(240 200 200)"/><use href="#ray" transform="rotate(260 200 200)"/><use href="#ray" transform="rotate(280 200 200)"/><use href="#ray" transform="rotate(300 200 200)"/><use href="#ray" transform="rotate(320 200 200)"/><use href="#ray" transform="rotate(340 200 200)"/>
-        </g>
-        <circle cx="200" cy="200" r="112" fill="url(#core)"/>
-        <!-- œil fermé avec cils -->
-        <path d="M150 178q50 34 100 0" stroke="#2B1E16" stroke-width="5" fill="none" stroke-linecap="round"/>
-        <g stroke="#2B1E16" stroke-width="4" stroke-linecap="round" fill="none">
-          <path class="lash" d="M162 188l-10 14"/><path class="lash" d="M180 195l-5 17"/><path class="lash" d="M200 197v18"/><path class="lash" d="M220 195l5 17"/><path class="lash" d="M238 188l10 14"/>
-        </g>
-        <!-- sourire blanc -->
-        <path class="smile" d="M152 246q48 40 96 0" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round"/>
-      </svg>
-      <div class="tag t1"><b>4,9/5</b>161 avis Google</div>
-      <div class="tag t2"><b>3 en 1</b>UV · dents · cils</div>
-    </div>
-  </div>
-</header>
-
-<div class="band" aria-hidden="true"><div>
-  <span>Bronzage UV</span><span>Blanchiment dentaire</span><span>Extensions de cils</span><span>Rue Jean Jaurès</span><span>Brest</span>
-  <span>Bronzage UV</span><span>Blanchiment dentaire</span><span>Extensions de cils</span><span>Rue Jean Jaurès</span><span>Brest</span>
-</div></div>
-
-<section id="prestations">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="kick">Prestations</p><h2 class="h2">Trois envies, <em>une seule adresse</em></h2></div>
-      <p>Chaque prestation s’affichera avec sa durée et son prix : vos clientes savent à quoi s’attendre avant de venir. <span class="todo">liste et prix à compléter avec vous</span></p>
-    </div>
-    <div class="trio">
-      <article class="svc uv rv">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div>
-        <span class="num">01</span>
-        <h3>Bronzage UV</h3>
-        <p>Une jolie mine toute l’année, même sous le ciel brestois.</p>
-        <ul>
-          <li><span class="todo">séance</span> <span class="p"><span class="todo">prix</span></span></li>
-          <li><span class="todo">forfait / abonnement</span> <span class="p"><span class="todo">prix</span></span></li>
-        </ul>
-      </article>
-      <article class="svc dent rv">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7.5.4 2.5 1 6 2.5 6s1.8-3 2.5-5.5c.3-1 .7-1.5 2-1.5s1.7.5 2 1.5c.7 2.5 1 5.5 2.5 5.5s2.1-3.5 2.5-6c.5-3 2-4.5 2-7.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></div>
-        <span class="num">02</span>
-        <h3>Blanchiment dentaire</h3>
-        <p>Un sourire plus blanc, avec un résultat qui se voit tout de suite.</p>
-        <ul>
-          <li><span class="todo">séance</span> <span class="p"><span class="todo">prix</span></span></li>
-          <li><span class="todo">cure</span> <span class="p"><span class="todo">prix</span></span></li>
-        </ul>
-        <p class="q">« Ça se voit tout de suite, mes dents sont beaucoup plus blanches »<small>Manon R. · avis Google · juillet 2026</small></p>
-      </article>
-      <article class="svc cils rv">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11q9 7 18 0"/><path d="M6 13.5l-1.5 3M9.5 15l-.8 3.2M12 15.5V19M14.5 15l.8 3.2M18 13.5l1.5 3"/></svg></div>
-        <span class="num">03</span>
-        <h3>Extensions de cils</h3>
-        <p>Une pose minutieuse, cil par cil, qui tient dans le temps.</p>
-        <ul>
-          <li><span class="todo">pose</span> <span class="p"><span class="todo">prix</span></span></li>
-          <li><span class="todo">remplissage</span> <span class="p"><span class="todo">prix</span></span></li>
-        </ul>
-        <p class="q">« Même 1 mois après la pose est toujours intacte »<small>Adélia P. · avis Google · septembre 2026</small></p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="institut" class="atelier" style="padding-top:0">
-  <div class="wrap split">
-    <div class="gal rv">
-      <div class="ph wide"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vos photos ici</b><small>vos plus belles poses de cils</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>L’institut</b><small>vos cabines UV</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Avant / après</b><small>blanchiment</small></div></div>
-    </div>
-    <div class="rv">
-      <p class="kick">L’institut</p>
-      <h2 class="h2">« Les filles sont adorables », <em>et ça se sent</em></h2>
-      <p style="color:var(--soft)">Au 152 rue Jean Jaurès, l’équipe d’O’uv By Sourire white accueille ses clientes avec le sourire, prend soin de chaque détail et soigne la qualité, des cabines de bronzage à la pose de cils. Résultat : des clientes fidèles depuis des mois, et presque que des 5 étoiles.</p>
-      <div class="nums">
-        <div><b>4,9</b><span>note Google</span></div>
-        <div><b>161</b><span>avis clientes</span></div>
-        <div><b>6 j</b><span>sur 7, du lundi au samedi</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="avis" style="padding-top:0">
-  <div class="wrap">
-    <div class="big rv">
-      <q>Franchement le meilleur salon de beauté de Brest !</q>
-      <small>Suzy · avis Google · mai 2026</small>
-    </div>
-    <div class="head rv" style="margin-top:56px"><div><p class="kick">Avis clientes</p><h2 class="h2">4,9 sur 5 <em>sur 161 avis</em></h2></div></div>
-    <div class="grid c2">
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Meilleur salon de brest, les filles sont adorables et super accueillantes, les prestations sont de qualités. En presque un an je n’ai jamais été déçue que ce soit des uv ou des cils […]</q><small>Adélia P. · avis Google · septembre 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Les filles sont super gentilles, toujours souriantes et mettent à l’aise dès qu’on arrive. J’ai fait un blanchiment dentaire et je suis vraiment trop contente du résultat.</q><small>Manon R. · avis Google · juillet 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Travail très professionnel, minutieux et le résultat est magnifique ! Mes cils tiennent super bien et le rendu est exactement ce que je voulais.</q><small>Lola B. · avis Google · mai 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>La technicienne fait preuve d’une grande patience et a le soucis du détail ! Les extensions sont d’une très bonne qualité […]</q><small>Maeva G. · avis Google · février 2025</small></figure>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="opt rv">
-      <span class="rib">Option</span>
-      <div class="in2">
-        <div>
-          <p class="kick" style="color:#E9B44C">Réservation en ligne</p>
-          <h2 class="h2">Vos clientes réservent, <em>même pendant une pose de cils</em></h2>
-          <p>Pendant une pose, impossible de décrocher. Avec la réservation en ligne, vos clientes choisissent leur prestation et un créneau libre, et vous recevez la demande par SMS ou par mail.</p>
-          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire. Le site vitrine n’en a pas besoin.</p>
-        </div>
-        <form data-demo>
-          <label>Prestation<div class="chips"><button class="on">Cils</button><button>Blanchiment</button><button>UV</button></div></label>
-          <label>Créneau<div class="slots chips"><button class="on">Lun 14h</button><button>Mar 11h</button><button>Mer 15h</button><button>Jeu 17h</button><button>Ven 12h</button><button>Sam 11h</button></div></label>
-          <label>Votre prénom<input type="text" placeholder="Prénom"></label>
-          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
-          <button class="btn" type="submit">Demander ce créneau</button>
-          <p class="ok">Demande envoyée (démonstration). L’institut vous confirme le rendez-vous par SMS.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="horaires" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Horaires et accès</p><h2 class="h2">Passez <em>nous voir</em></h2></div></div>
-    <div class="grid c3">
-      <div class="box rv">
-        <h3>Horaires</h3>
-        <table class="hours">
-          <tr data-day="1"><td>Lundi</td><td>13h-19h</td></tr>
-          <tr data-day="2"><td>Mardi</td><td>11h-19h</td></tr>
-          <tr data-day="3"><td>Mercredi</td><td>11h-19h</td></tr>
-          <tr data-day="4"><td>Jeudi</td><td>11h-19h</td></tr>
-          <tr data-day="5"><td>Vendredi</td><td>11h-19h</td></tr>
-          <tr data-day="6"><td>Samedi</td><td>11h-19h</td></tr>
-          <tr data-day="0"><td>Dimanche</td><td>Fermé</td></tr>
-        </table>
-        <p class="muted" style="margin-top:12px">Horaires de la fiche Google.</p>
-      </div>
-      <div class="box rv">
-        <h3>Adresse</h3>
-        <p>152 rue Jean Jaurès<br>29200 Brest</p>
-        <p style="margin-top:18px"><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=152+rue+Jean+Jaur%C3%A8s+29200+Brest" target="_blank" rel="noopener">Itinéraire</a></p>
-        <h3 style="margin-top:28px">Téléphone</h3>
-        <p><a href="tel:+33773875937" style="font-size:20px">07 73 87 59 37</a></p>
-      </div>
-      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=152+rue+Jean+Jaur%C3%A8s,+29200+Brest&z=15&output=embed"></iframe></div>
-    </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap rv">
-    <p class="kick">O’uv By Sourire white</p>
-    <h2 class="h2">Envie d’un coup d’éclat ? <em>Réservez votre séance.</em></h2>
-    <div class="ctas"><a class="btn acc" href="tel:+33773875937">07 73 87 59 37</a><a class="btn ghost" href="sms:+33773875937">Envoyer un SMS</a></div>
-  </div>
-</section>
-
-<footer><div class="wrap">
-  <span>© <span data-year>2026</span> O’uv By Sourire white · Bronzage, blanchiment dentaire, cils · Brest</span>
-  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
-</div></footer>
-
-<div class="callbar">
-  <a href="tel:+33773875937"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-  <a href="sms:+33773875937"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg>SMS</a>
-</div>
-
-<script>window.HORAIRES={1:[["13:00","19:00"]],2:[["11:00","19:00"]],3:[["11:00","19:00"]],4:[["11:00","19:00"]],5:[["11:00","19:00"]],6:[["11:00","19:00"]]};</script>
-<script src="../_commun/maquette.js"></script>
+<div class="md"><span>Maquette gratuite préparée pour O’uv By Sourire white</span><a href="https://maison-dev.com/">Maison Dev</a></div>
+<nav class="nav"><a class="nom" href="#top">O’uv</a><a class="l" href="#lieu">L’institut</a><a class="l" href="#avis">Avis</a><a class="l" href="#rdv">Rendez-vous</a><a class="l" href="#venir">Venir</a><a class="tel" href="tel:+33773875937">07 73 87 59 37</a></nav>
+<main id="top">
+<section class="hero"><div><h1>À Brest, il pleut. Au 152 rue Jean Jaurès, on allume la lumière.</h1>
+<div class="mots"><button type="button" aria-pressed="true">Bronzage</button><button type="button" aria-pressed="false">Sourire blanc</button><button type="button" aria-pressed="false">Cils</button></div>
+<p class="dit" aria-live="polite"></p><a class="btn" href="#rdv">Prendre rendez-vous</a></div>
+<div class="vue"><button class="ph on" type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2GuxT7SVMDHHWNymQa72dZ7t2DqS9xZhMmL5PFuIbf9WWtCUW8e3aVKyELsNgQDxo_zkntvC9lPs0Jc0J2VPLWF7Iw8Dj_iLFyp2C53cKU3sR5HJ9rq1k12i6QRF3laanUkeXGHbbmfLd=w1600" data-cap="Les deux cabines de bronzage" aria-label="Agrandir : Les deux cabines de bronzage"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2GuxT7SVMDHHWNymQa72dZ7t2DqS9xZhMmL5PFuIbf9WWtCUW8e3aVKyELsNgQDxo_zkntvC9lPs0Jc0J2VPLWF7Iw8Dj_iLFyp2C53cKU3sR5HJ9rq1k12i6QRF3laanUkeXGHbbmfLd=w1000" width="3200" height="4800" alt="Les deux cabines de bronzage" referrerpolicy="no-referrer" style="object-position:50% 70%"></button><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgo2hLw6VoIh9buCeVdp1I5z-VbC3HrQDjnqC6LCk3HEm3CVyrTLTHMQNf5BBnR43XsQQzKE97g6NFu7d9GBo2AsRR7QBYipEn09xNpz3ogjP46N3Bm5-fBVJTYw7R7zI-JhkE784uRXUo=w1600" data-cap="Le blanchiment dentaire sous la lampe" aria-label="Agrandir : Le blanchiment dentaire sous la lampe"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgo2hLw6VoIh9buCeVdp1I5z-VbC3HrQDjnqC6LCk3HEm3CVyrTLTHMQNf5BBnR43XsQQzKE97g6NFu7d9GBo2AsRR7QBYipEn09xNpz3ogjP46N3Bm5-fBVJTYw7R7zI-JhkE784uRXUo=w1000" width="3199" height="4800" alt="Le blanchiment dentaire sous la lampe" referrerpolicy="no-referrer" style="object-position:60% 60%"></button><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WiNAoA12pcR0TFDhMXtzcYiNy9-Mox9VpqlbLlX1hLPxaEk5FGZ6I3i_eVIikrPgZ5LIw4VVYnnhSAvTNXkqd2cyL6qsnZcNpEpxcjso5_rmj0wCVu4SbtVr3npw9clBPCYnMtO=w1600" data-cap="Une pose d’extensions de cils" aria-label="Agrandir : Une pose d’extensions de cils"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiNAoA12pcR0TFDhMXtzcYiNy9-Mox9VpqlbLlX1hLPxaEk5FGZ6I3i_eVIikrPgZ5LIw4VVYnnhSAvTNXkqd2cyL6qsnZcNpEpxcjso5_rmj0wCVu4SbtVr3npw9clBPCYnMtO=w900" width="732" height="716" alt="Une pose d’extensions de cils" referrerpolicy="no-referrer" style="object-position:50% 50%"></button></div></section>
+<section class="s lieu" id="lieu"><h2>L’institut brille aussi le soir</h2><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Whe8uHgrYI3odn4pMpi1UPkDfaF_X75zsgDXeQvuB_nIlGGl-ukn4DgagJ6cCtVwMuSGSddhxoB8T4ePYNYVzE9xM15MgEb9CclaUqchFJ52fsVlhXd6TANPT0dZvkl3aRnRU1_gEJZPp4=w1600" data-cap="Le salon et son néon rose" aria-label="Agrandir : Le salon et son néon rose"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Whe8uHgrYI3odn4pMpi1UPkDfaF_X75zsgDXeQvuB_nIlGGl-ukn4DgagJ6cCtVwMuSGSddhxoB8T4ePYNYVzE9xM15MgEb9CclaUqchFJ52fsVlhXd6TANPT0dZvkl3aRnRU1_gEJZPp4=w900" width="878" height="1560" alt="Le salon et son néon rose" referrerpolicy="no-referrer" loading="lazy"></button><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8swJ54sDnmMWWmawZKEtY3EXEgKEAccOvbkerSX8Z3-rzbiiLvv-YBZJtvmJ4O32nPwS8vyZ-rjtAgzFW17moZG-RdowJGg291Q6j-Hvavp8Kxfvaf0XDnB-g3_IeYGy4MIuK03EoUWg=w1600" data-cap="La lash room, pendant une pose" aria-label="Agrandir : La lash room, pendant une pose"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8swJ54sDnmMWWmawZKEtY3EXEgKEAccOvbkerSX8Z3-rzbiiLvv-YBZJtvmJ4O32nPwS8vyZ-rjtAgzFW17moZG-RdowJGg291Q6j-Hvavp8Kxfvaf0XDnB-g3_IeYGy4MIuK03EoUWg=w900" width="1179" height="2096" alt="La lash room, pendant une pose" referrerpolicy="no-referrer" loading="lazy"></button><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgkp72HGsMPNUDrUOzALe_mofLAtqc3St3KJdoQ-aPRQmsFM4YI1WPGOCtrTX7141rRZ97liyrifnxMPobPfD4vSrUoPxB6w550Rm3RREk5fS8TBl8o_kE9xTCsgtZo7toxNqze69YuO7Zd=w1600" data-cap="La vitrine, le soir" aria-label="Agrandir : La vitrine, le soir"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgkp72HGsMPNUDrUOzALe_mofLAtqc3St3KJdoQ-aPRQmsFM4YI1WPGOCtrTX7141rRZ97liyrifnxMPobPfD4vSrUoPxB6w550Rm3RREk5fS8TBl8o_kE9xTCsgtZo7toxNqze69YuO7Zd=w900" width="3600" height="4800" alt="La vitrine, le soir" referrerpolicy="no-referrer" loading="lazy"></button></section>
+<section class="s avis" id="avis"><h2>4,9 sur 5, 161 avis Google</h2>
+<div><p>Meilleur salon de brest, les filles sont adorables et super accueillantes […] En presque un an je n’ai jamais été déçue que ce soit des uv ou des cils</p><p>Adélia, septembre 2026</p></div>
+<div><p>J’ai fait un blanchiment dentaire et je suis vraiment trop contente du résultat. Ça se voit tout de suite</p><p>Manon, juillet 2026</p></div>
+<div><p>Travail très professionnel, minutieux et le résultat est magnifique ! Mes cils tiennent super bien</p><p>Lola, mai 2026</p></div></section>
+<section class="s rdv" id="rdv"><h2>Rendez-vous par SMS</h2><form style="display:contents" data-num="+33773875937" data-tpl="Bonjour ! Je voudrais un rendez-vous pour {quoi}, {quand}.[ Je m’appelle {nom}.] Merci !"><div><fieldset class="rad"><legend>Pour</legend><label><input type="radio" name="quoi" value="une séance de bronzage" checked><span>Bronzage</span></label><label><input type="radio" name="quoi" value="un blanchiment dentaire"><span>Sourire blanc</span></label><label><input type="radio" name="quoi" value="des extensions de cils"><span>Cils</span></label></fieldset><fieldset class="rad"><legend>Plutôt</legend><label><input type="radio" name="quand" value="dès que possible" checked><span>Dès que possible</span></label><label><input type="radio" name="quand" value="en semaine"><span>En semaine</span></label><label><input type="radio" name="quand" value="en fin de journée"><span>Le soir</span></label><label><input type="radio" name="quand" value="un samedi"><span>Samedi</span></label></fieldset><label class="ch">Votre prénom<input name="nom" autocomplete="given-name"></label></div><div><p class="bulle"></p><a class="btn" href="#">Envoyer le SMS</a></div></form></section>
+<section class="s venir" id="venir"><div><h2>Rue Jean Jaurès</h2><p>152 rue Jean Jaurès, 29200 Brest<br><a href="https://www.google.com/maps/dir/?api=1&destination=O%27uv%20By%20Sourire%20white%2C%20152%20Rue%20Jean%20Jaur%C3%A8s%2C%2029200%20Brest">Itinéraire</a></p><p class="st"></p><table class="hor"><tr data-j="1"><td>Lundi</td><td>13h–19h</td></tr><tr data-j="2"><td>Mardi</td><td>11h–19h</td></tr><tr data-j="3"><td>Mercredi</td><td>11h–19h</td></tr><tr data-j="4"><td>Jeudi</td><td>11h–19h</td></tr><tr data-j="5"><td>Vendredi</td><td>11h–19h</td></tr><tr data-j="6"><td>Samedi</td><td>11h–19h</td></tr><tr data-j="0"><td>Dimanche</td><td>Fermé</td></tr></table></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjaHnXiZ0awn1KOzKikHl8Q_lUV5AgYefO81sH4BQhqnTl2Dd1p6WSV7VuteYm4ChqbkGu9d4G05qcHOiFjZ_f5XBDYMjrsA-xTzdMF5K7wfyoJZHxPWSDJbHMVh1JyiKjb4nHo5w=w1600" data-cap="La façade de l’institut" aria-label="Agrandir : La façade de l’institut"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjaHnXiZ0awn1KOzKikHl8Q_lUV5AgYefO81sH4BQhqnTl2Dd1p6WSV7VuteYm4ChqbkGu9d4G05qcHOiFjZ_f5XBDYMjrsA-xTzdMF5K7wfyoJZHxPWSDJbHMVh1JyiKjb4nHo5w=w1100" width="1290" height="1606" alt="La façade de l’institut" referrerpolicy="no-referrer" loading="lazy"></button></section>
+</main>
+<footer><span>O’uv By Sourire white</span><span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a>, page non référencée</span></footer>
+<div class="appel"><a href="tel:+33773875937">Appeler</a><a href="sms:+33773875937">Écrire un SMS</a></div>
+<dialog aria-label="Photo"><img src="data:," alt=""><p><span></span><button type="button">Fermer</button></p></dialog>
+<script>window.HEURES={"1": [[13, 19]], "2": [[11, 19]], "3": [[11, 19]], "4": [[11, 19]], "5": [[11, 19]], "6": [[11, 19]]}</script>
+<script src="../_commun/v2.js"></script>
+<script>var b=$$('.mots button'),v=$$('.vue .ph'),t=[['Deux cabines pour garder bonne mine, du lundi au samedi.',''],['« Mes dents sont beaucoup plus blanches et le rendu est super beau. »','Manon, avis Google'],['« Même 1 mois après la pose est toujours intacte. »','Adélia, avis Google']],k=0,auto;
+function va(i){k=i;document.documentElement.dataset.l=i;b.forEach(function(e,j){e.setAttribute('aria-pressed',j===i)});v.forEach(function(e,j){e.classList.toggle('on',j===i);e.tabIndex=j===i?0:-1});var p=$('.dit');p.textContent=t[i][0];if(t[i][1]){var s=document.createElement('b');s.textContent=t[i][1];p.append(s)}}
+b.forEach(function(e,i){e.addEventListener('click',function(){clearInterval(auto);va(i);var r=$$('input[name=quoi]')[i];r.checked=true;r.dispatchEvent(new Event('input',{bubbles:true}))})});va(0);if(ANIM)auto=setInterval(function(){va((k+1)%3)},3800);</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

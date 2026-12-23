@@ -2,212 +2,73 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash);
+if(/[?&]anim=1/.test(location.search)||!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Auberge Chez Virginie · Restaurant et chambres d’hôtes à Saugues</title>
-<meta name="description" content="Auberge Chez Virginie à Saugues (Haute-Loire) : cuisine familiale traditionnelle, menu du jour à 15 €, chambres d’hôtes au centre du bourg, ouvert toute l’année.">
+<title>Auberge Chez Virginie · Bar, restaurant et chambres à Saugues</title>
+<meta name="description" content="Bar, restaurant et chambres à Saugues, sur le GR 65. Menu du jour à 15 €, chambres dès 35 €.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#1D3F6E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231D3F6E'/%3E%3Cpath d='M32 50 14 26a20 14 0 0 1 36 0z' fill='%23F2C230'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../_commun/maquette.css">
+<meta name="theme-color" content="#A3123A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Crect width='9' height='9' rx='2' fill='%23A3123A'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/oleo-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../_commun/v2.css">
 <style>
-:root{--bg:#F3EEE6;--paper:#FCFAF6;--ink:#1C2229;--soft:#5C6168;--line:rgba(28,34,41,.13);--accent:#F2C230;--accent-ink:#1C2229;--accent-text:#1D3F6E;--dark:#1D3F6E;--dark-ink:#F7F3EA;--f-display:"Instrument Serif",Georgia,serif;--f-body:Inter}
-.hero .wrap{display:grid;gap:36px;align-items:center}
-.hero h1 em{color:var(--dark)}
-.shell{position:relative;max-width:440px;width:100%;margin:0 auto;aspect-ratio:1}
-.shell svg{position:absolute;inset:0;width:100%;height:100%}
-.shell .rays path{stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.6s cubic-bezier(.5,.1,.3,1) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-.tag{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:13px;box-shadow:0 18px 30px -22px rgba(29,63,110,.55);animation:float 6s ease-in-out infinite}
-.tag b{display:block;font:400 26px/1 var(--f-display)}
-.tag.t1{left:0;bottom:10%}.tag.t2{right:0;top:6%;animation-delay:-3s}
-@keyframes float{50%{transform:translateY(-10px)}}
-.menu{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:30px;position:relative;overflow:hidden}
-.menu .price{font:400 72px/1 var(--f-display);color:var(--dark)}
-.menu .price small{font-size:28px}
-.menu h3{font:400 32px/1.1 var(--f-display);margin:6px 0 4px}
-.menu .when{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);font-weight:600}
-.menu ol{list-style:none;margin-top:20px;display:grid;gap:0;counter-reset:c}
-.menu li{padding:10px 0;border-top:1px dashed var(--line);display:flex;gap:12px;align-items:baseline}
-.menu ul li:before{content:none}
-.menu li:before{counter-increment:c;content:counter(c);font:400 20px var(--f-display);color:var(--soft);width:18px}
-.menu.dark{background:var(--dark);color:var(--dark-ink);border:0}
-.menu.dark .price{color:var(--accent)}
-.menu.dark .when{color:rgba(247,243,234,.7)}
-.menu.dark li{border-color:rgba(247,243,234,.2)}
-.menu.dark li:before{color:var(--accent)}
-.rooms{width:100%;border-collapse:collapse;font-size:17px}
-.rooms td{padding:12px 0;border-bottom:1px dashed var(--line)}
-.rooms td:last-child{text-align:right;font:400 26px/1 var(--f-display)}
-.gr65{background:var(--accent);border-radius:30px;padding:34px 24px;display:grid;gap:22px;align-items:center}
-.gr65 .h2 em{color:var(--dark)}
-.gr65 .mark{display:flex;gap:10px;align-items:center;font:600 13px Inter;letter-spacing:.12em;text-transform:uppercase}
-.gr65 .mark i{display:inline-block;width:46px;height:10px;background:linear-gradient(#fff 0 50%,#D63A2F 50%);border-radius:2px}
-@media (min-width:720px){.gr65{grid-template-columns:1.2fr .8fr;padding:54px}}
-@media (min-width:980px){.hero .wrap{grid-template-columns:1.1fr .9fr}.hero{padding:54px 0 90px}}
+@font-face{font-family:Oleo;font-weight:400;src:url(/fonts/oleo-700.woff2) format("woff2");font-display:swap}@font-face{font-family:Nunito Sans;font-weight:400;src:url(/fonts/nunito-sans-400.woff2) format("woff2");font-display:swap}@font-face{font-family:Nunito Sans;font-weight:700;src:url(/fonts/nunito-sans-700.woff2) format("woff2");font-display:swap}
+:root{--fond:#A3123A;--encre:#fff;--acc:#F3E27A;--acct:#2A0610;--tit:Oleo;--txt:Nunito Sans;--nav:#17120F;--navt:#fff}
+.hero{display:grid;grid-template-columns:1fr 1.18fr;min-height:calc(100svh - 95px)}
+.hero>.ph{height:100%;min-height:420px}.hero>.ph img{position:absolute;inset:0}
+.ens{background:#17120F;border:10px solid var(--acc);display:flex;flex-direction:column;justify-content:center;padding:26px clamp(20px,3.4vw,56px)}
+h1{font-size:clamp(50px,6.9vw,112px);line-height:.93}
+h1 b{color:var(--acc);font-weight:400}
+.ens p{font-size:21px;margin:20px 0 24px;max-width:27em}
+.act{display:flex;flex-wrap:wrap;gap:12px}.btn.x{background:#A3123A;color:#fff}
+.jour{padding-bottom:40px}
+.jour h2{max-width:11em;margin-bottom:46px}
+/* Le balisage du GR, blanc et rouge, relie les étapes */
+.jour ol{padding:0;list-style:none;position:relative}
+.jour ol:before{content:"";position:absolute;left:11px;top:10px;bottom:40px;width:0;border-left:6px dashed rgba(255,255,255,.55)}
+.jour li{display:grid;grid-template-columns:clamp(110px,17vw,270px) 1fr minmax(0,1.05fr);gap:4vw;align-items:center;padding:0 0 60px 62px;position:relative}
+.jour li:before{content:"";position:absolute;left:-7px;top:34px;width:42px;height:28px;background:linear-gradient(#fff 44%,transparent 44% 56%,#E3202E 56%);box-shadow:0 0 0 5px #A3123A}
+.he{font:400 clamp(44px,6.6vw,104px)/1 var(--tit);color:var(--acc)}
+.jour h3{font-size:clamp(28px,3vw,42px);margin-bottom:10px}
+.jour .ph{aspect-ratio:3/2}
+.jour li.now .he:after{content:"En ce moment";display:block;font:700 16px/1.3 var(--txt);color:#fff;margin-top:8px}
+.prix{font:400 1.5em/1 var(--tit);color:var(--acc)}
+.dormir{background:var(--acc);color:#2A0610;--encre:#2A0610;--trou:#dccb60}
+.dormir h2{margin-bottom:12px}
+.lits{display:grid;grid-template-columns:repeat(4,1fr);gap:0 3vw;margin:34px 0}
+.lits li{border-top:4px solid #2A0610;padding:14px 0;font-weight:700}
+.lits b{display:block;font:400 clamp(44px,6vw,92px)/1 var(--tit)}
+.avis{background:#17120F;display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.avis blockquote{margin:0;font:400 clamp(25px,2.7vw,38px)/1.25 var(--tit)}.avis p{margin-top:14px}
+.res{background:#fff;color:#17120F;--encre:#17120F;display:grid;grid-template-columns:1.2fr 1fr;gap:6vw}
+.res h2{grid-column:1/-1;color:#A3123A}.res .btn,.res .rad input:checked+span{background:#A3123A;color:#fff;border-color:#A3123A}.res .btn{width:100%}
+.venir{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.venir h2{margin-bottom:20px}.venir p{margin:14px 0}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero>.ph{min-height:0;aspect-ratio:4/3}.ens{order:-1;padding:24px 18px 26px;border-width:8px}h1{font-size:15vw}.ens p{font-size:18px;margin:14px 0 18px}
+.jour li{grid-template-columns:1fr;gap:14px;padding:0 0 50px 46px}.jour li:before{left:-9px;top:8px}.jour ol:before{left:9px}.he{font-size:56px}.lits{grid-template-columns:1fr 1fr}.avis,.res,.venir{grid-template-columns:1fr;gap:30px}}
 </style>
 </head>
 <body>
-
-<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour l’Auberge Chez Virginie par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
-
-<nav class="nav"><div class="wrap">
-  <a href="#" class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1D3F6E"/><path d="M17 27 7.5 13.5a10.5 7.5 0 0 1 19 0z" fill="#F2C230"/><path d="M17 27 11 13M17 27v-15M17 27l6-14" stroke="#1D3F6E" stroke-width="1.2"/></svg>Chez Virginie</a>
-  <div class="links"><a href="#restaurant">Le restaurant</a><a href="#chambres">Les chambres</a><a href="#infos">Infos pratiques</a></div>
-  <a class="btn sm" href="tel:+33627558966"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-</div></nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div>
-      <span class="pill open rv"><i></i><span>Ouvert toute l’année, tous les jours</span></span>
-      <h1 class="hl">Auberge <em>Chez Virginie</em></h1>
-      <p class="lead rv">Cuisine familiale traditionnelle et chambres d’hôtes au cœur du bourg de Saugues, en Haute-Loire. Menu du jour, petit-déjeuner dès 7 heures.</p>
-      <div class="ctas rv">
-        <a class="btn" href="tel:+33627558966"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 27 55 89 66</a>
-        <a class="btn ghost" href="#chambres">Les chambres</a>
-      </div>
-    </div>
-    <div class="shell rv" aria-hidden="true">
-      <svg viewBox="0 0 400 400">
-        <circle cx="200" cy="200" r="180" fill="#1D3F6E"/>
-        <path d="M200 330 92 168a120 84 0 0 1 216 0z" fill="#F2C230"/>
-        <g class="rays" fill="none" stroke="#1D3F6E" stroke-width="5" stroke-linecap="round">
-          <path d="M200 330 104 160"/><path d="M200 330 134 128"/><path d="M200 330 170 112"/><path d="M200 330V108"/><path d="M200 330 230 112"/><path d="M200 330 266 128"/><path d="M200 330 296 160"/>
-        </g>
-        <path d="M170 336h60l-10 18h-40z" fill="#F2C230"/>
-      </svg>
-      <div class="tag t1"><b>15 €</b>le menu du jour</div>
-      <div class="tag t2"><b>4 chambres</b>au centre du bourg</div>
-    </div>
-  </div>
-</header>
-
-<section id="restaurant" style="padding-top:20px">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Le restaurant</p><h2 class="h2">Une cuisine <em>familiale et traditionnelle</em></h2></div><p>Menu du jour en semaine, service à la carte le week-end. Le menu de la semaine pourra s’afficher ici chaque lundi.</p></div>
-    <div class="grid c3">
-      <article class="menu dark rv">
-        <p class="when">En semaine</p>
-        <h3>Menu du jour</h3>
-        <p class="price">15<small> €</small></p>
-        <ol><li>Entrée</li><li>Plat</li><li>Fromage</li><li>Dessert</li><li>Café</li></ol>
-      </article>
-      <article class="menu rv">
-        <p class="when">Le week-end</p>
-        <h3>À la carte</h3>
-        <p class="price">20<small> €</small></p>
-        <ol><li>Entrée</li><li>Plat</li><li>Fromage</li><li>Dessert</li></ol>
-      </article>
-      <article class="menu rv">
-        <p class="when">Cette semaine</p>
-        <h3>Au menu</h3>
-        <ul style="list-style:none;margin-top:16px;display:grid;gap:10px">
-          <li><span class="todo">entrée du jour</span></li>
-          <li><span class="todo">plat du jour</span></li>
-          <li><span class="todo">dessert du jour</span></li>
-        </ul>
-        <p style="margin-top:22px;color:var(--soft);font-size:15px">Petit-déjeuner servi dès 7 heures.<br>Café 1,20 €.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="chambres" style="padding-top:0">
-  <div class="wrap split">
-    <div class="gal rv">
-      <div class="ph wide"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vos photos ici</b><small>une chambre</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>La salle</b><small>du restaurant</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Un plat</b><small>du menu du jour</small></div></div>
-    </div>
-    <div class="rv">
-      <p class="kick">Les chambres d’hôtes</p>
-      <h2 class="h2">Dormir <em>au centre du bourg</em></h2>
-      <p style="color:var(--soft);margin:16px 0 22px">4 chambres et 10 couchages, au 2 rue des Carmélites, à deux pas de l’auberge. Petit-déjeuner servi dès 7 heures.</p>
-      <table class="rooms">
-        <tr><td>1 personne</td><td>35 €</td></tr>
-        <tr><td>2 personnes</td><td>55 €</td></tr>
-        <tr><td>3 personnes</td><td>75 €</td></tr>
-        <tr><td>Personne en plus</td><td>20 €</td></tr>
-        <tr><td>Animal</td><td>5 €</td></tr>
-        <tr><td>Enfant de moins de 2 ans</td><td>offert</td></tr>
-      </table>
-      <p style="color:var(--soft);font-size:14px;margin-top:12px">Prix par nuit. Taxe de séjour en plus.</p>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="gr65 rv">
-      <div>
-        <p class="mark"><i></i>GR 65 · Via Podiensis</p>
-        <h2 class="h2" style="margin-top:14px">Une étape <em>sur le chemin de Saint-Jacques</em></h2>
-      </div>
-      <p>Saugues est une étape du chemin du Puy-en-Velay vers Compostelle. Pèlerins et randonneurs trouvent ici un lit, un petit-déjeuner dès 7 heures et une cuisine maison, toute l’année.</p>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:84px">
-  <div class="wrap">
-    <div class="opt rv">
-      <span class="rib">Option</span>
-      <div class="in2">
-        <div>
-          <p class="kick" style="color:var(--accent)">Réservation en ligne</p>
-          <h2 class="h2">Réserver une chambre <em style="color:var(--accent)">depuis le téléphone</em></h2>
-          <p>Les pèlerins réservent leur étape la veille, souvent le soir. Avec ce formulaire, vous recevez la demande par SMS ou par mail et vous confirmez quand vous avez un moment.</p>
-          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire.</p>
-        </div>
-        <form data-demo>
-          <label>Date d’arrivée<input type="date"></label>
-          <label>Nombre de personnes<div class="chips"><button class="on">1</button><button>2</button><button>3</button><button>4+</button></div></label>
-          <label>Repas<div class="chips" data-multi><button class="on">Petit-déjeuner</button><button>Demi-pension</button></div></label>
-          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
-          <button class="btn acc" type="submit">Demander la chambre</button>
-          <p class="ok">Demande envoyée (démonstration). Virginie vous confirme par SMS.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="infos" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Infos pratiques</p><h2 class="h2">Nous <em>trouver</em></h2></div></div>
-    <div class="grid c3">
-      <div class="box rv">
-        <h3>Le restaurant</h3>
-        <p>3 rue Médard<br>43170 Saugues</p>
-        <h3 style="margin-top:24px">Les chambres</h3>
-        <p>2 rue des Carmélites<br>43170 Saugues</p>
-        <p class="muted" style="margin-top:12px">Ouvert toute l’année, tous les jours. Animaux acceptés.</p>
-      </div>
-      <div class="box rv">
-        <h3>Contact</h3>
-        <p><a href="tel:+33627558966" style="font-size:20px">06 27 55 89 66</a></p>
-        <p><a href="mailto:virginie.cornubet@gmail.com" style="font-size:15px">virginie.cornubet@gmail.com</a></p>
-        <h3 style="margin-top:24px">Paiement</h3>
-        <p class="muted">Chambres : chèque, Chèques-Vacances, espèces, virement.</p>
-        <p style="margin-top:16px"><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=3+rue+M%C3%A9dard+43170+Saugues" target="_blank" rel="noopener">Itinéraire</a></p>
-      </div>
-      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3+rue+M%C3%A9dard,+43170+Saugues&z=16&output=embed"></iframe></div>
-    </div>
-  </div>
-</section>
-
-<footer><div class="wrap">
-  <span>© <span data-year>2026</span> Auberge Chez Virginie · Restaurant et chambres d’hôtes · Saugues</span>
-  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
-</div></footer>
-
-<div class="callbar">
-  <a href="tel:+33627558966"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-  <a href="https://www.google.com/maps/dir/?api=1&destination=3+rue+M%C3%A9dard+43170+Saugues" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Itinéraire</a>
-</div>
-
-<script src="../_commun/maquette.js"></script>
+<div class="md"><span>Maquette gratuite préparée pour l’Auberge Chez Virginie</span><a href="https://maison-dev.com/">Maison Dev</a></div>
+<nav class="nav"><a class="nom" href="#top">Chez Virginie</a><a class="l" href="#jour">La journée</a><a class="l" href="#dormir">Les chambres</a><a class="l" href="#reserver">Réserver</a><a class="l" href="#venir">Venir</a><a class="tel" href="tel:+33627558966">06 27 55 89 66</a></nav>
+<main id="top">
+<section class="hero"><div class="ens"><h1>Bar, resto <b>& chambres</b> à Saugues</h1><p>La façade rouge du bourg, sur le chemin de Compostelle. On y mange, on y joue au billard, on y dort.</p><div class="act"><a class="btn" href="tel:+33627558966">06 27 55 89 66</a><a class="btn x" href="#jour">Voir la journée</a></div></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8DLnUr1H42BQYjc1lPjlVHxVg5aYGVW4X1xlEbGXOB5flWVFx1E9Of9ZwtcFqI4qjMde_yP_Dkf37t2g1aeMcfl5iIgVYuQtVXjuxJV4sKJrxK8DWXvFbuwTAtcSJFzxgYZE=w1600" data-cap="La façade de l’Auberge Chez Virginie, à Saugues" aria-label="Agrandir : La façade de l’Auberge Chez Virginie, à Saugues"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8DLnUr1H42BQYjc1lPjlVHxVg5aYGVW4X1xlEbGXOB5flWVFx1E9Of9ZwtcFqI4qjMde_yP_Dkf37t2g1aeMcfl5iIgVYuQtVXjuxJV4sKJrxK8DWXvFbuwTAtcSJFzxgYZE=w1600" width="4800" height="3600" alt="La façade de l’Auberge Chez Virginie, à Saugues" referrerpolicy="no-referrer"></button></section>
+<section class="s jour" id="jour"><h2>Une journée chez Virginie, sur le GR 65</h2><ol>
+<li data-h="6.5-11.5"><p class="he">6h30</p><div><h3>Le café avant l’étape</h3><p>Le bar ouvre à 6h30, le petit-déjeuner est servi dès 7 heures. Le café est à 1,20 €.</p></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WiWGBpCatkpneZrDSVcEicHQqvZ_rCwGGS7mMvEmZpl1VgdZ4RoQaXKYuEecXkuVapNJjpAzRYib38nBmzAM6gWcZUaP8PaD6nqpoGK_6Jga3brZ-2fgie2-9WzdHGQam9cYT-9=w1600" data-cap="Le bar de l’auberge" aria-label="Agrandir : Le bar de l’auberge"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiWGBpCatkpneZrDSVcEicHQqvZ_rCwGGS7mMvEmZpl1VgdZ4RoQaXKYuEecXkuVapNJjpAzRYib38nBmzAM6gWcZUaP8PaD6nqpoGK_6Jga3brZ-2fgie2-9WzdHGQam9cYT-9=w1000" width="4080" height="3072" alt="Le bar de l’auberge" referrerpolicy="no-referrer" loading="lazy"></button></li>
+<li data-h="11.5-14.5"><p class="he">Midi</p><div><h3>Le menu du jour, <span class="prix">15 €</span></h3><p>Entrée, plat, fromage, dessert et café, en semaine. Le week-end, c’est à la carte pour 20 €. Et parfois, une paella pour tout le monde.</p></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WiEagygcCylZK6dxfwqcDz1vxWwLtw5PqF-Dd58-ewkzmaSlzaGFLJAZkCu9P2s_OCyLsxF2xFt6XsjdzFpmOe6oiLLCwL6VxwUvm3TUaT7tVFWt5w4awT5sMBnWnVglFM7Mma2Gg=w1600" data-cap="Une paella en cuisine" aria-label="Agrandir : Une paella en cuisine"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiEagygcCylZK6dxfwqcDz1vxWwLtw5PqF-Dd58-ewkzmaSlzaGFLJAZkCu9P2s_OCyLsxF2xFt6XsjdzFpmOe6oiLLCwL6VxwUvm3TUaT7tVFWt5w4awT5sMBnWnVglFM7Mma2Gg=w1000" width="4032" height="3024" alt="Une paella en cuisine" referrerpolicy="no-referrer" loading="lazy"></button></li>
+<li data-h="14.5-18.5"><p class="he">15h</p><div><h3>Une tartelette et un billard</h3><p>Les sacs sont posés, les chaussures aussi. La table est au fond, à côté de l’écran.</p></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjASilu8iZ6fcrIhJNss12LdiE7Bvo6tPgMXDShtQfwTXMCs08qhquGC74WKWy9r9CkBL6hfY7sgt0ZJZL7kKGyH5DfOjF2Gb-FveN2x2xLewutbtJvjs0OxJX3xE2vQU4sj23h=w1600" data-cap="Le billard de l’auberge" aria-label="Agrandir : Le billard de l’auberge"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjASilu8iZ6fcrIhJNss12LdiE7Bvo6tPgMXDShtQfwTXMCs08qhquGC74WKWy9r9CkBL6hfY7sgt0ZJZL7kKGyH5DfOjF2Gb-FveN2x2xLewutbtJvjs0OxJX3xE2vQU4sj23h=w1000" width="4032" height="3024" alt="Le billard de l’auberge" referrerpolicy="no-referrer" loading="lazy"></button></li>
+<li data-h="18.5-21"><p class="he">19h</p><div><h3>La grande table du soir</h3><p>On dîne tôt : la salle ferme à 21 heures, 20 heures le dimanche.</p></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjZJmOTrK7WkljTP0sUxGnolwF-4dyuCtiKLFCUn20G3zhWtIn-K0HqTICairig7Ra_XsCsnNQJY3PXCF62frBH1_plC3QAdsEL_kO1NxKmDwSYgpCO_sTOvkPx5AbHvaEYYO5E=w1600" data-cap="La salle du restaurant" aria-label="Agrandir : La salle du restaurant"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjZJmOTrK7WkljTP0sUxGnolwF-4dyuCtiKLFCUn20G3zhWtIn-K0HqTICairig7Ra_XsCsnNQJY3PXCF62frBH1_plC3QAdsEL_kO1NxKmDwSYgpCO_sTOvkPx5AbHvaEYYO5E=w1000" width="4800" height="3600" alt="La salle du restaurant" referrerpolicy="no-referrer" loading="lazy"></button></li></ol></section>
+<section class="s dormir" id="dormir"><h2>Et la nuit, un lit au bourg</h2><p>4 chambres et 10 couchages au 2 rue des Carmélites. Prix par nuit, taxe de séjour en plus. Gratuit pour les moins de 2 ans, 5 € pour un animal.</p><ul class="lits"><li><b>35 €</b>1 personne</li><li><b>55 €</b>2 personnes</li><li><b>75 €</b>3 personnes</li><li><b>20 €</b>par personne en plus</li></ul></section>
+<section class="s avis"><div><blockquote>« Je pars le ventre bien rempli ! Heureux. Et je suis un gros mangeur. Parfait pour les pèlerins et les petits portefeuilles. »</blockquote><p>Adam, avis Google, août 2026</p></div><div><blockquote>« Virginie nous a accueillis avec beaucoup de gentillesse. Au menu ce jour-là un bœuf bourguignon à la bière vraiment délicieux. »</blockquote><p>Jacqueline, avis Google, septembre 2026</p></div></section>
+<section class="s res" id="reserver"><h2>Prévenir Virginie de mon arrivée</h2><form style="display:contents" data-num="+33627558966" data-tpl="Bonjour Virginie ! Je voudrais {quoi} pour {nb}, {quand}.[ Je m’appelle {nom}.] Merci !"><div><fieldset class="rad"><legend>Je voudrais</legend><label><input type="radio" name="quoi" value="un lit et le dîner" checked><span>Un lit et le dîner</span></label><label><input type="radio" name="quoi" value="un lit pour la nuit"><span>Un lit</span></label><label><input type="radio" name="quoi" value="une table le midi"><span>Une table le midi</span></label><label><input type="radio" name="quoi" value="une table le soir"><span>Une table le soir</span></label></fieldset><fieldset class="rad"><legend>On est</legend><label><input type="radio" name="nb" value="1 personne" checked><span>1</span></label><label><input type="radio" name="nb" value="2 personnes"><span>2</span></label><label><input type="radio" name="nb" value="3 personnes"><span>3</span></label><label><input type="radio" name="nb" value="4 personnes ou plus"><span>4 ou plus</span></label></fieldset><fieldset class="rad"><legend>Quand</legend><label><input type="radio" name="quand" value="aujourd’hui" checked><span>Ce soir</span></label><label><input type="radio" name="quand" value="demain"><span>Demain</span></label><label><input type="radio" name="quand" value="après-demain"><span>Après-demain</span></label></fieldset><label class="ch">Votre prénom<input name="nom" autocomplete="given-name"></label></div><div><p class="bulle"></p><a class="btn" href="#">Envoyer le SMS</a></div></form></section>
+<section class="s venir" id="venir"><div><h2>Au bourg de Saugues</h2><p>Le restaurant : 3 rue Médard, 43170 Saugues<br>Les chambres : 2 rue des Carmélites<br><a href="https://www.google.com/maps/dir/?api=1&destination=Auberge%20Chez%20Virginie%2C%2043170%20Saugues">Itinéraire</a></p><p class="st"></p><table class="hor"><tr data-j="1"><td>Lundi</td><td>6h30–21h</td></tr><tr data-j="2"><td>Mardi</td><td>6h30–21h</td></tr><tr data-j="3"><td>Mercredi</td><td>6h30–21h</td></tr><tr data-j="4"><td>Jeudi</td><td>6h30–21h</td></tr><tr data-j="5"><td>Vendredi</td><td>6h30–15h</td></tr><tr data-j="6"><td>Samedi</td><td>Fermé</td></tr><tr data-j="0"><td>Dimanche</td><td>6h30–20h</td></tr></table></div><iframe class="carte" title="Carte" loading="lazy" src="https://www.google.com/maps?q=Auberge%20Chez%20Virginie%2C%2043170%20Saugues&output=embed"></iframe></section>
+</main>
+<footer><span>Auberge Chez Virginie</span><span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a>, page non référencée</span></footer>
+<div class="appel"><a href="tel:+33627558966">Appeler</a><a href="sms:+33627558966">Écrire un SMS</a></div>
+<dialog aria-label="Photo"><img src="data:," alt=""><p><span></span><button type="button">Fermer</button></p></dialog>
+<script>window.HEURES={"1": [[6.5, 21]], "2": [[6.5, 21]], "3": [[6.5, 21]], "4": [[6.5, 21]], "5": [[6.5, 15]], "0": [[6.5, 20]]}</script>
+<script src="../_commun/v2.js"></script>
+<script>var n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Paris'})),h=n.getHours()+n.getMinutes()/60;if((HEURES[n.getDay()]||[]).some(function(c){return h>=c[0]&&h<c[1]}))$$('.jour li').forEach(function(l){var a=l.dataset.h.split('-');if(h>=+a[0]&&h<+a[1])l.className='now'});</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -2,227 +2,63 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash);
+if(/[?&]anim=1/.test(location.search)||!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Taïm Couture · La Retoucherie · Marseille 11e</title>
-<meta name="description" content="Taïm Couture (la Retoucherie), retouches au centre commercial Auchan, 69 route de la Sablière, 13011 Marseille.">
+<title>Taïm Couture · La retoucherie, Marseille 11e</title>
+<meta name="description" content="Retouches dans la galerie Auchan, Marseille 11e. Ourlet de jean à 10 €, 4,8 sur 5 sur 101 avis Google.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#123A5C">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23123A5C'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-style='italic' font-size='36' fill='%23F6EFE4' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="../_commun/maquette.css">
+<meta name="theme-color" content="#234A86">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Crect width='9' height='9' rx='2' fill='%23234A86'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/alfa-slab.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../_commun/v2.css">
 <style>
-/* Inspiration Awwwards (catégorie Fashion, sans copie ; la page Awwwards ne s'ouvre pas depuis
-   notre outil ce jour-là, on repart des sites déjà retenus pour les retoucheries : Galia Lahav House of Couture,
-   Edit Suits Co, Neocultural Couture). Repris : très grand titre serif, chiffres-clés en évidence,
-   prestations en liste nette façon « carte de l'atelier », un ruban mètre-ruban qui défile.
-   Couleurs : Marseille, bleu de la Méditerranée, sable et pierre calcaire, corail des cabanons. */
-:root{--bg:#F6EFE4;--paper:#FFFBF4;--ink:#10273D;--soft:#5A6878;--line:rgba(16,39,61,.14);--accent:#F08A5D;--accent-ink:#10273D;--accent-text:#C4552A;--dark:#123A5C;--dark-ink:#F6EFE4;--star:#F0A23B;--f-display:"Instrument Serif",Georgia,serif;--f-body:Inter}
-.brand{font:400 26px/1 "Instrument Serif"}
-.hero h1{font-weight:400;letter-spacing:-.02em;line-height:.96}
-.hero h1 em,.h2 em{color:var(--accent-text)}
-.h2{font-weight:400}
-.card h3,.box h3{font-family:"Instrument Serif";font-weight:400;font-size:26px}
-.num{font:500 12px/1 Inter;letter-spacing:.22em;color:var(--accent-text);display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.num:after{content:"";flex:1;max-width:120px;border-top:1.5px dashed currentColor;opacity:.6}
-.hero .wrap{display:grid;gap:30px;align-items:center}
-.hero .pill{margin-bottom:14px}
-.aka{display:inline-block;font:400 italic 22px/1 "Instrument Serif";color:var(--soft);margin-top:10px}
-/* illustration : mannequin + mètre ruban, soleil et mer */
-.dress{position:relative;max-width:430px;width:100%;margin:0 auto;aspect-ratio:1}
-.dress svg{position:absolute;inset:0;width:100%;height:100%}
-.dress .tm{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3s .3s cubic-bezier(.5,.1,.3,1) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-.dress .wave{animation:wave 6s ease-in-out infinite}
-@keyframes wave{50%{transform:translateX(-14px)}}
-.dress .nd{transform-origin:292px 150px;animation:sew 3.6s ease-in-out infinite}
-@keyframes sew{0%,60%,100%{transform:translateY(0)}75%{transform:translateY(14px)}}
-.tag{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:13px;box-shadow:0 18px 30px -22px rgba(16,39,61,.6);animation:float 6s ease-in-out infinite}
-.tag b{display:block;font:400 30px/1 "Instrument Serif"}
-.tag.t1{left:0;bottom:10%}
-.tag.t2{right:0;top:8%;animation-delay:-3s}
-@keyframes float{50%{transform:translateY(-10px)}}
-/* ruban mètre */
-.ruler{height:38px;overflow:hidden;background:#F2C14E;border-block:1px solid rgba(16,39,61,.25)}
-.ruler div{height:100%;width:200%;background:
- repeating-linear-gradient(90deg,rgba(16,39,61,.85) 0 1.5px,transparent 1.5px 12px) 0 0/100% 10px no-repeat,
- repeating-linear-gradient(90deg,rgba(16,39,61,.85) 0 2px,transparent 2px 60px) 0 0/100% 18px no-repeat;
- animation:slide 30s linear infinite}
-@keyframes slide{to{transform:translateX(-50%)}}
-/* chiffres */
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.fact{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px}
-.fact b{display:block;font:400 46px/1 "Instrument Serif";color:var(--dark)}
-.fact span{font-size:14px;color:var(--soft)}
-.revs{display:grid;gap:14px}
-@media (prefers-reduced-motion:reduce){.ruler div,.dress .wave,.dress .nd,.tag{animation:none}}
-@media (min-width:980px){.hero .wrap{grid-template-columns:1.1fr .9fr}.hero{padding:54px 0 80px}.facts{grid-template-columns:repeat(4,minmax(0,1fr))}.revs{grid-template-columns:1fr 1fr}}
+@font-face{font-family:Alfa Slab;font-weight:400;src:url(/fonts/alfa-slab.woff2) format("woff2");font-display:swap}@font-face{font-family:Barlow;font-weight:400;src:url(/fonts/barlow-400.woff2) format("woff2");font-display:swap}@font-face{font-family:Barlow;font-weight:700;src:url(/fonts/barlow-700.woff2) format("woff2");font-display:swap}
+.res{display:grid;grid-template-columns:1.2fr 1fr;gap:6vw}.res h2{grid-column:1/-1}.res .btn{width:100%}.venir{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.venir h2{margin-bottom:20px}.venir p{margin:14px 0}
+:root{--fond:#234A86;--encre:#fff;--acc:#F0912B;--acct:#1A1206;--tit:Alfa Slab;--txt:Barlow;--trou:#1a3866}
+body{font-size:19px;background:#234A86 repeating-linear-gradient(118deg,rgba(255,255,255,.1) 0 1px,transparent 1px 4px),#234A86}
+.pq{border:0;position:relative}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:4vw;align-items:center;min-height:calc(100svh - 95px);padding:26px var(--pad)}
+.cuir{background:#B9712F radial-gradient(circle at 30% 20%,rgba(255,220,160,.35),transparent 60%);color:#2B1405;padding:clamp(24px,3.4vw,52px);outline:3px dashed #F6D9A8;outline-offset:-14px;border-radius:6px;box-shadow:0 8px 0 rgba(10,20,45,.35)}
+h1{font-size:clamp(46px,7.1vw,118px);line-height:.94}
+.cuir p{font-size:21px;margin-top:16px;font-weight:700;max-width:24em}
+.prix1{display:flex;align-items:baseline;gap:18px;margin:30px 0 20px;flex-wrap:wrap}
+.prix1 b{font:400 clamp(54px,7vw,112px)/1 var(--tit);color:var(--acc)}.prix1 span{font-size:24px;font-weight:700}
+.hero .ph{aspect-ratio:1125/792;outline:4px dashed var(--acc);outline-offset:10px}
+.tar h2{margin-bottom:10px}.tar>p{max-width:36em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 0}
+.tabs button{background:none;border:3px dashed var(--acc);border-bottom:0;font:400 clamp(18px,1.9vw,26px)/1 var(--tit);padding:16px 20px 14px;color:#fff}
+.tabs button[aria-selected=true]{background:var(--acc);color:var(--acct);border-style:solid}
+.po{display:grid;grid-template-columns:1.4fr 1fr;background:#1A3A6E;border:4px dashed var(--acc);border-top:10px solid var(--acc)}
+.po fieldset{padding:18px clamp(18px,3vw,44px) 26px}.po fieldset[hidden]{display:none}
+.po label{display:flex;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.3);font-size:clamp(19px,1.8vw,25px);cursor:pointer}
+.po input{width:26px;height:26px;accent-color:var(--acc);flex:none}.po label b{margin-left:auto;font:400 1.15em/1 var(--tit);color:#FFC27A}
+.tot{padding:26px clamp(18px,3vw,40px);background:#fff;color:#111;clip-path:polygon(0 0,100% 0,100% calc(100% - 60px),50% 100%,0 calc(100% - 60px));padding-bottom:86px}
+.tot>b{font:400 clamp(56px,7vw,110px)/1 var(--tit);color:#234A86;display:block;margin-bottom:12px}.tot .btn{width:100%}
+.lieu{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}.lieu h2{margin-bottom:18px}.lieu p{font-size:21px;margin-bottom:14px}
+.lieu .ph{aspect-ratio:4/3}
+.avis{background:#fff;color:#142B52;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4vw}.avis h2{grid-column:1/-1;color:#234A86}.avis p{font-size:21px;line-height:1.4}.avis p+p{font-weight:700;font-size:16px;margin-top:12px}
+@media(max-width:800px){body{font-size:17px}.hero{grid-template-columns:1fr;gap:30px;padding-block:20px 34px;min-height:0}h1{font-size:12.6vw}.prix1{margin:20px 0 14px}.po,.lieu,.avis,.venir{grid-template-columns:1fr;gap:0}.lieu,.avis,.venir{gap:28px}.tabs button{padding:13px 12px 11px;font-size:17px}.cuir p{font-size:18px}}
 </style>
 </head>
 <body>
-
-<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour Taïm Couture par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
-
-<nav class="nav"><div class="wrap">
-  <a href="#" class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#123A5C"/><text x="17" y="24.5" font-family="Georgia" font-style="italic" font-size="20" fill="#F6EFE4" text-anchor="middle">T</text></svg>Taïm Couture</a>
-  <div class="links"><a href="#prestations">Prestations</a><a href="#atelier">L’atelier</a><a href="#avis">Avis</a><a href="#contact">Contact</a></div>
-  <a class="btn sm" href="tel:+33608285809"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-</div></nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div>
-      <span class="pill rv" data-status><i></i><span>7 jours sur 7 · 9h30-19h, dimanche 10h-17h</span></span>
-      <p class="kick rv">Retouches · Centre commercial Auchan · Marseille 11e</p>
-      <h1 class="hl">Taïm Couture, <em>vos vêtements</em> à votre taille</h1>
-      <span class="aka rv">la Retoucherie</span>
-      <p class="lead rv">Ourlets, vêtements à reprendre, doudounes : l’atelier vous reçoit tous les jours dans la galerie du centre commercial Auchan, avec parking et deux grandes cabines d’essayage.</p>
-      <div class="ctas rv">
-        <a class="btn" href="tel:+33608285809"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 08 28 58 09</a>
-        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Centre+commercial+Auchan+69+route+de+la+Sabli%C3%A8re+13011+Marseille" target="_blank" rel="noopener">Itinéraire</a>
-      </div>
-    </div>
-    <div class="dress rv" aria-hidden="true">
-      <svg viewBox="0 0 400 400">
-        <circle cx="200" cy="200" r="170" fill="#F2C14E" opacity=".22"/>
-        <circle cx="300" cy="96" r="34" fill="#F08A5D" opacity=".85"/>
-        <!-- mer -->
-        <g class="wave"><path d="M10 318c30-12 50-12 80 0s50 12 80 0 50-12 80 0 50 12 80 0 50-12 80 0v90H10z" fill="#123A5C" opacity=".9"/>
-        <path d="M10 340c30-10 50-10 80 0s50 10 80 0 50-10 80 0 50 10 80 0 50-10 80 0" fill="none" stroke="#F6EFE4" stroke-width="2" opacity=".5"/></g>
-        <!-- mannequin -->
-        <rect x="192" y="262" width="16" height="60" fill="#10273D"/>
-        <path d="M150 312h100" stroke="#10273D" stroke-width="8" stroke-linecap="round"/>
-        <rect x="190" y="70" width="20" height="24" rx="6" fill="#10273D"/>
-        <path d="M150 96c18-8 82-8 100 0 6 40-8 66-16 86 18 26 22 56 14 84H152c-8-28-4-58 14-84-8-20-22-46-16-86z" fill="#FFFBF4" stroke="#10273D" stroke-width="3"/>
-        <path d="M200 98v166" stroke="#C4552A" stroke-width="2" stroke-dasharray="6 6"/>
-        <!-- mètre ruban -->
-        <path class="tm" d="M120 176c30 22 130 22 160 0 20-14 40 6 34 30-6 22-26 34-20 60" fill="none" stroke="#F2C14E" stroke-width="10" stroke-linecap="round"/>
-        <!-- aiguille -->
-        <g class="nd"><path d="M292 120l0 64" stroke="#10273D" stroke-width="3" stroke-linecap="round"/><ellipse cx="292" cy="126" rx="2.5" ry="5" fill="#FFFBF4" stroke="#10273D" stroke-width="1.5"/>
-        <path d="M292 126c18-10 30 10 18 24" fill="none" stroke="#C4552A" stroke-width="2"/></g>
-      </svg>
-      <div class="tag t1"><b>4,8 / 5</b>98 avis Google</div>
-      <div class="tag t2"><b>7 j / 7</b>même le dimanche</div>
-    </div>
-  </div>
-</header>
-
-<div class="ruler" aria-hidden="true"><div></div></div>
-
-<section id="prestations">
-  <div class="wrap">
-    <div class="head rv"><div><span class="num">01 · PRESTATIONS</span><h2 class="h2">La carte <em>de l’atelier</em></h2></div><p>Vos prestations et vos prix s’afficheront ici, clairement, pour que vos clients sachent tout de suite combien coûte un ourlet avant de passer.</p></div>
-    <div class="grid c3">
-      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/></svg></div><h3>Ourlets</h3><ul><li>Ourlet de pantalon<span class="p"><span class="todo">prix</span></span></li><li>Ourlet de jean<span class="p"><span class="todo">prix</span></span></li><li><span class="todo">jupe, robe…</span><span class="p"><span class="todo">prix</span></span></li></ul></article>
-      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h10l3 5-4 2v11H8V10L4 8z"/></svg></div><h3>Reprises et ajustements</h3><ul><li>Reprendre une combinaison, une robe<span class="p"><span class="todo">prix</span></span></li><li><span class="todo">cintrer une veste</span><span class="p"><span class="todo">prix</span></span></li><li><span class="todo">votre prestation</span><span class="p"><span class="todo">prix</span></span></li></ul></article>
-      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20"/><path d="M9 5h6M9 9h6M9 13h6M9 17h6"/></svg></div><h3>Réparations</h3><ul><li>Doudounes et manteaux<span class="p"><span class="todo">prix</span></span></li><li><span class="todo">fermeture éclair</span><span class="p"><span class="todo">prix</span></span></li><li><span class="todo">votre prestation</span><span class="p"><span class="todo">prix</span></span></li></ul></article>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="facts">
-      <div class="fact rv"><b>4,8</b><span>sur 5, 98 avis Google</span></div>
-      <div class="fact rv"><b>7 / 7</b><span>ouvert tous les jours</span></div>
-      <div class="fact rv"><b>2</b><span>grandes cabines d’essayage</span></div>
-      <div class="fact rv"><b>P</b><span>parking du centre commercial</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="atelier">
-  <div class="wrap split">
-    <div class="gal rv">
-      <div class="ph wide"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vos photos ici</b><small>la boutique dans la galerie</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Avant / après</b><small>une retouche</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>L’atelier</b><small>les machines, l’équipe</small></div></div>
-    </div>
-    <div class="rv">
-      <span class="num">02 · L’ATELIER</span>
-      <h2 class="h2">Dans la galerie Auchan, <em>route de la Sablière</em></h2>
-      <p style="color:var(--soft);margin-top:16px">Vous faites vos courses, vous déposez vos vêtements, vous les récupérez retouchés. Le parking est juste là et deux grandes cabines permettent de prendre les ourlets à la bonne longueur.</p>
-      <p style="color:var(--soft);margin-top:12px">Ici, quelques lignes sur vous : depuis quand l’atelier existe, ce que vous aimez travailler, ce qui fait que vos clients reviennent. <span class="todo">votre texte</span></p>
-    </div>
-  </div>
-</section>
-
-<section id="avis" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><span class="num">03 · AVIS</span><h2 class="h2">4,8 sur 5, <em>98 avis Google</em></h2></div><p>Ce que disent vos clients, mot pour mot.</p></div>
-    <div class="revs">
-      <figure class="rev rv"><div class="st">★★★★★</div><q>J’ai toujours été hyper bien accueillie et conseillée. Le travail est parfait pour des prix très raisonnable. Je recommande 100%</q><small>Marghot S. · Avis Google · novembre 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Le travail est très bien fait sur une doudoune reversible d’une marque très connue. Accueil et service très professionnels.</q><small>Coralie P. · Avis Google · octobre 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Le local très propre avec 2 grandes cabines afin de faciliter la prise des ourlets. J’y vais depuis leur ouverture et je n’ai jamais été déçue […]</q><small>Audrey G. · Avis Google · septembre 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Le travail a été fait rapidement, avec beaucoup de soin et un résultat impeccable. […] ils sont accueillants et à l’écoute.</q><small>Avis Google · juillet 2026</small></figure>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="opt rv">
-      <span class="rib">Option · 250 €</span>
-      <div class="in2">
-        <div>
-          <p class="kick" style="color:var(--accent)">Devis par photo du vêtement</p>
-          <h2 class="h2">Une photo, <em style="color:var(--accent)">et le prix avant de venir</em></h2>
-          <p>Votre client prend en photo le vêtement à retoucher, dit ce qu’il veut faire, et vous recevez la demande par SMS. Vous lui répondez avec un prix et un délai, il passe déposer le vêtement en sachant déjà combien ça coûte.</p>
-          <p class="note">Exemple de fonction en plus (250 €), pour vous montrer ce qu’un site peut faire. La page simple n’en a pas besoin.</p>
-        </div>
-        <form data-demo>
-          <label>C’est pour<div class="chips"><button class="on">Un ourlet</button><button>Reprendre</button><button>Une réparation</button><button>Autre</button></div></label>
-          <label>La photo du vêtement<input type="file" accept="image/*"></label>
-          <label>Ce que vous souhaitez<input type="text" placeholder="Ex. raccourcir de 3 cm"></label>
-          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
-          <button class="btn acc" type="submit">Recevoir mon devis</button>
-          <p class="ok">Demande envoyée (démonstration). Taïm Couture vous répond avec un prix et un délai.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><span class="num">04 · CONTACT</span><h2 class="h2">Passer <em>à l’atelier</em></h2></div></div>
-    <div class="grid c3">
-      <div class="box rv">
-        <h3>Horaires</h3>
-        <table class="hours">
-          <tr data-day="1"><td>Lundi</td><td>9h30-19h</td></tr>
-          <tr data-day="2"><td>Mardi</td><td>9h30-19h</td></tr>
-          <tr data-day="3"><td>Mercredi</td><td>9h30-19h</td></tr>
-          <tr data-day="4"><td>Jeudi</td><td>9h30-19h</td></tr>
-          <tr data-day="5"><td>Vendredi</td><td>9h30-19h</td></tr>
-          <tr data-day="6"><td>Samedi</td><td>9h30-19h</td></tr>
-          <tr data-day="0"><td>Dimanche</td><td>10h-17h</td></tr>
-        </table>
-      </div>
-      <div class="box rv">
-        <h3>Adresse</h3>
-        <p>Centre commercial Auchan (Entre Ouest)<br>69 route de la Sablière<br>13011 Marseille</p>
-        <p style="margin-top:18px"><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=Centre+commercial+Auchan+69+route+de+la+Sabli%C3%A8re+13011+Marseille" target="_blank" rel="noopener">Itinéraire</a></p>
-        <h3 style="margin-top:28px">Téléphone</h3>
-        <p><a href="tel:+33608285809" style="font-size:20px">06 08 28 58 09</a></p>
-        <p style="margin-top:14px"><a class="btn sm" href="sms:+33608285809">Envoyer un SMS</a></p>
-      </div>
-      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Ta%C3%AFm+Couture,+69+route+de+la+Sabli%C3%A8re,+13011+Marseille&z=16&output=embed"></iframe></div>
-    </div>
-  </div>
-</section>
-
-<footer><div class="wrap">
-  <span>© <span data-year>2026</span> Taïm Couture · La Retoucherie · Marseille</span>
-  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
-</div></footer>
-
-<div class="callbar">
-  <a href="tel:+33608285809"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-  <a href="sms:+33608285809"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg>SMS</a>
-</div>
-
-<script>var J=[["09:30","19:00"]];window.HORAIRES={1:J,2:J,3:J,4:J,5:J,6:J,0:[["10:00","17:00"]]};</script>
-<script src="../_commun/maquette.js"></script>
+<div class="md"><span>Maquette gratuite préparée pour Taïm Couture</span><a href="https://maison-dev.com/">Maison Dev</a></div>
+<nav class="nav"><a class="nom" href="#top">Taïm Couture</a><a class="l" href="#tarifs">Tarifs</a><a class="l" href="#boutique">La boutique</a><a class="l" href="#venir">Venir</a><a class="tel" href="tel:+33608285809">06 08 28 58 09</a></nav>
+<main id="top">
+<section class="hero"><div><div class="cuir"><h1>La retou&shy;cherie</h1><p>Taïm Couture, dans la galerie Auchan, route de la Sablière, Marseille 11e</p></div><div class="prix1"><b>10 €</b><span>l’ourlet de jean</span></div><a class="btn" href="#tarifs">Calculer ma retouche</a></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WgLrgOjSePN57swQYW1ytxEZTmD0l7V95lDQDJYhym1O4Cn1maH2aeLwCEYQY9BaQEXknyx2n_-bP4mzu3a6A-RaLV1jwNqTb4cu4P0RtbHt4PIOrp4BOXTpkPgdgSUw6lV7i9NPA=w1600" data-cap="La boutique Taïm Couture, dans la galerie marchande" aria-label="Agrandir : La boutique Taïm Couture, dans la galerie marchande"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WgLrgOjSePN57swQYW1ytxEZTmD0l7V95lDQDJYhym1O4Cn1maH2aeLwCEYQY9BaQEXknyx2n_-bP4mzu3a6A-RaLV1jwNqTb4cu4P0RtbHt4PIOrp4BOXTpkPgdgSUw6lV7i9NPA=w1125" width="1125" height="792" alt="La boutique Taïm Couture, dans la galerie marchande" referrerpolicy="no-referrer"></button></section>
+<section class="s tar" id="tarifs"><h2>Combien ça va me coûter ?</h2><p>Choisissez le vêtement, cochez ce qu’il y a à faire. Le total s’affiche dans la poche.</p><div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true">Jean</button><button type="button" role="tab" aria-selected="false">Pantalon</button><button type="button" role="tab" aria-selected="false">Robe</button><button type="button" role="tab" aria-selected="false">Chemise</button><button type="button" role="tab" aria-selected="false">Veste</button><button type="button" role="tab" aria-selected="false">Jupe</button></div>
+<form class="po" data-num="+33608285809" data-tpl="Bonjour ! J’aurais à retoucher :[ {r}.] Vous pouvez me le faire pour quand ?"><div><fieldset><label><input type="checkbox" name="r" data-p="10" value="jean (ourlet simple)" checked>Ourlet simple<b>10 €</b></label><label><input type="checkbox" name="r" data-p="15" value="jean (ourlet original)">Ourlet original<b>15 €</b></label><label><input type="checkbox" name="r" data-p="25" value="jean (reprendre la taille)">Reprendre la taille<b>25 €</b></label><label><input type="checkbox" name="r" data-p="15" value="jean (reprendre les côtés)">Reprendre les côtés<b>15 €</b></label><label><input type="checkbox" name="r" data-p="20" value="jean (fermeture éclair)">Fermeture éclair<b>20 €</b></label></fieldset><fieldset hidden><label><input type="checkbox" name="r" data-p="10" value="pantalon (ourlet simple)">Ourlet simple<b>10 €</b></label><label><input type="checkbox" name="r" data-p="20" value="pantalon (reprendre la taille)">Reprendre la taille<b>20 €</b></label><label><input type="checkbox" name="r" data-p="15" value="pantalon (fermeture éclair)">Fermeture éclair<b>15 €</b></label><label><input type="checkbox" name="r" data-p="15" value="pantalon (reprendre les côtés)">Reprendre les côtés<b>15 €</b></label></fieldset><fieldset hidden><label><input type="checkbox" name="r" data-p="20" value="robe (fermeture longue ou invisible)">Fermeture longue ou invisible<b>20 €</b></label><label><input type="checkbox" name="r" data-p="10" value="robe (longueur de manche)">Longueur de manche<b>10 €</b></label><label><input type="checkbox" name="r" data-p="15" value="robe (reprendre les côtés)">Reprendre les côtés<b>15 €</b></label></fieldset><fieldset hidden><label><input type="checkbox" name="r" data-p="15" value="chemise (longueur totale, droite)">Longueur totale, droite<b>15 €</b></label><label><input type="checkbox" name="r" data-p="20" value="chemise (longueur totale, arrondie)">Longueur totale, arrondie<b>20 €</b></label><label><input type="checkbox" name="r" data-p="15" value="chemise (manches, avec poignet)">Manches, avec poignet<b>15 €</b></label><label><input type="checkbox" name="r" data-p="20" value="chemise (reprendre les côtés)">Reprendre les côtés<b>20 €</b></label><label><input type="checkbox" name="r" data-p="10" value="chemise (pinces dos, les deux)">Pinces dos, les deux<b>10 €</b></label></fieldset><fieldset hidden><label><input type="checkbox" name="r" data-p="20" value="veste (longueur de manche)">Longueur de manche<b>20 €</b></label><label><input type="checkbox" name="r" data-p="35" value="veste (manches de costume à boutons)">Manches de costume à boutons<b>35 €</b></label><label><input type="checkbox" name="r" data-p="20" value="veste (reprendre le dos)">Reprendre le dos<b>20 €</b></label><label><input type="checkbox" name="r" data-p="30" value="veste (raccourcir le bas)">Raccourcir le bas<b>30 €</b></label><label><input type="checkbox" name="r" data-p="35" value="veste (cintrer)">Cintrer<b>35 €</b></label></fieldset><fieldset hidden><label><input type="checkbox" name="r" data-p="10" value="jupe (ourlet simple)">Ourlet simple<b>10 €</b></label><label><input type="checkbox" name="r" data-p="15" value="jupe (ourlet invisible, à la main)">Ourlet invisible, à la main<b>15 €</b></label><label><input type="checkbox" name="r" data-p="15" value="jupe (reprendre les côtés)">Reprendre les côtés<b>15 €</b></label><label><input type="checkbox" name="r" data-p="17" value="jupe (fermeture éclair)">Fermeture éclair<b>17 €</b></label><label><input type="checkbox" name="r" data-p="20" value="jupe (taille et côtés)">Taille et côtés<b>20 €</b></label></fieldset></div><div class="tot"><p>Total</p><b data-tot>10 €</b><p class="bulle"></p><a class="btn" href="#">Demander par SMS</a></div></form><p style="margin-top:18px">Trous à partir de 5 €, rideaux 10 €, doublure de veste ou de manteau à partir de 90 €. Tarifs relevés sur l’affiche de la boutique.</p></section>
+<section class="s lieu" id="boutique" style="padding-top:0"><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WgX0TpiN0bMqISCbR2MEUeSEn3-esJlGL6LuvRsxKnyjsyT4_6eZibgOEHHzGFCBE1dhWEb4LzRnNktGs39T9SgwCs4m0GwkSXEcTI39l-78kYS0Wy4X26uf8vVVpd76fukx5X3=w1600" data-cap="Le canapé bleu et la cabine de la boutique" aria-label="Agrandir : Le canapé bleu et la cabine de la boutique"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WgX0TpiN0bMqISCbR2MEUeSEn3-esJlGL6LuvRsxKnyjsyT4_6eZibgOEHHzGFCBE1dhWEb4LzRnNktGs39T9SgwCs4m0GwkSXEcTI39l-78kYS0Wy4X26uf8vVVpd76fukx5X3=w1100" width="3024" height="4032" alt="Le canapé bleu et la cabine de la boutique" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 60%"></button><div><h2>Vous faites les courses, on fait l’ourlet</h2><p>Deux grandes cabines pour essayer, un canapé bleu pour patienter, et le parking du centre commercial devant la porte.</p><p class="st"></p></div></section>
+<section class="s avis"><h2>4,8 sur 5, 101 avis Google</h2><div><p>J’ai déposé un pull en laine avec un trou d’usure important au niveau du coude, et le résultat est bluffant : on dirait qu’il est neuf.</p><p>Jean-Sébastien, janvier 2026</p></div><div><p>J’ai toujours été hyper bien accueillie et conseillée. Le travail est parfait pour des prix très raisonnable.</p><p>Marghot, novembre 2026</p></div><div><p>Le travail est très bien fait sur une doudoune reversible d'une marque très connue.</p><p>Coralie, octobre 2026</p></div></section>
+<section class="s venir" id="venir"><div><h2>Dans la galerie</h2><p>Centre commercial Auchan, 69 route de la Sablière, 13011 Marseille<br><a href="https://www.google.com/maps/dir/?api=1&destination=Ta%C3%AFm%20Couture%2C%20Centre%20commercial%20Auchan%2C%2069%20Route%20de%20la%20Sabli%C3%A8re%2C%2013011%20Marseille">Itinéraire</a></p><table class="hor"><tr data-j="1"><td>Lundi</td><td>9h30–19h</td></tr><tr data-j="2"><td>Mardi</td><td>9h30–19h</td></tr><tr data-j="3"><td>Mercredi</td><td>9h30–19h</td></tr><tr data-j="4"><td>Jeudi</td><td>9h30–19h</td></tr><tr data-j="5"><td>Vendredi</td><td>9h30–19h</td></tr><tr data-j="6"><td>Samedi</td><td>9h30–19h</td></tr><tr data-j="0"><td>Dimanche</td><td>Fermé</td></tr></table></div><iframe class="carte" title="Carte" loading="lazy" src="https://www.google.com/maps?q=69%20Route%20de%20la%20Sabli%C3%A8re%2C%2013011%20Marseille&output=embed"></iframe></section>
+</main>
+<footer><span>Taïm Couture</span><span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a>, page non référencée</span></footer>
+<div class="appel"><a href="tel:+33608285809">Appeler</a><a href="sms:+33608285809">Écrire un SMS</a></div>
+<dialog aria-label="Photo"><img src="data:," alt=""><p><span></span><button type="button">Fermer</button></p></dialog>
+<script>window.HEURES={"1": [[9.5, 19]], "2": [[9.5, 19]], "3": [[9.5, 19]], "4": [[9.5, 19]], "5": [[9.5, 19]], "6": [[9.5, 19]]}</script>
+<script src="../_commun/v2.js"></script>
+<script>var t=$$('.tabs button'),f=$$('.po fieldset');t.forEach(function(b,i){b.addEventListener('click',function(){t.forEach(function(e,j){e.setAttribute('aria-selected',i===j);f[j].hidden=i!==j})})});
+$('form').addEventListener('maj',function(){var s=0;$$('.po input:checked').forEach(function(i){s+=+i.dataset.p});$('[data-tot]').textContent=s+' €'});</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

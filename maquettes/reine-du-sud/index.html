@@ -2,292 +2,74 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash);
+if(/[?&]anim=1/.test(location.search)||!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Reine du Sud · Tatouage et piercing au Mans</title>
-<meta name="description" content="Reine du Sud, salon de tatouage et de piercing au 12 rue de Ruaudin, au Mans. 5/5 sur Google, 141 avis.">
+<meta name="description" content="Salon de tatouage et piercing au Mans, 12 rue de Ruaudin. Fine line, néo-traditionnel, dotwork. 5 sur 5 sur 141 avis Google.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#120D0E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23120D0E'/%3E%3Cpath d='M14 44l-2-22 11 10 9-16 9 16 11-10-2 22z' fill='%23D9A441'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../_commun/maquette.css">
+<meta name="theme-color" content="#8E1022">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Crect width='9' height='9' rx='2' fill='%238E1022'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/rye.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../_commun/v2.css">
 <style>
-:root{--bg:#120D0E;--paper:#1C1517;--ink:#F3EADF;--soft:#B5A595;--line:rgba(243,234,223,.14);--accent:#D8432E;--accent-ink:#fff;--accent-text:#E8674F;--gold:#D9A441;--dark:#3A1416;--dark-ink:#F3EADF;--star:#D9A441;--f-display:Fraunces,Georgia,serif;--f-body:Inter}
-body{background:radial-gradient(1200px 700px at 85% -10%,rgba(216,67,46,.16),transparent 60%),var(--bg)}
-.btn{background:var(--ink);color:var(--bg)}
-.btn:hover{box-shadow:0 14px 30px -16px rgba(216,67,46,.8)}
-.btn.ghost{color:var(--ink)}
-.brand{font:800 20px/1 Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:.02em}
-.hero h1{font:900 clamp(54px,13vw,150px)/.86 Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:-.02em}
-.hero h1 em{display:block;font:italic 400 .52em/1.1 Fraunces,serif;text-transform:none;letter-spacing:0;color:var(--gold);margin-top:.12em}
-.h2{font-style:italic}
-.h2 em{color:var(--accent-text)}
-.card h3,.box h3{font-style:italic}
-.hero .wrap{display:grid;gap:30px;align-items:center}
-.emb{position:relative;max-width:470px;width:100%;margin:0 auto;aspect-ratio:1}
-.emb svg{position:absolute;inset:0;width:100%;height:100%}
-.emb .ring{animation:spin 60s linear infinite;transform-origin:50% 50%}
-.emb .rays line{stroke:var(--gold);stroke-width:2.2;stroke-linecap:round;opacity:0;animation:ray .6s ease-out forwards}
-.emb .crown{opacity:0;transform-origin:200px 230px;animation:pop 1s .5s cubic-bezier(.2,.9,.2,1.2) forwards}
-.emb .spark{animation:tw 3s ease-in-out infinite}
-.emb .spark:nth-of-type(2){animation-delay:-1s}.emb .spark:nth-of-type(3){animation-delay:-2s}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes ray{to{opacity:.85}}
-@keyframes pop{from{opacity:0;transform:scale(.6) translateY(20px)}to{opacity:1;transform:none}}
-@keyframes tw{50%{opacity:.2}}
-.stamp{position:absolute;right:0;bottom:6%;background:var(--accent);color:#fff;border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;font-size:12px;line-height:1.2;transform:rotate(-12deg);box-shadow:0 20px 40px -20px rgba(216,67,46,.9)}
-.stamp b{display:block;font:900 30px/1 Archivo,sans-serif;font-stretch:125%}
-.band{border-block:1px solid var(--line);overflow:hidden;padding:16px 0}
-.band div{display:flex;gap:40px;white-space:nowrap;font:900 30px Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;width:max-content;animation:mq 38s linear infinite;color:transparent;-webkit-text-stroke:1px rgba(243,234,223,.55)}
-.band span:nth-child(3n){color:var(--gold);-webkit-text-stroke:0}
-@keyframes mq{to{transform:translateX(-50%)}}
-.flash{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.flash .f{position:relative;aspect-ratio:1;border:2px dashed rgba(243,234,223,.22);border-radius:20px;display:grid;place-items:center;background:var(--paper);overflow:hidden;transition:transform .35s,border-color .35s}
-.flash .f:hover{transform:rotate(-1.5deg) translateY(-4px);border-color:var(--gold)}
-.flash .f svg{width:58%;height:58%}
-.flash .f small{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--soft)}
-.flash .f.lbl{border-style:solid;border-color:var(--line);background:linear-gradient(140deg,#3A1416,#1C1517);text-align:center;padding:18px;align-content:center}
-.flash .f.lbl b{display:block;font:italic 400 26px/1.1 Fraunces,serif}
-.flash .f.lbl span{font-size:13px;color:var(--soft);margin-top:8px;display:block}
-.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
-.nums b{display:block;font:900 40px/1 Archivo,sans-serif;font-stretch:125%;color:var(--gold)}
-.nums span{font-size:14px;color:var(--soft)}
-.big{text-align:center;padding:20px 0 10px}
-.big q{display:block;font:italic 400 clamp(28px,4.6vw,48px)/1.15 Fraunces,serif;max-width:900px;margin:0 auto;quotes:"« " " »"}
-.big small{display:block;margin-top:16px;color:var(--soft);font-size:14px}
-.opt{background:linear-gradient(150deg,#3A1416,#22100F)}
-.opt form{color:var(--ink)}
-.opt input,.opt textarea,.opt .chips button{color:#120D0E}
-.opt .chips button.on{background:var(--accent);border-color:var(--accent);color:#fff}
-.opt .ok{color:#120D0E}
-.opt .drop{border:2px dashed var(--line);border-radius:12px;padding:16px;text-align:center;font-size:14px;letter-spacing:0;text-transform:none;font-weight:400;color:var(--soft)}
-.final{text-align:center;padding:96px 0}
-.final .h2{max-width:780px;margin:0 auto}
-.final .ctas{justify-content:center}
-.map iframe{filter:invert(.9) hue-rotate(180deg) saturate(.6)}
-@media (min-width:720px){.flash{grid-template-columns:repeat(4,1fr)}}
-@media (min-width:980px){.hero .wrap{grid-template-columns:1.15fr .85fr}.hero{padding:50px 0 96px}.stamp{width:128px;height:128px}}
-@media (prefers-reduced-motion:reduce){.emb .ring,.band div,.emb .spark{animation:none}.emb .crown,.emb .rays line{opacity:1;animation:none}}
+@font-face{font-family:Rye;font-weight:400;src:url(/fonts/rye.woff2) format("woff2");font-display:swap}@font-face{font-family:Alegreya Sans;font-weight:400;src:url(/fonts/alegreya-sans-400.woff2) format("woff2");font-display:swap}@font-face{font-family:Alegreya Sans;font-weight:700;src:url(/fonts/alegreya-sans-700.woff2) format("woff2");font-display:swap}
+:root{--fond:#8E1022;--encre:#FBEFD9;--acc:#F2C14B;--acct:#1B0B0D;--nuit:#121A2A;--tit:Rye;--txt:Alegreya Sans;--nav:#121A2A;--navt:#FBEFD9}
+body{font-size:20px;background:#8E1022 radial-gradient(circle at 50% 50%,#A31529 0 18%,transparent 19%) 0 0/9px 9px}
+.hero{display:grid;grid-template-columns:1.02fr 1fr;align-items:center;gap:20px;padding:30px var(--pad) 40px;min-height:calc(100svh - 95px);overflow:clip}
+h1{font-size:clamp(46px,6.5vw,108px);line-height:.98;text-transform:uppercase}
+h1 em{white-space:nowrap;font-style:normal;color:var(--acc);display:block}
+.hero p{font-size:23px;line-height:1.4;max-width:30em;margin:24px 0 28px}
+.act{display:flex;flex-wrap:wrap;gap:12px}
+.btn.x{background:var(--nuit);color:var(--encre)}
+.jeu{position:relative;height:min(74svh,640px);min-height:480px}
+.cd{position:absolute;left:58%;top:50%;height:80%;aspect-ratio:5/7;margin-left:-32%;background:#FFF8EA;border-radius:16px;padding:38px 34px;color:#14161C;box-shadow:0 10px 26px rgba(40,0,6,.45);transform-origin:50% 118%;transform:translateY(-50%) rotate(calc((var(--n) - 2)*11deg));z-index:calc(9 - var(--n));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.cd .ph{height:100%;border-radius:4px}
+.k{position:absolute;left:9px;top:10px;font:400 21px/1 var(--tit);text-align:center;width:20px}
+.k i{font-style:normal}.k.b{left:auto;top:auto;right:9px;bottom:10px;transform:rotate(180deg)}
+.r .k{color:#B4122B}
+.tirer{position:absolute;right:0;bottom:0;z-index:20;background:var(--acc);color:var(--acct);border:0;font-weight:700;min-height:48px;padding:8px 20px}
+.salon{background:var(--nuit);display:grid;grid-template-columns:1fr 1fr}
+.salon .ph{height:100%;min-height:560px}
+.salon div{padding:clamp(40px,6vw,90px) var(--pad);align-self:center}
+.salon h2,.styles h2{margin-bottom:22px}
+.styles{display:grid;grid-template-columns:1fr 1fr;gap:0 6vw}
+.styles h2{grid-column:1/-1;color:var(--acc)}
+.styles h3{font-size:30px;margin:10px 0}
+.styles li{font-size:clamp(26px,3vw,40px);line-height:1.2;padding:12px 0;border-top:2px solid rgba(251,239,217,.35);display:flex;gap:16px}
+.styles li b{color:var(--acc);font-weight:400}
+.avis{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.av{background:#FFF8EA;color:#14161C;border-radius:16px;padding:54px 34px;position:relative;font-size:21px;line-height:1.4}
+.av p+p{margin-top:16px;font-weight:700;font-size:17px}
+.proj{background:#FFF8EA;color:#14161C;display:grid;grid-template-columns:1.2fr 1fr;gap:6vw;--encre:#14161C}
+.proj h2{grid-column:1/-1;color:#8E1022}.proj .btn{background:#8E1022;color:#fff;width:100%}.proj .rad input:checked+span{background:#8E1022;border-color:#8E1022;color:#fff}
+.venir{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.venir h2{margin-bottom:20px}.venir p{margin:16px 0}
+@media(max-width:800px){body{font-size:18px}h1{font-size:12.6vw}.cd{left:50%;height:88%}.hero{grid-template-columns:1fr;padding-top:22px;gap:26px}.hero p{font-size:19px;margin:16px 0 20px}.jeu{height:430px;min-height:0;order:2}.cd{margin-left:-38%;padding:34px 28px;transform:translateY(-50%) rotate(calc((var(--n) - 2)*8deg))}.tirer{right:auto;left:50%;transform:translateX(-50%);bottom:-14px;white-space:nowrap}
+.salon,.styles,.avis,.proj,.venir{grid-template-columns:1fr}.salon .ph{min-height:0;aspect-ratio:4/5}.venir{gap:30px}}
 </style>
 </head>
 <body>
-
-<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour Reine du Sud par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
-
-<nav class="nav"><div class="wrap">
-  <a href="#" class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#3A1416"/><path d="M8 23l-1-11 5.5 5L17 9l4.5 8 5.5-5-1 11z" fill="#D9A441"/></svg>Reine du Sud</a>
-  <div class="links"><a href="#prestations">Prestations</a><a href="#flash">Réalisations</a><a href="#avis">Avis</a><a href="#acces">Accès</a></div>
-  <a class="btn sm" href="tel:+33787277767"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-</div></nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div>
-      <span class="pill rv" data-status><i></i><span>Tatouage et piercing · Le Mans</span></span>
-      <h1 class="hl">Reine du Sud <em>tatouage &amp; piercing</em></h1>
-      <p class="lead rv">Au 12 rue de Ruaudin, au Mans. Un accueil à l’écoute, de vrais conseils pour votre projet, et une petite boisson offerte à la fin de la séance.</p>
-      <div class="ctas rv">
-        <a class="btn acc" href="tel:+33787277767"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>07 87 27 77 67</a>
-        <a class="btn ghost" href="#projet">Parler de mon projet</a>
-      </div>
-    </div>
-    <div class="emb rv" aria-hidden="true">
-      <svg viewBox="0 0 400 400">
-        <defs><path id="circ" d="M200 200m-172 0a172 172 0 1 1 344 0a172 172 0 1 1-344 0"/></defs>
-        <g class="ring"><text font-family="Archivo" font-weight="800" font-size="19" letter-spacing="5.2" fill="#F3EADF" fill-opacity=".75"><textPath href="#circ">REINE DU SUD ✦ TATOUAGE ✦ PIERCING ✦ LE MANS ✦ RUE DE RUAUDIN ✦</textPath></text></g>
-        <circle cx="200" cy="200" r="150" fill="none" stroke="#D9A441" stroke-opacity=".5" stroke-dasharray="2 7"/>
-        <circle cx="200" cy="200" r="122" fill="#1C1517" stroke="#3A1416" stroke-width="2"/>
-        <g class="rays">
-          <line x1="200" y1="96" x2="200" y2="118" style="animation-delay:.05s"/><line x1="148" y1="110" x2="159" y2="129" style="animation-delay:.1s"/><line x1="252" y1="110" x2="241" y2="129" style="animation-delay:.15s"/><line x1="110" y1="148" x2="129" y2="159" style="animation-delay:.2s"/><line x1="290" y1="148" x2="271" y2="159" style="animation-delay:.25s"/><line x1="96" y1="200" x2="118" y2="200" style="animation-delay:.3s"/><line x1="304" y1="200" x2="282" y2="200" style="animation-delay:.35s"/>
-        </g>
-        <g class="crown">
-          <path d="M128 262l-10-92 46 40 36-66 36 66 46-40-10 92z" fill="#D9A441" stroke="#120D0E" stroke-width="4" stroke-linejoin="round"/>
-          <path d="M130 248h140" stroke="#120D0E" stroke-width="4"/>
-          <rect x="126" y="262" width="148" height="20" rx="4" fill="#D8432E" stroke="#120D0E" stroke-width="4"/>
-          <circle cx="118" cy="168" r="9" fill="#D8432E" stroke="#120D0E" stroke-width="4"/><circle cx="200" cy="140" r="10" fill="#D8432E" stroke="#120D0E" stroke-width="4"/><circle cx="282" cy="168" r="9" fill="#D8432E" stroke="#120D0E" stroke-width="4"/>
-          <path d="M200 206l9 18-9 14-9-14z" fill="#F3EADF" stroke="#120D0E" stroke-width="3"/>
-          <circle cx="160" cy="228" r="6" fill="#F3EADF" stroke="#120D0E" stroke-width="3"/><circle cx="240" cy="228" r="6" fill="#F3EADF" stroke="#120D0E" stroke-width="3"/>
-        </g>
-        <path class="spark" d="M92 96l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#D9A441"/>
-        <path class="spark" d="M314 292l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#F3EADF"/>
-        <path class="spark" d="M318 92l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#D8432E"/>
-      </svg>
-      <div class="stamp"><div><b>5,0</b>141 avis<br>Google</div></div>
-    </div>
-  </div>
-</header>
-
-<div class="band" aria-hidden="true"><div>
-  <span>Tatouage</span><span>Piercing</span><span>Reine du Sud</span><span>Conseils</span><span>Le Mans</span><span>5 étoiles</span>
-  <span>Tatouage</span><span>Piercing</span><span>Reine du Sud</span><span>Conseils</span><span>Le Mans</span><span>5 étoiles</span>
-</div></div>
-
-<section id="prestations">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="kick">Prestations</p><h2 class="h2">Votre projet, <em>votre peau</em></h2></div>
-      <p>Chaque prestation pourra s’afficher avec un prix de départ ou « sur devis ». Vos clients arrivent en sachant à quoi s’attendre. <span class="todo">liste et prix à compléter</span></p>
-    </div>
-    <div class="grid c3">
-      <article class="card rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l5-5M9 15l9-9 2 2-9 9zM15 5l4 4"/></svg></div>
-        <h3>Tatouage</h3>
-        <ul>
-          <li>Projet sur mesure <span class="p"><span class="todo">prix / sur devis</span></span></li>
-          <li><span class="todo">prestation</span> <span class="p"><span class="todo">prix</span></span></li>
-          <li><span class="todo">prestation</span> <span class="p"><span class="todo">prix</span></span></li>
-        </ul>
-      </article>
-      <article class="card rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="6" r="1.6" fill="currentColor"/></svg></div>
-        <h3>Piercing</h3>
-        <ul>
-          <li>Langue <span class="p"><span class="todo">prix</span></span></li>
-          <li><span class="todo">prestation</span> <span class="p"><span class="todo">prix</span></span></li>
-          <li><span class="todo">prestation</span> <span class="p"><span class="todo">prix</span></span></li>
-        </ul>
-      </article>
-      <article class="card rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
-        <h3>Conseils et soins</h3>
-        <ul>
-          <li>Conseils sur votre projet <span class="p"><span class="todo">prix</span></span></li>
-          <li><span class="todo">soins après tatouage</span> <span class="p"><span class="todo">prix</span></span></li>
-          <li><span class="todo">bijoux</span> <span class="p"><span class="todo">prix</span></span></li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="flash" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="kick">Réalisations</p><h2 class="h2">Vos pièces, <em>en vitrine</em></h2></div>
-      <p>Ici, vos plus beaux tatouages et vos flashs disponibles. Il suffit de nous envoyer vos photos.</p>
-    </div>
-    <div class="flash rv">
-      <div class="f"><svg viewBox="0 0 100 100" fill="none" stroke="#D8432E" stroke-width="3" stroke-linejoin="round"><path d="M50 30c10-14 30-6 24 10-4 10-14 12-24 30-10-18-20-20-24-30-6-16 14-24 24-10z" fill="#D8432E" fill-opacity=".15"/><path d="M50 70v22M50 82l-10-6M50 86l9-6" stroke="#2F7A4D"/></svg><small>Vos photos ici</small></div>
-      <div class="f"><svg viewBox="0 0 100 100" fill="none" stroke="#D9A441" stroke-width="3" stroke-linejoin="round"><path d="M50 10l5 50-5 8-5-8zM36 62h28M50 68v18"/><circle cx="50" cy="90" r="4"/></svg><small>Vos photos ici</small></div>
-      <div class="f lbl"><div><b>Flash du mois</b><span>vos dessins disponibles, à réserver</span></div></div>
-      <div class="f"><svg viewBox="0 0 100 100" fill="none" stroke="#F3EADF" stroke-width="3" stroke-linejoin="round"><path d="M64 18a32 32 0 1 0 18 52A26 26 0 0 1 64 18z" fill="#F3EADF" fill-opacity=".08"/><path d="M30 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#D9A441" stroke="none"/></svg><small>Vos photos ici</small></div>
-      <div class="f"><svg viewBox="0 0 100 100" fill="none" stroke="#D9A441" stroke-width="3"><circle cx="50" cy="50" r="14" fill="#D9A441" fill-opacity=".15"/><path d="M50 22v-12M50 78v12M22 50h-12M78 50h12M30 30l-8-8M70 70l8 8M70 30l8-8M30 70l-8 8" stroke-linecap="round"/></svg><small>Vos photos ici</small></div>
-      <div class="f"><svg viewBox="0 0 100 100" fill="none" stroke="#D8432E" stroke-width="3" stroke-linejoin="round"><path d="M50 84S16 62 16 38a17 17 0 0 1 34-6 17 17 0 0 1 34 6c0 24-34 46-34 46z" fill="#D8432E" fill-opacity=".15"/><path d="M18 64l64-30" stroke="#F3EADF"/></svg><small>Vos photos ici</small></div>
-      <div class="f"><svg viewBox="0 0 100 100" fill="none" stroke="#F3EADF" stroke-width="3" stroke-linejoin="round"><path d="M14 54c14-4 24 0 36-12 8-8 22-14 36-8-10 2-14 8-16 14l12 14c-14-2-22-6-30-2-10 6-22 6-38-6z" fill="#F3EADF" fill-opacity=".08"/></svg><small>Vos photos ici</small></div>
-      <div class="f"><svg viewBox="0 0 100 100" fill="none" stroke="#D9A441" stroke-width="3" stroke-linejoin="round"><path d="M22 70l-4-38 18 16 14-26 14 26 18-16-4 38z" fill="#D9A441" fill-opacity=".15"/></svg><small>Vos photos ici</small></div>
-    </div>
-  </div>
-</section>
-
-<section id="salon" class="atelier" style="padding-top:0">
-  <div class="wrap split">
-    <div class="gal rv">
-      <div class="ph wide"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Le salon</b><small>votre vitrine, rue de Ruaudin</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Votre poste</b><small>là où tout se passe</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vous</b><small>un portrait, une main à l’œuvre</small></div></div>
-    </div>
-    <div class="rv">
-      <p class="kick">Le salon</p>
-      <h2 class="h2">On vient pour un tatouage, <em>on revient pour l’accueil</em></h2>
-      <p style="color:var(--soft);margin-top:16px">Ce que vos clients disent le plus souvent : de la douceur, de l’écoute et des conseils honnêtes, avant et pendant la séance. Beaucoup annoncent déjà leur deuxième tatouage. <span class="todo">quelques mots sur vous et votre style</span></p>
-      <div class="nums">
-        <div><b>5,0</b><span>note Google</span></div>
-        <div><b>141</b><span>avis clients</span></div>
-        <div><b>2</b><span>métiers : tatouage et piercing</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="avis" style="padding-top:0">
-  <div class="wrap">
-    <div class="big rv">
-      <q>Elle donne de très bon conseil et surtout honnête !</q>
-      <small>Céline B. · avis Google · 10 avril 2026</small>
-    </div>
-    <div class="head rv" style="margin-top:56px"><div><p class="kick">Avis clients</p><h2 class="h2">5 sur 5, <em>141 fois</em></h2></div></div>
-    <div class="grid c2">
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Accueil très agréable, très à l’écoute et a toujours de bons conseils et idées . Elle va me faire un 2 ème tatouage 😉 Je recommande vivement</q><small>Sophie · avis Google · 5 décembre 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Tatoueuse incroyable 🤩 douce, gentille qui prends soins de nous Je vous recommande Julie 🤩 Nous reviendrons 😄</q><small>Avis Google · 8 décembre 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Juste incroyable je suis venue pour un piercing à la langue accueillante gentille d'une douceur incroyable, très professionnelle petite boissons offert à la fin de la prestation […]</q><small>Gladys Y. · avis Google · 30 octobre 2026</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Bonne expérience tatoueuse aux top de bon conseil je suis très satisfait de mon tatouage je recommande vivement lieux agréable et sympathique […]</q><small>Samuel M. · avis Google · 17 octobre 2026</small></figure>
-    </div>
-  </div>
-</section>
-
-<section id="projet" style="padding-top:0">
-  <div class="wrap">
-    <div class="opt rv">
-      <span class="rib">Option</span>
-      <div class="in2">
-        <div>
-          <p class="kick" style="color:var(--gold)">Demande de projet en ligne</p>
-          <h2 class="h2">Votre client décrit son idée, <em>vous répondez quand vous avez les mains libres</em></h2>
-          <p>Pendant une séance, impossible de décrocher. Avec ce formulaire, le client indique son idée, l’emplacement, la taille et joint une image de référence. Vous recevez tout par SMS ou par mail, et vous le rappelez pour fixer le rendez-vous.</p>
-          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire. La page simple n’en a pas besoin.</p>
-        </div>
-        <form data-demo>
-          <label>Je veux<div class="chips"><button class="on">Un tatouage</button><button>Un piercing</button><button>Un conseil</button></div></label>
-          <label>Emplacement<div class="chips"><button class="on">Bras</button><button>Jambe</button><button>Dos</button><button>Autre</button></div></label>
-          <label>Taille<div class="chips"><button>Petit</button><button class="on">Moyen</button><button>Grand</button></div></label>
-          <label>Mon idée<textarea rows="3" placeholder="Une rose et une dague, style traditionnel…"></textarea></label>
-          <label>Image de référence<div class="drop">Ajouter une photo (démonstration)</div></label>
-          <label>Mon téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
-          <button class="btn acc" type="submit">Envoyer mon projet</button>
-          <p class="ok">Projet envoyé (démonstration). Reine du Sud vous rappelle pour en parler.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="acces" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Horaires et accès</p><h2 class="h2">Passez <em>au salon</em></h2></div></div>
-    <div class="grid c3">
-      <div class="box rv">
-        <h3>Horaires</h3>
-        <table class="hours">
-          <tr data-day="1"><td>Lundi</td><td><span class="todo">à compléter</span></td></tr>
-          <tr data-day="2"><td>Mardi</td><td><span class="todo">à compléter</span></td></tr>
-          <tr data-day="3"><td>Mercredi</td><td><span class="todo">à compléter</span></td></tr>
-          <tr data-day="4"><td>Jeudi</td><td><span class="todo">à compléter</span></td></tr>
-          <tr data-day="5"><td>Vendredi</td><td><span class="todo">à compléter</span></td></tr>
-          <tr data-day="6"><td>Samedi</td><td><span class="todo">à compléter</span></td></tr>
-          <tr data-day="0"><td>Dimanche</td><td><span class="todo">à compléter</span></td></tr>
-        </table>
-        <p class="muted" style="margin-top:12px">Paiement par carte bancaire et sans contact.</p>
-      </div>
-      <div class="box rv">
-        <h3>Adresse</h3>
-        <p>12 rue de Ruaudin<br>72100 Le Mans</p>
-        <p style="margin-top:18px"><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=12+rue+de+Ruaudin+72100+Le+Mans" target="_blank" rel="noopener">Itinéraire</a></p>
-        <h3 style="margin-top:28px">Téléphone</h3>
-        <p><a href="tel:+33787277767" style="font-size:20px">07 87 27 77 67</a></p>
-      </div>
-      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=12+rue+de+Ruaudin,+72100+Le+Mans&z=15&output=embed"></iframe></div>
-    </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap rv">
-    <p class="kick">Reine du Sud · Le Mans</p>
-    <h2 class="h2">Une idée de tatouage ? <em>Parlons-en.</em></h2>
-    <div class="ctas"><a class="btn acc" href="tel:+33787277767">07 87 27 77 67</a><a class="btn ghost" href="sms:+33787277767">Envoyer un SMS</a></div>
-  </div>
-</section>
-
-<footer><div class="wrap">
-  <span>© <span data-year>2026</span> Reine du Sud · Tatouage et piercing · Le Mans</span>
-  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
-</div></footer>
-
-<div class="callbar">
-  <a href="tel:+33787277767"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-  <a href="sms:+33787277767"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg>SMS</a>
-</div>
-
-<script src="../_commun/maquette.js"></script>
+<div class="md"><span>Maquette gratuite préparée pour Reine du Sud</span><a href="https://maison-dev.com/">Maison Dev</a></div>
+<nav class="nav"><a class="nom" href="#top">Reine du Sud</a><a class="l" href="#salon">Le salon</a><a class="l" href="#styles">Styles</a><a class="l" href="#projet">Mon idée</a><a class="l" href="#venir">Venir</a><a class="tel" href="tel:+33787277767">07 87 27 77 67</a></nav>
+<main id="top">
+<section class="hero"><div><h1>Tatouage <em>& piercing</em></h1><p>Au Mans, chez Julie, dans le salon de velours rouge du 12 rue de Ruaudin. Chaque carte est un tatouage fait ici.</p><div class="act"><a class="btn" href="#projet">Raconter mon idée</a><a class="btn x" href="tel:+33787277767">07 87 27 77 67</a></div></div>
+<div class="jeu"><div class="cd " style="--n:0"><span class="k"><i>D<br>♠</i></span><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjreaaxHieyoAwHdKS83tGoERjQBvtUOORvnDovDfGkvwzP0MuQksWlMxj4i8x4D_8WkI6oK5H1eodLpO3M9acGuTSuXkU8Wh3YzUabt5E3EhnaJy0Nz4RliMZT2SBt5ns1pOA=w1600" data-cap="Montagne et forêt en losange, sur l’avant-bras" aria-label="Agrandir : Montagne et forêt en losange, sur l’avant-bras"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjreaaxHieyoAwHdKS83tGoERjQBvtUOORvnDovDfGkvwzP0MuQksWlMxj4i8x4D_8WkI6oK5H1eodLpO3M9acGuTSuXkU8Wh3YzUabt5E3EhnaJy0Nz4RliMZT2SBt5ns1pOA=w700" width="1242" height="2208" alt="Montagne et forêt en losange, sur l’avant-bras" referrerpolicy="no-referrer" style="object-position:50% 60%"></button><span class="k b"><i>D<br>♠</i></span></div><div class="cd r" style="--n:1"><span class="k"><i>D<br>♥</i></span><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_4u6UYR_gELlgOK6eprZ1seGCIo4OtDtxDXM-KAjvA_L-1BpEolFE_7PauRahN4R6xyo3ogof5H7GL-ZG16lpfP8HWoGU5T-tXpF-8i0x8U_BBcy90UrrMZYfifrhmi-WvRDfFP-p-Ejy=w1600" data-cap="Rose sur la main" aria-label="Agrandir : Rose sur la main"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_4u6UYR_gELlgOK6eprZ1seGCIo4OtDtxDXM-KAjvA_L-1BpEolFE_7PauRahN4R6xyo3ogof5H7GL-ZG16lpfP8HWoGU5T-tXpF-8i0x8U_BBcy90UrrMZYfifrhmi-WvRDfFP-p-Ejy=w700" width="3072" height="4096" alt="Rose sur la main" referrerpolicy="no-referrer" style="object-position:40% 50%"></button><span class="k b"><i>D<br>♥</i></span></div><div class="cd r" style="--n:2"><span class="k"><i>D<br>♦</i></span><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WhwaYtIEkLmIMxLPO2mtgthC9lSf5bPd1HpyRZt0CeWm1M7Xd7hrazeS_AVucDqCI8PHf1BxSPxD1dCCpmB6mjGUhWlfm6HpTkcqhwyrJB7AwADRq1r47TBgRZTsdfsSy93mgugCxSTQFA-=w1600" data-cap="Hérisson à la guitare" aria-label="Agrandir : Hérisson à la guitare"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WhwaYtIEkLmIMxLPO2mtgthC9lSf5bPd1HpyRZt0CeWm1M7Xd7hrazeS_AVucDqCI8PHf1BxSPxD1dCCpmB6mjGUhWlfm6HpTkcqhwyrJB7AwADRq1r47TBgRZTsdfsSy93mgugCxSTQFA-=w700" width="3072" height="4096" alt="Hérisson à la guitare" referrerpolicy="no-referrer" style="object-position:55% 45%"></button><span class="k b"><i>D<br>♦</i></span></div><div class="cd " style="--n:3"><span class="k"><i>D<br>♣</i></span><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9B8eGccz6LEeFFD_Oz5zpOAhNyvwd2Ei4EMZbkoF9GMekPxpeqCuDck0iS7WiJtgOnX84FSEfGK476bg8ALhdrjM889zxEv1J8bSxbhBTsIIOi5KVEP-XX1qwnYB8Bp_DFGw7=w1600" data-cap="Crâne et main de squelette" aria-label="Agrandir : Crâne et main de squelette"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9B8eGccz6LEeFFD_Oz5zpOAhNyvwd2Ei4EMZbkoF9GMekPxpeqCuDck0iS7WiJtgOnX84FSEfGK476bg8ALhdrjM889zxEv1J8bSxbhBTsIIOi5KVEP-XX1qwnYB8Bp_DFGw7=w700" width="2252" height="4000" alt="Crâne et main de squelette" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 45%"></button><span class="k b"><i>D<br>♣</i></span></div><div class="cd " style="--n:4"><span class="k"><i>D<br>♠</i></span><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WgtzwqEFoyjKbd_SQWgZYKJIqbA-7vylg9LEC0E0m6EbZrJ56Xe2KMSIE2DfDKE1btk4TlifBU-1Gk79JoAyL_PjZ05DNzLMhxe9hxivyELkF52OntOi-qncyEv6Mu9xxcvL4fK6W85aog=w1600" data-cap="Croix en ruban et rose" aria-label="Agrandir : Croix en ruban et rose"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WgtzwqEFoyjKbd_SQWgZYKJIqbA-7vylg9LEC0E0m6EbZrJ56Xe2KMSIE2DfDKE1btk4TlifBU-1Gk79JoAyL_PjZ05DNzLMhxe9hxivyELkF52OntOi-qncyEv6Mu9xxcvL4fK6W85aog=w700" width="3600" height="4800" alt="Croix en ruban et rose" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 55%"></button><span class="k b"><i>D<br>♠</i></span></div><button class="tirer" type="button">Tirer une autre carte</button></div></section>
+<section class="salon" id="salon"><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjgyQin_txZ6IY9pcToKapX7pfxBYL6QDTwnJfo6yA3TZEZmEc9FuMO9AEgLbb3xi4o301yKM5o1nKPqCazKYC1UWrWLXbuZQA2PTCQi15_iZm3AsFLeOJb8L1teWESvWV2UeS7MNRiTZM3=w1600" data-cap="Le salon : canapé de velours rouge et étagères de curiosités" aria-label="Agrandir : Le salon : canapé de velours rouge et étagères de curiosités"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjgyQin_txZ6IY9pcToKapX7pfxBYL6QDTwnJfo6yA3TZEZmEc9FuMO9AEgLbb3xi4o301yKM5o1nKPqCazKYC1UWrWLXbuZQA2PTCQi15_iZm3AsFLeOJb8L1teWESvWV2UeS7MNRiTZM3=w1200" width="3072" height="4096" alt="Le salon : canapé de velours rouge et étagères de curiosités" referrerpolicy="no-referrer" loading="lazy"></button><div><h2>Installez-vous, vous êtes chez la Reine</h2><p>Un canapé de velours, des fauteuils dorés, des vitrines à regarder pendant qu’on parle de votre projet. Et « petite boisson offerte à la fin de la prestation », comme le raconte Gladys.</p></div></section>
+<section class="s styles" id="styles"><h2>Ce qui se pique ici</h2><div><h3>Tatouages</h3><ul><li><b>♠</b>Fine line</li><li><b>♥</b>Néo-traditionnel</li><li><b>♦</b>Dotwork</li></ul></div><div><h3>Piercings</h3><ul><li><b>♣</b>Traditionnel</li><li><b>♠</b>Bodmod</li></ul></div></section>
+<section class="s avis" style="padding-top:0">
+<div class="av"><span class="k"><i>5<br>♠</i></span><p>Juste incroyable je suis venue pour un piercing à la langue accueillante gentille d'une douceur incroyable, très professionnelle […]</p><p>Gladys, octobre 2026</p></div>
+<div class="av r"><span class="k"><i>5<br>♥</i></span><p>Premier tatouage pour moi, des conseils, à l'écoute, souriante et bienveillante, que demander de plus.</p><p>Enora, octobre 2026</p></div>
+<div class="av r"><span class="k"><i>5<br>♦</i></span><p>Accueil très agréable, très à l’écoute et a toujours de bons conseils et idées. Elle va me faire un 2ème tatouage 😉</p><p>Sophie, décembre 2026. Note du salon : 5 sur 5, 141 avis Google.</p></div></section>
+<section class="s proj" id="projet"><h2>Votre idée, en un SMS</h2><form style="display:contents" data-num="+33787277767" data-tpl="Bonjour Julie ! Je voudrais {quoi} {ou}.[ Mon idée : {idee}.] On en parle ?"><div><fieldset class="rad"><legend>Je voudrais</legend><label><input type="radio" name="quoi" value="un tatouage fine line" checked><span>Un tatouage fine line</span></label><label><input type="radio" name="quoi" value="un tatouage néo-traditionnel"><span>Néo-traditionnel</span></label><label><input type="radio" name="quoi" value="un tatouage dotwork"><span>Dotwork</span></label><label><input type="radio" name="quoi" value="un piercing"><span>Un piercing</span></label></fieldset><fieldset class="rad"><legend>Où</legend><label><input type="radio" name="ou" value="sur l’avant-bras" checked><span>Avant-bras</span></label><label><input type="radio" name="ou" value="sur le bras"><span>Bras</span></label><label><input type="radio" name="ou" value="sur la main"><span>Main</span></label><label><input type="radio" name="ou" value="sur la jambe"><span>Jambe</span></label><label><input type="radio" name="ou" value="à l’oreille"><span>Oreille</span></label><label><input type="radio" name="ou" value="(emplacement à voir ensemble)"><span>Je ne sais pas</span></label></fieldset><label class="ch">Mon idée<textarea name="idee" rows="2" placeholder="une rose, un hérisson à la guitare…"></textarea></label></div><div><p class="bulle"></p><a class="btn" href="#">Envoyer ce SMS à Julie</a></div></form></section>
+<section class="s venir" id="venir"><div><h2>Pousser la porte</h2><p>12 rue de Ruaudin, 72100 Le Mans<br><a href="https://www.google.com/maps/dir/?api=1&destination=Reine%20du%20Sud%2C%2012%20Rue%20de%20Ruaudin%2C%2072100%20Le%20Mans">Itinéraire</a></p><p class="st"></p><table class="hor"><tr data-j="1"><td>Lundi</td><td>Fermé</td></tr><tr data-j="2"><td>Mardi</td><td>10h–17h20</td></tr><tr data-j="3"><td>Mercredi</td><td>10h–17h20</td></tr><tr data-j="4"><td>Jeudi</td><td>10h–17h20</td></tr><tr data-j="5"><td>Vendredi</td><td>10h–17h20</td></tr><tr data-j="6"><td>Samedi</td><td>Sur rendez-vous</td></tr><tr data-j="0"><td>Dimanche</td><td>Fermé</td></tr></table></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WhGmLn3IFwjskPGtf3ZzBbXBQxuP9t5vW4Z3_nBhw7qykdj87Km3Y_7PKi-3674wgs5ymP61Yt_n-f6bKxbkdEq86bxLIlKnLKnuao32KpFMc18lY1qQxiF93bLpXrBuK8EJjdGVLcAuzzP=w1600" data-cap="La vitrine, rue de Ruaudin" aria-label="Agrandir : La vitrine, rue de Ruaudin"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WhGmLn3IFwjskPGtf3ZzBbXBQxuP9t5vW4Z3_nBhw7qykdj87Km3Y_7PKi-3674wgs5ymP61Yt_n-f6bKxbkdEq86bxLIlKnLKnuao32KpFMc18lY1qQxiF93bLpXrBuK8EJjdGVLcAuzzP=w1000" width="3072" height="4096" alt="La vitrine, rue de Ruaudin" referrerpolicy="no-referrer" loading="lazy"></button></section>
+</main>
+<footer><span>Reine du Sud</span><span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a>, page non référencée</span></footer>
+<div class="appel"><a href="tel:+33787277767">Appeler</a><a href="sms:+33787277767">Écrire un SMS</a></div>
+<dialog aria-label="Photo"><img src="data:," alt=""><p><span></span><button type="button">Fermer</button></p></dialog>
+<script>window.HEURES={"2": [[10, 17.333333333333332]], "3": [[10, 17.333333333333332]], "4": [[10, 17.333333333333332]], "5": [[10, 17.333333333333332]]}</script>
+<script src="../_commun/v2.js"></script>
+<script>var c=$$('.jeu .cd');$('.tirer').addEventListener('click',function(){c.push(c.shift());c.forEach(function(e,i){e.style.setProperty('--n',i)})});</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

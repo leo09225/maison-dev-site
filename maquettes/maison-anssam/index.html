@@ -2,204 +2,73 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash);
+if(/[?&]anim=1/.test(location.search)||!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Maison Anssam · Confection sur mesure et retouches à Tours</title>
-<meta name="description" content="Maison Anssam, 10 rue Michelet à Tours : confection sur mesure et retouches, du costume classique à la robe de mariée.">
+<title>Maison Anssam · Couture et retouches à Tours</title>
+<meta name="description" content="Couturière à Tours : retouches express, robes et costumes sur mesure. 10 rue Michelet, 5 sur 5 sur Google.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#161412">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23161412'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' fill='%23C9A46A' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="../_commun/maquette.css">
+<meta name="theme-color" content="#D3101F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Crect width='9' height='9' rx='2' fill='%23D3101F'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../_commun/v2.css">
 <style>
-:root{--bg:#F6F1EA;--paper:#FCF9F4;--ink:#161412;--soft:#5F5850;--line:rgba(22,20,18,.12);--accent:#C9A46A;--accent-ink:#161412;--accent-text:#8A6630;--dark:#161412;--dark-ink:#F6F1EA;--f-display:"Instrument Serif",Georgia,serif;--f-body:Inter}
-.brand{font:400 15px/1 Inter;letter-spacing:.32em;text-transform:uppercase;font-weight:500}
-.brand b{font:400 30px/1 var(--f-display);letter-spacing:0;text-transform:none;margin-right:4px}
-.hero{padding:0 0 0;background:var(--dark);color:var(--dark-ink);overflow:hidden;margin-top:-70px;padding-top:110px}
-.nav:not(.solid){color:var(--dark-ink)}
-.nav:not(.solid) .links{color:rgba(246,241,234,.75)}
-.hero .wrap{display:grid;gap:40px;align-items:end}
-.hero .kick{color:var(--accent)}
-.hero h1{font-size:clamp(52px,11vw,124px)}
-.hero h1 em{color:var(--accent)}
-.hero .lead{color:rgba(246,241,234,.78)}
-.hero .btn.ghost{color:var(--dark-ink);border-color:rgba(246,241,234,.3)}
-.hero .pill{background:rgba(246,241,234,.08);border-color:rgba(246,241,234,.2);color:var(--dark-ink)}
-.mannequin{position:relative;max-width:420px;margin:0 auto;width:100%;aspect-ratio:3/4}
-.mannequin svg{position:absolute;inset:0;width:100%;height:100%}
-.mannequin .line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.6s .3s cubic-bezier(.5,.1,.3,1) forwards}
-.mannequin .tape{stroke-dasharray:6 6;animation:tape 1.4s linear infinite}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes tape{to{stroke-dashoffset:-24}}
-.stars{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:14px;color:rgba(246,241,234,.75)}
-.stars b{color:var(--accent);letter-spacing:3px;font-size:16px}
-.list2{columns:2;column-gap:20px;list-style:none;margin-top:4px}
-.list2 li{break-inside:avoid;padding:9px 0;border-top:1px dashed var(--line);font-size:15px}
-.cat{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px}
-.cat h3{font:400 30px/1.1 var(--f-display);margin-bottom:10px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.cat h3 small{font:400 13px Inter;color:var(--soft)}
-.quote{font:400 clamp(30px,5vw,52px)/1.1 var(--f-display);max-width:900px}
-.quote em{color:var(--accent-text)}
-@media (min-width:980px){.hero .wrap{grid-template-columns:1.15fr .85fr}}
+@font-face{font-family:Gloock;font-weight:400;src:url(/fonts/gloock.woff2) format("woff2");font-display:swap}@font-face{font-family:Instrument Sans;font-weight:400;src:url(/fonts/instrument-sans-400.woff2) format("woff2");font-display:swap}@font-face{font-family:Instrument Sans;font-weight:700;src:url(/fonts/instrument-sans-700.woff2) format("woff2");font-display:swap}@font-face{font-family:Courier Prime;font-weight:700;src:url(/fonts/courier-prime-700.woff2) format("woff2");font-display:swap}
+.res{display:grid;grid-template-columns:1.2fr 1fr;gap:6vw}.res h2{grid-column:1/-1}.res .btn{width:100%}.venir{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.venir h2{margin-bottom:20px}.venir p{margin:14px 0}
+:root{--fond:#F6CFCB;--encre:#3A0A12;--acc:#D3101F;--fil:#0E6B47;--tit:Gloock;--txt:Instrument Sans}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;min-height:calc(100svh - 95px);position:relative;overflow:clip}
+.hero>.ph{height:100%}.hero>.ph img{position:absolute;inset:0}
+.tx{padding:30px 0 34px var(--pad);display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+h1{font-size:clamp(62px,10.6vw,176px);line-height:.86;color:var(--acc);margin-right:-1.6em}
+h1 span{display:block}
+h1 span+span{margin-left:.35em}
+.tx>p{font-size:21px;max-width:25em;margin:26px 0 24px}
+.ticket{position:absolute;right:4vw;bottom:5vh;z-index:3;width:min(300px,76vw);background:#FFF7DE;color:#2A1A14;padding:34px 22px 20px;font:700 17px/1.45 Courier Prime,monospace;transform:rotate(-5deg);box-shadow:0 12px 24px rgba(58,10,18,.35)}
+.ticket:before{content:"";position:absolute;left:50%;top:9px;width:16px;height:16px;border-radius:50%;background:var(--acc);margin-left:-8px;box-shadow:inset 0 2px 3px rgba(0,0,0,.4)}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:10px 0;border-block:2px dashed #2A1A14;padding:10px 0}
+.ticket dd{margin:0;text-align:right}
+.ba{position:relative;aspect-ratio:3/4;overflow:hidden;--x:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .av{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba:after{content:"";position:absolute;top:0;bottom:0;left:var(--x);width:5px;margin-left:-2px;background:var(--acc)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3;margin:0}
+.ba b{position:absolute;bottom:14px;z-index:2;background:var(--acc);color:#fff;padding:6px 12px}
+.ba b:nth-of-type(1){left:14px}.ba b:nth-of-type(2){right:14px}
+.ba:focus-within{outline:4px solid var(--fil)}
+.chaise{background:var(--fil);color:#fff;display:grid;grid-template-columns:1fr minmax(0,460px);gap:6vw;align-items:center}
+.chaise h2{margin-bottom:22px}.chaise p{font-size:21px;max-width:28em}
+.quoi h2{color:var(--acc);margin-bottom:30px}
+.quoi ul{columns:2;column-gap:5vw}
+.quoi li{font:400 clamp(27px,3.7vw,56px)/1.12 var(--tit);padding:10px 0;break-inside:avoid}
+.lieu{display:grid;grid-template-columns:1fr 1.5fr 1fr}
+.lieu .ph{aspect-ratio:auto;height:min(72vh,640px)}
+.avis{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4vw}
+.avis p{font-size:21px;line-height:1.42}.avis p+p{font-size:16px;font-weight:700;margin-top:12px;color:var(--acc)}
+.res{background:var(--acc);color:#fff;--encre:#fff}.res .btn{background:#FFF7DE;color:#3A0A12}.res .rad input:checked+span{background:#FFF7DE;color:#3A0A12;border-color:#FFF7DE}
+.res .ticket{position:relative;right:auto;bottom:auto;transform:rotate(-2deg);margin:0 auto 26px;width:min(320px,100%)}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.tx{padding:24px 18px 20px}h1{font-size:18.5vw;margin-right:0}h1 span+span{margin-left:0}.tx>p{font-size:18px;margin:16px 0 18px}.hero>.ph{aspect-ratio:4/5}.hero>.ticket{bottom:20px;right:18px;width:250px;font-size:15px}
+.chaise,.res,.venir,.avis{grid-template-columns:1fr;gap:28px}.quoi ul{columns:1}.lieu{grid-template-columns:1fr 1fr}.lieu .ph{height:auto;aspect-ratio:3/4}.lieu .ph:first-child{grid-column:1/-1;aspect-ratio:16/9}}
 </style>
 </head>
 <body>
-
-<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour Maison Anssam par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
-
-<nav class="nav"><div class="wrap">
-  <a href="#" class="brand"><b>Maison</b>Anssam</a>
-  <div class="links"><a href="#sur-mesure">Sur mesure</a><a href="#retouches">Retouches</a><a href="#avis">Avis</a><a href="#atelier">L’atelier</a></div>
-  <a class="btn sm acc" href="tel:+33766029695"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-</div></nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div style="padding-bottom:64px">
-      <span class="pill rv" data-status><i></i><span>Du lundi au samedi</span></span>
-      <p class="kick rv" style="margin-top:24px">Confection sur mesure · Tours</p>
-      <h1 class="hl">Le sur-mesure, <em>pièce par pièce</em></h1>
-      <p class="lead rv">La Maison Anssam propose une expertise complète en confection sur mesure et retouches pour tous types de vêtements, du costume classique à la robe de mariée, en passant par les tenues professionnelles et vêtements de luxe.</p>
-      <div class="ctas rv">
-        <a class="btn acc" href="tel:+33766029695"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>07 66 02 96 95</a>
-        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=10+rue+Michelet+37000+Tours" target="_blank" rel="noopener">10 rue Michelet</a>
-      </div>
-      <p class="stars rv"><b>★★★★★</b>5/5 · avis Pages Jaunes</p>
-    </div>
-    <div class="mannequin rv" aria-hidden="true">
-      <svg viewBox="0 0 300 400" fill="none">
-        <path class="line" d="M150 30c-14 0-24 8-24 20s10 18 24 18 24-6 24-18-10-20-24-20zM126 66c-30 8-52 22-58 44l-8 70c18 14 30 22 30 40 0 30-22 60-22 110h164c0-50-22-80-22-110 0-18 12-26 30-40l-8-70c-6-22-28-36-58-44" stroke="#C9A46A" stroke-width="2.2"/>
-        <path class="line" d="M150 68v312M104 220c30 14 62 14 92 0" stroke="#C9A46A" stroke-width="1.4" opacity=".6"/>
-        <path class="tape" d="M70 150c50 26 110 26 160 0" stroke="#F6F1EA" stroke-width="3"/>
-        <path d="M138 384h24l6 12h-36z" fill="#C9A46A"/>
-        <circle cx="236" cy="96" r="3" fill="#C9A46A"/><path d="M236 99 214 140" stroke="#F6F1EA" stroke-width="1.6"/>
-      </svg>
-    </div>
-  </div>
-</header>
-
-<section id="sur-mesure">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Confection sur mesure</p><h2 class="h2">Notre atelier crée et adapte <em>chaque pièce avec soin</em></h2></div><p>Les prix et les délais pourront s’afficher à côté de chaque pièce, pour que vos clientes et vos clients sachent à quoi s’attendre.</p></div>
-    <div class="grid c3">
-      <article class="cat rv"><h3>Mariage et soirée <small><span class="todo">dès … €</span></small></h3><ul class="list2"><li>Robe de mariée</li><li>Robe de soirée</li><li>Robe de cocktail</li><li>Robe sur mesure</li><li>Caftan</li><li>Voile</li></ul></article>
-      <article class="cat rv"><h3>Costumes <small><span class="todo">dès … €</span></small></h3><ul class="list2"><li>Costume</li><li>Demi-mesure</li><li>Cérémonie</li><li>Mariage</li><li>Queue-de-pie</li><li>Smoking</li><li>Costume femme</li><li>Smoking femme</li></ul></article>
-      <article class="cat rv"><h3>Pièces sur mesure <small><span class="todo">dès … €</span></small></h3><ul class="list2"><li>Pantalon</li><li>Chemise</li><li>Manteau</li><li>Tenues pro</li><li>Vêtements de luxe</li><li>Grandes tailles</li></ul></article>
-    </div>
-  </div>
-</section>
-
-<section id="retouches" style="padding-top:0">
-  <div class="wrap split">
-    <div class="rv">
-      <p class="kick">Retouches et réparations</p>
-      <h2 class="h2">Retouches express, <em>transformation, réparation</em></h2>
-      <p style="color:var(--soft);margin-top:16px">Nous intervenons également sur les retouches express, la transformation et la réparation de vêtements, ainsi que sur des accessoires et rideaux.</p>
-    </div>
-    <div class="card rv">
-      <ul>
-        <li>Retouches <span class="p"><span class="todo">prix</span></span></li>
-        <li>Retouches express <span class="p"><span class="todo">prix</span></span></li>
-        <li>Transformation de vêtement <span class="p"><span class="todo">prix</span></span></li>
-        <li>Doublure de vêtement <span class="p"><span class="todo">prix</span></span></li>
-        <li>Vêtements en cuir <span class="p"><span class="todo">prix</span></span></li>
-        <li>Réparation <span class="p"><span class="todo">prix</span></span></li>
-        <li>Accessoires et rideaux <span class="p"><span class="todo">sur devis</span></span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="avis" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Avis clients</p><h2 class="h2">5 sur 5 <em>sur Pages Jaunes</em></h2></div></div>
-    <div class="grid c2">
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Je recommande vraiment cette personne très sympathique […] Très bon travail, rapide et efficace pour un prix très raisonnable […] Allez y les yeux fermés</q><small>Avis Pages Jaunes · 20 août 2026 · changement de fermeture sur un blouson de moto en cuir</small></figure>
-      <figure class="rev rv"><div class="st">★★★★★</div><q>Travail de qualité, personne expérimentée et de confiance, merci pour vos conseils.</q><small>Avis Pages Jaunes · 28 juillet 2026</small></figure>
-    </div>
-  </div>
-</section>
-
-<section id="atelier" style="padding-top:0">
-  <div class="wrap">
-    <div class="gal rv">
-      <div class="ph wide"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Vos photos ici</b><small>une robe de mariée, un costume</small></div></div>
-      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>L’atelier</b><small>10 rue Michelet</small></div></div>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="opt rv">
-      <span class="rib">Option</span>
-      <div class="in2">
-        <div>
-          <p class="kick" style="color:var(--accent)">Rendez-vous en ligne</p>
-          <h2 class="h2">Un essayage, <em style="color:var(--accent)">réservé en trois touches</em></h2>
-          <p>Pour une robe de mariée ou un costume, vos clients demandent un créneau de prise de mesures depuis leur téléphone. Vous recevez la demande et vous confirmez.</p>
-          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire. La page simple n’en a pas besoin.</p>
-        </div>
-        <form data-demo>
-          <label>Pour quoi ?<div class="chips"><button class="on">Robe de mariée</button><button>Costume</button><button>Retouche</button><button>Autre</button></div></label>
-          <label>Quel moment ?<div class="chips"><button>Matin</button><button class="on">Après-midi</button><button>Samedi</button></div></label>
-          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
-          <button class="btn acc" type="submit">Demander un rendez-vous</button>
-          <p class="ok">Demande envoyée (démonstration). Maison Anssam vous rappelle pour fixer l’heure.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="infos" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Horaires et accès</p><h2 class="h2">Venir <em>à l’atelier</em></h2></div></div>
-    <div class="grid c3">
-      <div class="box rv">
-        <h3>Horaires</h3>
-        <table class="hours">
-          <tr data-day="1"><td>Lundi</td><td>14h-19h</td></tr>
-          <tr data-day="2"><td>Mardi</td><td>9h30-19h</td></tr>
-          <tr data-day="3"><td>Mercredi</td><td>9h30-19h</td></tr>
-          <tr data-day="4"><td>Jeudi</td><td>9h30-19h</td></tr>
-          <tr data-day="5"><td>Vendredi</td><td>9h30-19h</td></tr>
-          <tr data-day="6"><td>Samedi</td><td>9h30-19h</td></tr>
-          <tr data-day="0"><td>Dimanche</td><td>Fermé</td></tr>
-        </table>
-      </div>
-      <div class="box rv">
-        <h3>Adresse</h3>
-        <p>10 rue Michelet<br>37000 Tours</p>
-        <p style="margin-top:16px"><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=10+rue+Michelet+37000+Tours" target="_blank" rel="noopener">Itinéraire</a></p>
-        <h3 style="margin-top:26px">Téléphone</h3>
-        <p><a href="tel:+33766029695" style="font-size:20px">07 66 02 96 95</a></p>
-        <h3 style="margin-top:26px">Paiement</h3>
-        <p class="muted">Carte bancaire (Visa, Mastercard), chèque, espèces.</p>
-      </div>
-      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=10+rue+Michelet,+37000+Tours&z=16&output=embed"></iframe></div>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0;padding-bottom:90px">
-  <div class="wrap rv" style="text-align:center">
-    <p class="quote" style="margin:0 auto">Une adresse incontournable pour un service soigné <em>et un rendu élégant.</em></p>
-    <div class="ctas" style="justify-content:center"><a class="btn" href="tel:+33766029695">Appeler l’atelier</a></div>
-  </div>
-</section>
-
-<footer><div class="wrap">
-  <span>© <span data-year>2026</span> Maison Anssam · Confection sur mesure et retouches · Tours</span>
-  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
-</div></footer>
-
-<div class="callbar">
-  <a href="tel:+33766029695"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-  <a href="https://www.google.com/maps/dir/?api=1&destination=10+rue+Michelet+37000+Tours" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Itinéraire</a>
-</div>
-
-<script>var J=[["09:30","19:00"]];window.HORAIRES={1:[["14:00","19:00"]],2:J,3:J,4:J,5:J,6:J};</script>
-<script src="../_commun/maquette.js"></script>
+<div class="md"><span>Maquette gratuite préparée pour Maison Anssam</span><a href="https://maison-dev.com/">Maison Dev</a></div>
+<nav class="nav"><a class="nom" href="#top">Maison Anssam</a><a class="l" href="#avant-apres">Avant, après</a><a class="l" href="#quoi">Couture</a><a class="l" href="#ticket">Mon ticket</a><a class="l" href="#venir">Venir</a><a class="tel" href="tel:+33766029695">07 66 02 96 95</a></nav>
+<main id="top">
+<section class="hero"><div class="tx"><h1><span>Couture</span><span>retouches</span></h1><p>Chez Anssam, au 10 rue Michelet à Tours, une robe déposée le midi peut repartir le soir même. Et si elle n’existe pas encore, on la coud.</p><a class="btn" style="align-self:start" href="#ticket">Remplir mon ticket</a></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi77WyL24EW4iFqtd4-cwfEGZY1lwU_aFqOpqi6-vQHRN7alPwd0R7HVG4ewdaMfl_DOWrum7sis6ysztag1HYMPiGqATn-fLpfDhJhWkzx91Y2a6XrwD5T5hnkrP3wj5aUyC70Wm8yG8_t=w1600" data-cap="Une robe rouge à manches volantées, à l’atelier" aria-label="Agrandir : Une robe rouge à manches volantées, à l’atelier"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi77WyL24EW4iFqtd4-cwfEGZY1lwU_aFqOpqi6-vQHRN7alPwd0R7HVG4ewdaMfl_DOWrum7sis6ysztag1HYMPiGqATn-fLpfDhJhWkzx91Y2a6XrwD5T5hnkrP3wj5aUyC70Wm8yG8_t=w1400" width="3060" height="4080" alt="Une robe rouge à manches volantées, à l’atelier" referrerpolicy="no-referrer" style="object-position:50% 20%"></button>
+<div class="ticket" aria-hidden="true">MAISON ANSSAM, TOURS<dl><dt>Pièce</dt><dd>robe à retoucher</dd><dt>Déposée</dt><dd>à midi</dd><dt>Prête</dt><dd>à 17h</dd></dl>« La retouche est impeccable et la dame est très gentille. » Laurie</div></section>
+<section class="s chaise" id="avant-apres"><div><h2>Même votre fauteuil de bureau a droit à une nouvelle robe</h2><p>Faites glisser : le fauteuil d’Anna, avant puis avec sa housse sur mesure. « Le travail est d’une grande qualité. »</p></div><div class="ba"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wgf-llsFem5eBWq0QX4bK1_8nnr_C5r-azfleEknM7y6SRMS-6DWoRaLkNNY8EmQpvdfkjke7Vd7BxL7sFbWedCPMPTbngUUCGgOVTP0itahPy6raYZldTjxDwhFxutSauOtxhz5QsM0iDH=w900" width="480" height="640" alt="Le fauteuil avec sa housse neuve" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 60%"><span class="av" style="position:absolute;inset:0"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WgWgK1njXhlEu2CjEU4YGRXDN7EZ4ekVH3LeDwtt6npFgFH3MFYzodJEheATlRaIT7jiKWtRofcGX57NyT8jvUN96LaFHzcraVX2S8HAF5PdhYNI8L9CZwaBzz_auScRlqV1oU7L53SpygS=w900" width="480" height="640" alt="Le fauteuil usé, avant" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 60%"></span><b>Avant</b><b>Après</b><input type="range" min="0" max="100" value="52" aria-label="Comparer avant et après"></div></section>
+<section class="s quoi" id="quoi"><h2>Ce que l’atelier prend en main</h2><ul><li>Retouches express</li><li>Robes de mariée</li><li>Robes de soirée, caftans</li><li>Costumes et smokings</li><li>Manteaux, chemises, pantalons</li><li>Tenues professionnelles</li><li>Cuir et doublures</li><li>Grandes tailles</li><li>Rideaux et housses</li></ul></section>
+<section class="lieu" id="atelier"><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8Wihzm25ZU8kZXublEAzxMW6Iwv9vs_anQxlVclmX2Du8ZBTwE3YzripY1bH3JUY6Lj8i0xJa8SmBkdvv5W5gSoCQR0MiuIoosp8Z5nVjf2GcLA4-KmXraMLE6_T9yrf6ooJqRUwsvurUgvi=w1600" data-cap="À la machine, à l’atelier" aria-label="Agrandir : À la machine, à l’atelier"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wihzm25ZU8kZXublEAzxMW6Iwv9vs_anQxlVclmX2Du8ZBTwE3YzripY1bH3JUY6Lj8i0xJa8SmBkdvv5W5gSoCQR0MiuIoosp8Z5nVjf2GcLA4-KmXraMLE6_T9yrf6ooJqRUwsvurUgvi=w900" width="1070" height="1600" alt="À la machine, à l’atelier" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 70%"></button><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjSBhUTdT5-ToNFHBGBDhMeRhRSeor-jNYRNidIC1jrEpnEP0P9noyEtdbac4Fv6d1PutKTWFkObt0cuHAL6kxq8bm5sCIVCXSCbrDMm53zk9k_Zq2qI5CqMq1R-mUWhC1PSX6r_9DR_K2M=w1600" data-cap="L’atelier et ses créations, rue Michelet" aria-label="Agrandir : L’atelier et ses créations, rue Michelet"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjSBhUTdT5-ToNFHBGBDhMeRhRSeor-jNYRNidIC1jrEpnEP0P9noyEtdbac4Fv6d1PutKTWFkObt0cuHAL6kxq8bm5sCIVCXSCbrDMm53zk9k_Zq2qI5CqMq1R-mUWhC1PSX6r_9DR_K2M=w1200" width="2000" height="1126" alt="L’atelier et ses créations, rue Michelet" referrerpolicy="no-referrer" loading="lazy"></button><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WjuhCG8Vzz6e8OkimHb8gZu-TbKA4_8CJU0vgS4eN5vuPElZacjMmLCA577s5z4zXbgECLueKjmeVHxdfn2ojLzmVBMXAJXUfM6L0CcmhQHyukrufv7sDFIlyvbW9_WOqmcp_GYWYs8K3hM=w1600" data-cap="Veste à fleurs et jupe, sur mannequin" aria-label="Agrandir : Veste à fleurs et jupe, sur mannequin"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjuhCG8Vzz6e8OkimHb8gZu-TbKA4_8CJU0vgS4eN5vuPElZacjMmLCA577s5z4zXbgECLueKjmeVHxdfn2ojLzmVBMXAJXUfM6L0CcmhQHyukrufv7sDFIlyvbW9_WOqmcp_GYWYs8K3hM=w900" width="1070" height="1600" alt="Veste à fleurs et jupe, sur mannequin" referrerpolicy="no-referrer" loading="lazy" style="object-position:50% 60%"></button></section>
+<section class="s avis"><div><p>Une couturière formidable elle à retouché la robe de ma fille et le costards de mon marie également ma robe de mariée.</p><p>Samantha, septembre 2026</p></div><div><p>Je lui ai apporté des robes à raccourcir et le soir elles sont prêtes 🙂👍 […] Merci pour les petits chocolats 😉</p><p>Carole, septembre 2026</p></div><div><p>Je suis très satisfait de mon manteau les retouches ont étés bien reprises cette personne est très à l’écoute</p><p>Frédéric, novembre 2026. Note : 5 sur 5 sur Google.</p></div></section>
+<section class="s res" id="ticket"><h2>Votre ticket</h2><form style="display:contents" data-num="+33766029695" data-tpl="Bonjour, j’ai {piece} à {job}, pour {quand}.[ Je m’appelle {nom}.] Je peux passer ?"><div><fieldset class="rad"><legend>La pièce</legend><label><input type="radio" name="piece" value="une robe" checked><span>Robe</span></label><label><input type="radio" name="piece" value="un pantalon"><span>Pantalon</span></label><label><input type="radio" name="piece" value="un costume"><span>Costume</span></label><label><input type="radio" name="piece" value="un manteau"><span>Manteau</span></label><label><input type="radio" name="piece" value="une robe de mariée"><span>Robe de mariée</span></label><label><input type="radio" name="piece" value="des rideaux"><span>Rideaux</span></label></fieldset><fieldset class="rad"><legend>À faire</legend><label><input type="radio" name="job" value="raccourcir" checked><span>Raccourcir</span></label><label><input type="radio" name="job" value="reprendre"><span>Reprendre</span></label><label><input type="radio" name="job" value="réparer"><span>Réparer</span></label><label><input type="radio" name="job" value="créer sur mesure"><span>Créer</span></label></fieldset><fieldset class="rad"><legend>Pour</legend><label><input type="radio" name="quand" value="aujourd’hui si possible" checked><span>Aujourd’hui</span></label><label><input type="radio" name="quand" value="cette semaine"><span>Cette semaine</span></label><label><input type="radio" name="quand" value="quand vous pourrez"><span>Pas pressé</span></label></fieldset><label class="ch">Votre prénom<input name="nom" autocomplete="given-name"></label></div><div><div class="ticket">MAISON ANSSAM, TOURS<dl><dt>Pièce</dt><dd data-t="piece"></dd><dt>À faire</dt><dd data-t="job"></dd><dt>Pour</dt><dd data-t="quand"></dd></dl>07 66 02 96 95</div><p class="bulle"></p><a class="btn" href="#">Envoyer le ticket par SMS</a></div></form></section>
+<section class="s venir" id="venir"><div><h2>Rue Michelet</h2><p>10 rue Michelet, 37000 Tours<br><a href="https://www.google.com/maps/dir/?api=1&destination=Maison%20Anssam%2C%2010%20Rue%20Michelet%2C%2037000%20Tours">Itinéraire</a></p><p class="st"></p><table class="hor"><tr data-j="1"><td>Lundi</td><td>14h–19h</td></tr><tr data-j="2"><td>Mardi</td><td>9h30–19h</td></tr><tr data-j="3"><td>Mercredi</td><td>9h30–19h</td></tr><tr data-j="4"><td>Jeudi</td><td>9h30–19h</td></tr><tr data-j="5"><td>Vendredi</td><td>9h30–19h</td></tr><tr data-j="6"><td>Samedi</td><td>9h30–19h</td></tr><tr data-j="0"><td>Dimanche</td><td>Fermé</td></tr></table></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WgfhsMAmfRp6KqIwbcsSv2Q7K2kE6I6rHNn8hYpK73c7L93rN5iaK9gG2oFpx_8Kbl9X5X64JXOtuzSAbeB-Nnor7kWBuT4IJt2EIVW7swHp6HMRpT51MKP1k_fSq_fVX1JmPIn-w8u4tU=w1600" data-cap="La vitrine de Maison Anssam" aria-label="Agrandir : La vitrine de Maison Anssam"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WgfhsMAmfRp6KqIwbcsSv2Q7K2kE6I6rHNn8hYpK73c7L93rN5iaK9gG2oFpx_8Kbl9X5X64JXOtuzSAbeB-Nnor7kWBuT4IJt2EIVW7swHp6HMRpT51MKP1k_fSq_fVX1JmPIn-w8u4tU=w1000" width="1070" height="1600" alt="La vitrine de Maison Anssam" referrerpolicy="no-referrer" loading="lazy"></button></section>
+</main>
+<footer><span>Maison Anssam</span><span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a>, page non référencée</span></footer>
+<div class="appel"><a href="tel:+33766029695">Appeler</a><a href="sms:+33766029695">Écrire un SMS</a></div>
+<dialog aria-label="Photo"><img src="data:," alt=""><p><span></span><button type="button">Fermer</button></p></dialog>
+<script>window.HEURES={"1": [[14, 19]], "2": [[9.5, 19]], "3": [[9.5, 19]], "4": [[9.5, 19]], "5": [[9.5, 19]], "6": [[9.5, 19]]}</script>
+<script src="../_commun/v2.js"></script>
+<script>$('form').addEventListener('maj',function(e){$$('[data-t]').forEach(function(d){d.textContent=e.detail[d.dataset.t].replace(/^(une?|des) /,'')})});</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
