@@ -2,201 +2,64 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash)</script>
+<script>if(location.protocol==='http:'&&location.hostname==='maison-dev.com')location.replace('https://maison-dev.com'+location.pathname+location.search+location.hash);
+if(/[?&]anim=1/.test(location.search)||!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Un Oui en Soie · Robes de mariée neuves et retouches à Châteauroux</title>
-<meta name="description" content="Un Oui en Soie, 33 rue Jean-Jacques Rousseau à Châteauroux : robes de mariée neuves issues d'anciennes collections, essayages privés sur rendez-vous, retouches couture.">
+<title>Un Oui en Soie · Robes de mariée à Châteauroux</title>
+<meta name="description" content="Robes de mariée neuves dès 390 €, essayage privé de deux heures et retouches, à Châteauroux.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#2B2321">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23F7F1EB'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='32' fill='%23A86F5A' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="../_commun/maquette.css">
+<meta name="theme-color" content="#0C7A78">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Crect width='9' height='9' rx='2' fill='%230C7A78'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/rozha.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../_commun/v2.css">
 <style>
-:root{--bg:#F7F1EB;--paper:#FFFCF8;--ink:#2B2321;--soft:#6E625D;--line:rgba(43,35,33,.12);--accent:#D9B3A2;--accent-ink:#2B2321;--accent-text:#9A5F4A;--dark:#2B2321;--dark-ink:#F7F1EB;--f-display:"Instrument Serif",Georgia,serif;--f-body:Inter;--star:#C9937C}
-.brand{font:400 15px/1 Inter;letter-spacing:.3em;text-transform:uppercase;font-weight:500}
-.brand b{font:italic 400 28px/1 var(--f-display);letter-spacing:0;text-transform:none;margin:0 2px;color:var(--accent-text)}
-.hero{padding-top:28px}
-.hero .wrap{display:grid;gap:36px;align-items:center}
-.hero h1{font-size:clamp(54px,12vw,128px)}
-.hero h1 em{color:var(--accent-text)}
-.arch{position:relative;max-width:440px;width:100%;margin:0 auto}
-.arch figure{aspect-ratio:3/4;border-radius:999px 999px 26px 26px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(43,35,33,.55)}
-.arch .ph{aspect-ratio:3/4;border-radius:999px 999px 26px 26px}
-.robe .ph{aspect-ratio:3/4;min-height:0}
-.arch figure img{width:100%;height:100%;object-fit:cover}
-.arch .ring{position:absolute;inset:-14px -14px auto auto;width:120px;height:120px}
-.arch .ring text{font:600 9.5px Inter;letter-spacing:.32em;fill:var(--accent-text);text-transform:uppercase}
-.arch .ring{animation:spin 26s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.arch .tag{position:absolute;left:-10px;bottom:28px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:14px;box-shadow:0 20px 40px -24px rgba(43,35,33,.5)}
-.arch .tag b{display:block;font:400 26px/1 var(--f-display)}
-.thread{position:absolute;left:0;right:0;top:0;height:100%;pointer-events:none;opacity:.5}
-.thread path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3.2s .4s cubic-bezier(.5,.1,.3,1) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-.trio{display:grid;gap:14px}
-.trio article{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px}
-.trio .n{font:italic 400 44px/1 var(--f-display);color:var(--accent-text)}
-.trio h3{font:400 28px/1.1 var(--f-display);margin:10px 0 8px}
-.trio p{color:var(--soft);font-size:16px}
-.robes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.robe{display:block}
-.robe figure{aspect-ratio:3/4;border-radius:18px}
-.robe .meta{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:12px 4px 0}
-.robe .meta b{font:400 22px/1.15 var(--f-display)}
-.robe .meta span{font-weight:600;color:var(--accent-text);white-space:nowrap}
-.robe small{display:block;padding:2px 4px 0;color:var(--soft);font-size:13px}
-.list2{columns:2;column-gap:20px;list-style:none}
-.list2 li{break-inside:avoid;padding:9px 0;border-top:1px dashed var(--line);font-size:15px}
-.cat{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px}
-.cat h3{font:400 28px/1.1 var(--f-display);margin-bottom:10px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.cat h3 small{font:400 13px Inter;color:var(--soft)}
-.bonus{background:#EFE3DA;border-radius:30px;padding:34px 24px}
-.bonus .h2{font-size:clamp(34px,6vw,56px)}
-.bonus ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.bonus li{background:var(--paper);border-radius:99px;padding:8px 14px;font-size:14px}
-.quote{font:400 clamp(30px,5vw,54px)/1.1 var(--f-display);max-width:900px}
-.quote em{color:var(--accent-text)}
-@media (min-width:720px){.robes{grid-template-columns:repeat(3,1fr);gap:18px}.trio{grid-template-columns:repeat(3,1fr)}.bonus{padding:56px}}
-@media (min-width:980px){.hero .wrap{grid-template-columns:1.1fr .9fr}.hero{padding-top:50px}}
+@font-face{font-family:Rozha;font-weight:400;src:url(/fonts/rozha.woff2) format("woff2");font-display:swap}@font-face{font-family:Karla;font-weight:400;src:url(/fonts/karla-400.woff2) format("woff2");font-display:swap}@font-face{font-family:Karla;font-weight:700;src:url(/fonts/karla-700.woff2) format("woff2");font-display:swap}
+.res{display:grid;grid-template-columns:1.2fr 1fr;gap:6vw}.res h2{grid-column:1/-1}.res .btn{width:100%}.venir{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.venir h2{margin-bottom:20px}.venir p{margin:14px 0}
+:root{--fond:#0C7A78;--encre:#fff;--acc:#FFD21F;--acct:#06312F;--tit:Rozha;--txt:Karla;--trou:#0a6361}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:2vw;align-items:center;min-height:calc(100svh - 95px);padding:20px 0 0 var(--pad);overflow:clip;position:relative}
+.hero>div{align-self:center;padding-bottom:20px}
+h1{font-size:clamp(60px,9.6vw,158px);line-height:.88}
+.hero .t{font-size:21px;max-width:26em;margin:22px 0 24px}
+.hero>.ph{height:100%;align-self:stretch;border-radius:300px 0 0 0}
+.hero>.ph img{position:absolute;inset:0}
+.jeu{background:var(--acc);color:#06312F;--encre:#06312F;display:grid;grid-template-columns:1fr 1.1fr;gap:4vw;align-items:center;overflow:clip}
+.jeu p{font-size:21px;margin-top:16px;max-width:25em}
+.mot{font:400 clamp(44px,7vw,112px)/1 var(--tit)!important;min-height:1.1em;color:#0C7A78}
+.fleur{width:min(100%,560px);margin:auto;display:block;overflow:visible}
+.petale{cursor:pointer;transition:transform .9s cubic-bezier(.4,0,.8,.6),opacity .9s}
+.petale:hover ellipse{fill:#FFF3B8}
+.petale.off{opacity:0;pointer-events:none}
+.robes{background:#fff;color:#06312F;--encre:#06312F;--trou:#eee}
+.robes h2{color:#0C7A78;margin-bottom:12px}
+.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 22px;margin-top:36px}
+.gr .ph{aspect-ratio:3/4;border-radius:300px 300px 0 0}
+.gr p{display:flex;justify-content:space-between;gap:14px;margin-top:12px;font-size:19px;align-items:baseline}.gr b{font:400 32px/1 var(--tit);color:#0C7A78;white-space:nowrap}
+.ess{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}.ess h2{margin-bottom:18px}.ess p{font-size:21px;margin-bottom:14px}.ess .ph{aspect-ratio:4/3}
+.avis{background:#06312F;display:grid;grid-template-columns:1fr 1fr;gap:5vw}.avis blockquote{margin:0;font:400 clamp(25px,2.8vw,42px)/1.2 var(--tit)}.avis p{margin-top:14px}
+.res{background:var(--acc);color:#06312F;--encre:#06312F}.res .btn,.res .rad input:checked+span{background:#0C7A78;color:#fff;border-color:#0C7A78}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:24px 0 0 16px;min-height:0;gap:6px}h1{font-size:16.5vw}.hero .t{font-size:18px;margin:14px 0 18px;padding-right:16px}.hero>.ph{height:auto;aspect-ratio:4/5}.jeu,.ess,.avis,.res,.venir{grid-template-columns:1fr;gap:26px}.gr{grid-template-columns:1fr 1fr;gap:24px 12px}.gr p{flex-direction:column;gap:2px}}
 </style>
 </head>
 <body>
-
-<div class="md-bar"><div class="wrap"><span><b>Maquette gratuite</b> préparée pour Un Oui en Soie par Maison Dev</span><a href="https://maison-dev.com/">Maison Dev</a></div></div>
-
-<nav class="nav"><div class="wrap">
-  <a href="#" class="brand">Un Oui <b>en</b> Soie</a>
-  <div class="links"><a href="#robes">Les robes</a><a href="#essayage">Essayage</a><a href="#retouches">Retouches</a><a href="#infos">Venir</a></div>
-  <a class="btn sm acc" href="tel:+33698206548"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-</div></nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div>
-      <span class="pill rv"><i style="background:var(--accent-text)"></i><span>Essayages privés sur rendez-vous</span></span>
-      <p class="kick rv" style="margin-top:24px">Robes de mariée · Châteauroux</p>
-      <h1 class="hl">La robe qui <em>vous ressemble</em></h1>
-      <p class="lead rv">Une sélection de robes de mariée neuves issues d’anciennes collections, soigneusement choisies pour leur élégance, leur qualité et leur raffinement.</p>
-      <div class="ctas rv">
-        <a class="btn acc" href="#essayage">Prendre rendez-vous</a>
-        <a class="btn ghost" href="tel:+33698206548">06 98 20 65 48</a>
-      </div>
-    </div>
-    <div class="arch rv">
-      <figure class="ph-img"><img src="https://static.wixstatic.com/media/4a3cb7_93c83270f0e8402ba239fdcab1eee6dd~mv2.jpg/v1/fill/w_880,h_1173,al_c,q_85,enc_auto/4a3cb7_93c83270f0e8402ba239fdcab1eee6dd~mv2.jpg" alt="Robe bustier style Bridgerton, jupe en dentelle" fetchpriority="high"></figure>
-      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle cx="60" cy="60" r="58" fill="#FFFCF8" stroke="rgba(43,35,33,.12)"/><text><textPath href="#c">Robes neuves · Essayages privés · Retouches ·</textPath></text></svg>
-      <div class="tag"><b>dès 390 €</b>robes neuves, jamais portées</div>
-    </div>
-  </div>
-</header>
-
-<section id="essayage" style="padding-top:40px">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">L’essayage</p><h2 class="h2">Le plus beau reste à découvrir <em>en boutique</em></h2></div><p>Prenez rendez-vous ou appelez-nous : nous serons ravis de vous accompagner dans la recherche de LA robe qui vous ressemble.</p></div>
-    <div class="trio">
-      <article class="rv"><span class="n">i.</span><h3>Essayage personnalisé</h3><p>Un rendez-vous dédié d’environ 2 heures, pour vous accompagner en toute sérénité.</p></article>
-      <article class="rv"><span class="n">ii.</span><h3>Une collection plus riche en boutique</h3><p>De nombreuses robes ne sont pas présentées sur le site.</p></article>
-      <article class="rv"><span class="n">iii.</span><h3>Des conseils sur mesure</h3><p>Nous prenons le temps de trouver la robe qui révélera votre personnalité.</p></article>
-    </div>
-  </div>
-</section>
-
-<section id="robes" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Quelques robes de la collection</p><h2 class="h2">Neuves, <em>prêtes à dire oui</em></h2></div><p>Robes issues d’anciennes collections, jamais portées. Prix affichés, taille indiquée : vos futures mariées savent tout de suite si elles peuvent venir l’essayer.</p></div>
-    <div class="robes">
-      <a class="robe rv" href="https://www.unouiensoie.fr/product-page/uos-101"><figure class="ph-img"><img loading="lazy" src="https://static.wixstatic.com/media/4a3cb7_6817dc5e51d94ec491d91d1e9573e0ab~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_6817dc5e51d94ec491d91d1e9573e0ab~mv2.jpg" alt="UOS-101"></figure><div class="meta"><b>Bustier style Bridgerton</b><span>699 €</span></div><small>Jupe en dentelle · taille 44</small></a>
-      <a class="robe rv" href="https://www.unouiensoie.fr/product-page/uos-103"><figure class="ph-img"><img loading="lazy" src="https://static.wixstatic.com/media/4a3cb7_801d9b0d34e144008bc08a7aaf60c32f~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_801d9b0d34e144008bc08a7aaf60c32f~mv2.jpg" alt="UOS-103"></figure><div class="meta"><b>Bustier perlé</b><span>630 €</span></div><small>Perles, laçage dans le dos · taille 42</small></a>
-      <a class="robe rv" href="https://www.unouiensoie.fr/product-page/uos-102"><figure class="ph-img"><img loading="lazy" src="https://static.wixstatic.com/media/4a3cb7_e2492b8e0247414388840ef406dc6c0d~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_e2492b8e0247414388840ef406dc6c0d~mv2.jpg" alt="UOS-102"></figure><div class="meta"><b>Bustier princesse</b><span>599 €</span></div><small>Buste drapé, tulle pailleté · taille 44</small></a>
-      <a class="robe rv" href="https://www.unouiensoie.fr/product-page/uos-104"><figure class="ph-img"><img loading="lazy" src="https://static.wixstatic.com/media/4a3cb7_90c75c2cbb884aa886894c277b6dba80~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_90c75c2cbb884aa886894c277b6dba80~mv2.jpg" alt="UOS-104"></figure><div class="meta"><b>Tout en dentelle</b><span>650 €</span></div><small>Taille 44</small></a>
-      <a class="robe rv" href="https://www.unouiensoie.fr/product-page/uos-100"><figure class="ph-img"><img loading="lazy" src="https://static.wixstatic.com/media/4a3cb7_4b4c70d4f93a4b03a13baf6e2c180f46~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_4b4c70d4f93a4b03a13baf6e2c180f46~mv2.jpg" alt="UOS-100"></figure><div class="meta"><b>Robe blanche</b><span>499 €</span></div><small>Taille 44</small></a>
-      <a class="robe rv" href="https://www.unouiensoie.fr/product-page/uos-105"><figure class="ph-img"><img loading="lazy" src="https://static.wixstatic.com/media/4a3cb7_b9a5c500772b4e5493dbab287fc540e7~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_b9a5c500772b4e5493dbab287fc540e7~mv2.jpg" alt="UOS-105"></figure><div class="meta"><b>Robe courte</b><span>390 €</span></div><small>Taille 36</small></a>
-    </div>
-    <div class="ctas rv" style="justify-content:center;margin-top:36px"><a class="btn" href="https://www.unouiensoie.fr/boutique">Voir toute la collection</a></div>
-  </div>
-</section>
-
-<section id="retouches" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Retouches couture</p><h2 class="h2">Pour prolonger la vie <em>de vos vêtements</em></h2></div><p>Un Oui en Soie réalise vos retouches et ajustements couture avec soin, pour prolonger la vie de vos vêtements et robes de cérémonie.</p></div>
-    <div class="grid c3">
-      <article class="cat rv"><h3>Robes de mariée <small><span class="todo">dès … €</span></small></h3><ul class="list2"><li>Ajustement taille</li><li>Ourlets</li><li>Reprise bustier</li><li>Manches</li><li>Ajustement silhouette</li></ul></article>
-      <article class="cat rv"><h3>Vêtements du quotidien <small><span class="todo">dès … €</span></small></h3><ul class="list2"><li>Pantalons</li><li>Jupes</li><li>Robes</li><li>Vestes</li><li>Fermetures</li><li>Reprises diverses</li></ul></article>
-      <article class="cat rv"><h3>Transformation <small><span class="todo">sur devis</span></small></h3><ul class="list2"><li>Modernisation</li><li>Ajustements</li><li>Modifications légères</li></ul></article>
-    </div>
-    <div class="bonus rv" style="margin-top:14px">
-      <p class="kick">Bonus Réparation textile</p>
-      <h2 class="h2">Une réduction immédiate <em>sur vos réparations</em></h2>
-      <p style="color:var(--soft);margin-top:14px;max-width:640px">Un Oui en Soie est partenaire du Bonus Réparation textile. Réparer un vêtement permet de prolonger sa durée de vie, limiter le gaspillage textile et conserver des pièces auxquelles on tient.</p>
-      <ul><li>Remplacement fermeture</li><li>Reprise couture</li><li>Réparation doublure</li><li>Trou, déchirure</li></ul>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="opt rv">
-      <span class="rib">Option</span>
-      <div class="in2">
-        <div>
-          <p class="kick" style="color:var(--accent)">Demande d’essayage</p>
-          <h2 class="h2">Sa date de mariage, <em style="color:var(--accent)">sa taille, un créneau</em></h2>
-          <p>La future mariée indique la date du mariage, sa taille et le moment qui l’arrange, depuis son téléphone. Vous recevez tout d’un coup et vous préparez les robes avant qu’elle arrive.</p>
-          <p class="note">Exemple de fonction en plus, pour vous montrer ce qu’un site peut faire. La page simple n’en a pas besoin.</p>
-        </div>
-        <form data-demo>
-          <label>Date du mariage<input type="month" value="2027-06"></label>
-          <label>Taille approximative<div class="chips"><button>36</button><button>38</button><button class="on">40</button><button>42</button><button>44</button><button>46+</button></div></label>
-          <label>Quel moment ?<div class="chips"><button>Semaine</button><button class="on">Samedi</button></div></label>
-          <label>Votre téléphone<input type="tel" placeholder="06 00 00 00 00"></label>
-          <button class="btn acc" type="submit">Demander mon essayage</button>
-          <p class="ok">Demande envoyée (démonstration). Un Oui en Soie vous rappelle pour fixer l’heure.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="infos" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><p class="kick">Infos pratiques</p><h2 class="h2">Venir <em>à la boutique</em></h2></div></div>
-    <div class="grid c3">
-      <div class="box rv">
-        <h3>Horaires</h3>
-        <p class="muted">Essayages sur rendez-vous, environ 2 heures.</p>
-        <p style="margin-top:14px"><span class="todo">jours et heures d’ouverture</span></p>
-        <h3 style="margin-top:26px">Téléphone</h3>
-        <p><a href="tel:+33698206548" style="font-size:20px">06 98 20 65 48</a></p>
-      </div>
-      <div class="box rv">
-        <h3>Adresse</h3>
-        <p>33 rue Jean-Jacques Rousseau<br>36000 Châteauroux</p>
-        <p style="margin-top:16px"><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=33+rue+Jean-Jacques+Rousseau+36000+Ch%C3%A2teauroux" target="_blank" rel="noopener">Itinéraire</a></p>
-        <h3 style="margin-top:26px">Suivez-nous</h3>
-        <p class="muted"><a href="https://www.facebook.com/share/r/18xXEtVVB3/" target="_blank" rel="noopener" style="text-decoration:underline">Facebook</a> · <a href="https://www.instagram.com/p/DdB9xsOAtPR/" target="_blank" rel="noopener" style="text-decoration:underline">Instagram</a></p>
-      </div>
-      <div class="map rv"><iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=33+rue+Jean-Jacques+Rousseau,+36000+Ch%C3%A2teauroux&z=16&output=embed"></iframe></div>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0;padding-bottom:90px">
-  <div class="wrap rv" style="text-align:center">
-    <p class="quote" style="margin:0 auto">Votre robe vous attend <em>à Châteauroux.</em></p>
-    <div class="ctas" style="justify-content:center"><a class="btn acc" href="#essayage">Prendre rendez-vous</a><a class="btn ghost" href="tel:+33698206548">Appeler la boutique</a></div>
-  </div>
-</section>
-
-<footer><div class="wrap">
-  <span>© <span data-year>2026</span> Un Oui en Soie · Robes de mariée neuves, essayages privés, retouches · Châteauroux</span>
-  <span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a> · page non référencée</span>
-</div></footer>
-
-<div class="callbar">
-  <a href="tel:+33698206548"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-  <a href="https://www.google.com/maps/dir/?api=1&destination=33+rue+Jean-Jacques+Rousseau+36000+Ch%C3%A2teauroux" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Itinéraire</a>
-</div>
-
-<script src="../_commun/maquette.js"></script>
+<div class="md"><span>Maquette gratuite préparée pour Un Oui en Soie</span><a href="https://maison-dev.com/">Maison Dev</a></div>
+<nav class="nav"><a class="nom" href="#top">Un Oui en Soie</a><a class="l" href="#robes">Les robes</a><a class="l" href="#essayage">Essayage</a><a class="l" href="#venir">Venir</a><a class="tel" href="tel:+33698206548">06 98 20 65 48</a></nav>
+<main id="top">
+<section class="hero"><div><h1>Robes de mariée</h1><p class="t">Neuves, jamais portées, à partir de 390 €. Dans la boutique aux grandes marguerites de Fanny, à Châteauroux.</p><a class="btn" href="#essayage">Essayer une robe</a></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WiHO3Py9x0BLc8HNV20LRzPcrqtHWwBvQn3RoDoh2qYIqm6Ldz3nhHG9SNf5ns3z6mNTMbAR8b-yjjzYnDRg6EQTNxlwUwdXNTuQCkT45--cWrDW3YctHJi1gVbkintcVAxCurHMSChj3jD=w1600" data-cap="La boutique : robes, drapé jaune et marguerite géante" aria-label="Agrandir : La boutique : robes, drapé jaune et marguerite géante"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiHO3Py9x0BLc8HNV20LRzPcrqtHWwBvQn3RoDoh2qYIqm6Ldz3nhHG9SNf5ns3z6mNTMbAR8b-yjjzYnDRg6EQTNxlwUwdXNTuQCkT45--cWrDW3YctHJi1gVbkintcVAxCurHMSChj3jD=w1400" width="3024" height="4032" alt="La boutique : robes, drapé jaune et marguerite géante" referrerpolicy="no-referrer" style="object-position:50% 45%"></button></section>
+<section class="s jeu"><div><h2>Je l’aime…</h2><p class="mot" aria-live="polite">un peu</p><p>Effeuillez la marguerite. Elle tombe toujours sur la bonne réponse.</p></div><svg class="fleur" viewBox="0 0 500 500" role="img" aria-label="Une marguerite à effeuiller"><g class="petale" data-a="0" transform="rotate(0 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><g class="petale" data-a="40" transform="rotate(40 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><g class="petale" data-a="80" transform="rotate(80 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><g class="petale" data-a="120" transform="rotate(120 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><g class="petale" data-a="160" transform="rotate(160 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><g class="petale" data-a="200" transform="rotate(200 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><g class="petale" data-a="240" transform="rotate(240 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><g class="petale" data-a="280" transform="rotate(280 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><g class="petale" data-a="320" transform="rotate(320 250 250)"><ellipse cx="250" cy="112" rx="40" ry="106" fill="#fff" stroke="#0C7A78" stroke-width="3"/><path d="M250 30v110" stroke="#0C7A78" stroke-width="1.5" opacity=".35"/></g><circle cx="250" cy="250" r="62" fill="#F2A900" stroke="#0C7A78" stroke-width="3"/><g fill="#C77F00"><circle cx="268" cy="250" r="4"/><circle cx="259" cy="266" r="4"/><circle cx="241" cy="266" r="4"/><circle cx="232" cy="250" r="4"/><circle cx="241" cy="234" r="4"/><circle cx="259" cy="234" r="4"/><circle cx="286" cy="250" r="4"/><circle cx="280" cy="269" r="4"/><circle cx="265" cy="283" r="4"/><circle cx="245" cy="286" r="4"/><circle cx="226" cy="277" r="4"/><circle cx="215" cy="260" r="4"/><circle cx="215" cy="240" r="4"/><circle cx="226" cy="223" r="4"/><circle cx="245" cy="214" r="4"/><circle cx="265" cy="217" r="4"/><circle cx="280" cy="231" r="4"/><circle cx="302" cy="250" r="4"/><circle cx="298" cy="270" r="4"/><circle cx="287" cy="287" r="4"/><circle cx="270" cy="298" r="4"/><circle cx="250" cy="302" r="4"/><circle cx="230" cy="298" r="4"/><circle cx="213" cy="287" r="4"/><circle cx="202" cy="270" r="4"/><circle cx="198" cy="250" r="4"/><circle cx="202" cy="230" r="4"/><circle cx="213" cy="213" r="4"/><circle cx="230" cy="202" r="4"/><circle cx="250" cy="198" r="4"/><circle cx="270" cy="202" r="4"/><circle cx="287" cy="213" r="4"/><circle cx="298" cy="230" r="4"/></g></svg></section>
+<section class="s robes" id="robes"><h2>En ce moment sur les cintres</h2><p>D’autres robes attendent en boutique, sans être sur le site.</p><div class="gr"><div><button class="ph" type="button" data-full="https://static.wixstatic.com/media/4a3cb7_6817dc5e51d94ec491d91d1e9573e0ab~mv2.jpg/v1/fill/w_1200,h_1600,al_c,q_85,enc_auto/4a3cb7_6817dc5e51d94ec491d91d1e9573e0ab~mv2.jpg" data-cap="Bustier style Bridgerton, taille 44" aria-label="Agrandir : Bustier style Bridgerton, taille 44"><img src="https://static.wixstatic.com/media/4a3cb7_6817dc5e51d94ec491d91d1e9573e0ab~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_6817dc5e51d94ec491d91d1e9573e0ab~mv2.jpg" alt="Bustier style Bridgerton, taille 44" loading="lazy" referrerpolicy="no-referrer"></button><p><span>Bustier style Bridgerton, taille 44</span><b>699 €</b></p></div><div><button class="ph" type="button" data-full="https://static.wixstatic.com/media/4a3cb7_801d9b0d34e144008bc08a7aaf60c32f~mv2.jpg/v1/fill/w_1200,h_1600,al_c,q_85,enc_auto/4a3cb7_801d9b0d34e144008bc08a7aaf60c32f~mv2.jpg" data-cap="Bustier perlé, taille 42" aria-label="Agrandir : Bustier perlé, taille 42"><img src="https://static.wixstatic.com/media/4a3cb7_801d9b0d34e144008bc08a7aaf60c32f~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_801d9b0d34e144008bc08a7aaf60c32f~mv2.jpg" alt="Bustier perlé, taille 42" loading="lazy" referrerpolicy="no-referrer"></button><p><span>Bustier perlé, taille 42</span><b>630 €</b></p></div><div><button class="ph" type="button" data-full="https://static.wixstatic.com/media/4a3cb7_e2492b8e0247414388840ef406dc6c0d~mv2.jpg/v1/fill/w_1200,h_1600,al_c,q_85,enc_auto/4a3cb7_e2492b8e0247414388840ef406dc6c0d~mv2.jpg" data-cap="Bustier princesse, taille 44" aria-label="Agrandir : Bustier princesse, taille 44"><img src="https://static.wixstatic.com/media/4a3cb7_e2492b8e0247414388840ef406dc6c0d~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_e2492b8e0247414388840ef406dc6c0d~mv2.jpg" alt="Bustier princesse, taille 44" loading="lazy" referrerpolicy="no-referrer"></button><p><span>Bustier princesse, taille 44</span><b>599 €</b></p></div><div><button class="ph" type="button" data-full="https://static.wixstatic.com/media/4a3cb7_90c75c2cbb884aa886894c277b6dba80~mv2.jpg/v1/fill/w_1200,h_1600,al_c,q_85,enc_auto/4a3cb7_90c75c2cbb884aa886894c277b6dba80~mv2.jpg" data-cap="Tout en dentelle, taille 44" aria-label="Agrandir : Tout en dentelle, taille 44"><img src="https://static.wixstatic.com/media/4a3cb7_90c75c2cbb884aa886894c277b6dba80~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_90c75c2cbb884aa886894c277b6dba80~mv2.jpg" alt="Tout en dentelle, taille 44" loading="lazy" referrerpolicy="no-referrer"></button><p><span>Tout en dentelle, taille 44</span><b>650 €</b></p></div><div><button class="ph" type="button" data-full="https://static.wixstatic.com/media/4a3cb7_4b4c70d4f93a4b03a13baf6e2c180f46~mv2.jpg/v1/fill/w_1200,h_1600,al_c,q_85,enc_auto/4a3cb7_4b4c70d4f93a4b03a13baf6e2c180f46~mv2.jpg" data-cap="Robe blanche, taille 44" aria-label="Agrandir : Robe blanche, taille 44"><img src="https://static.wixstatic.com/media/4a3cb7_4b4c70d4f93a4b03a13baf6e2c180f46~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_4b4c70d4f93a4b03a13baf6e2c180f46~mv2.jpg" alt="Robe blanche, taille 44" loading="lazy" referrerpolicy="no-referrer"></button><p><span>Robe blanche, taille 44</span><b>499 €</b></p></div><div><button class="ph" type="button" data-full="https://static.wixstatic.com/media/4a3cb7_b9a5c500772b4e5493dbab287fc540e7~mv2.jpg/v1/fill/w_1200,h_1600,al_c,q_85,enc_auto/4a3cb7_b9a5c500772b4e5493dbab287fc540e7~mv2.jpg" data-cap="Robe courte, taille 36" aria-label="Agrandir : Robe courte, taille 36"><img src="https://static.wixstatic.com/media/4a3cb7_b9a5c500772b4e5493dbab287fc540e7~mv2.jpg/v1/fill/w_600,h_800,al_c,q_85,enc_auto/4a3cb7_b9a5c500772b4e5493dbab287fc540e7~mv2.jpg" alt="Robe courte, taille 36" loading="lazy" referrerpolicy="no-referrer"></button><p><span>Robe courte, taille 36</span><b>390 €</b></p></div></div><p style="margin-top:34px"><a href="https://www.unouiensoie.fr/">Voir la boutique en ligne</a></p></section>
+<section class="s ess"><div><h2>Deux heures, rien que pour vous</h2><p>L’essayage se fait sur rendez-vous, avec Fanny. On prend le temps, on essaie ce qu’on n’aurait pas imaginé.</p><p>Fanny retouche aussi les robes de mariée et les vêtements de tous les jours, avec le Bonus Réparation textile.</p></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WhR__p56v_deiTOiqtsKpDpZXp_kYRgepZcms7Qbzg2bprKwLiKjE34FSu0dHpOVPfPvz0Oyf26OOFIjBLFKawYnmTh5QmoY5UY5KdbOgW7mMslrseFgQvJICAWDU7M20MnQ_wvPHOwvFsD=w1600" data-cap="La vitrine de robes, rue Jean-Jacques Rousseau" aria-label="Agrandir : La vitrine de robes, rue Jean-Jacques Rousseau"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WhR__p56v_deiTOiqtsKpDpZXp_kYRgepZcms7Qbzg2bprKwLiKjE34FSu0dHpOVPfPvz0Oyf26OOFIjBLFKawYnmTh5QmoY5UY5KdbOgW7mMslrseFgQvJICAWDU7M20MnQ_wvPHOwvFsD=w1200" width="4032" height="3024" alt="La vitrine de robes, rue Jean-Jacques Rousseau" referrerpolicy="no-referrer" loading="lazy"></button></section>
+<section class="s avis"><div><blockquote>« Elle a su me guider et m’a fait finalement me tourner vers un style que je n’aurais pas imaginé. Cette robe fut un énorme coup de cœur. »</blockquote><p>Alexane, mars 2026</p></div><div><blockquote>« Je suis venue pour un essayage et ce fut deux heures de bonheur. »</blockquote><p>Chloë, août 2026. La boutique est notée 5 sur 5 sur Google.</p></div></section>
+<section class="s res" id="essayage"><h2>Demander un essayage</h2><form style="display:contents" data-num="+33698206548" data-tpl="Bonjour Fanny ! Je voudrais {quoi}, {quand}.[ Mariage : {date}.][ Taille {taille}.] Merci !"><div><fieldset class="rad"><legend>Je voudrais</legend><label><input type="radio" name="quoi" value="venir essayer des robes" checked><span>Essayer des robes</span></label><label><input type="radio" name="quoi" value="parler d’une robe sur mesure"><span>Une robe sur mesure</span></label><label><input type="radio" name="quoi" value="faire retoucher un vêtement"><span>Une retouche</span></label></fieldset><fieldset class="rad"><legend>Plutôt</legend><label><input type="radio" name="quand" value="un mardi soir" checked><span>Mardi soir</span></label><label><input type="radio" name="quand" value="un jeudi soir"><span>Jeudi soir</span></label><label><input type="radio" name="quand" value="un samedi matin"><span>Samedi matin</span></label></fieldset><label class="ch">Date du mariage<input name="date" placeholder="19 juin 2027"></label><label class="ch">Votre taille<input name="taille" placeholder="42"></label></div><div><p class="bulle"></p><a class="btn" href="#">Envoyer le SMS à Fanny</a></div></form></section>
+<section class="s venir" id="venir"><div><h2>La boutique</h2><p>33 rue Jean-Jacques Rousseau, 36000 Châteauroux<br><a href="https://www.google.com/maps/dir/?api=1&destination=Un%20Oui%20en%20Soie%2C%2033%20Rue%20Jean-Jacques%20Rousseau%2C%2036000%20Ch%C3%A2teauroux">Itinéraire</a></p><p class="st"></p><table class="hor"><tr data-j="1"><td>Lundi</td><td>Fermé</td></tr><tr data-j="2"><td>Mardi</td><td>17h30–19h</td></tr><tr data-j="3"><td>Mercredi</td><td>Fermé</td></tr><tr data-j="4"><td>Jeudi</td><td>17h30–19h</td></tr><tr data-j="5"><td>Vendredi</td><td>Fermé</td></tr><tr data-j="6"><td>Samedi</td><td>10h–12h30</td></tr><tr data-j="0"><td>Dimanche</td><td>Fermé</td></tr></table><p>Et sur rendez-vous.</p></div><button class="ph " type="button" data-full="https://lh3.googleusercontent.com/grass-cs/AL4_8WiB3E7WmVmJt-2XeuilhxyL6S7Oa1789eVTHfBoT1wqlDX4OmvGwYWYHqZF2APoMdCNhdp3sTJq40ze1bTvC7JjnRMpNl7v2z3kpmZzRUg413dGOt_hsPMU7N3s2q3_tY4ZUH3dAxnfla92=w1600" data-cap="La vitrine aux marguerites" aria-label="Agrandir : La vitrine aux marguerites"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiB3E7WmVmJt-2XeuilhxyL6S7Oa1789eVTHfBoT1wqlDX4OmvGwYWYHqZF2APoMdCNhdp3sTJq40ze1bTvC7JjnRMpNl7v2z3kpmZzRUg413dGOt_hsPMU7N3s2q3_tY4ZUH3dAxnfla92=w1200" width="4032" height="3024" alt="La vitrine aux marguerites" referrerpolicy="no-referrer" loading="lazy"></button></section>
+</main>
+<footer><span>Un Oui en Soie</span><span>Maquette préparée par <a href="https://maison-dev.com/">Maison Dev</a>, page non référencée</span></footer>
+<div class="appel"><a href="tel:+33698206548">Appeler</a><a href="sms:+33698206548">Écrire un SMS</a></div>
+<dialog aria-label="Photo"><img src="data:," alt=""><p><span></span><button type="button">Fermer</button></p></dialog>
+<script>window.HEURES={"2": [[17.5, 19]], "4": [[17.5, 19]], "6": [[10, 12.5]]}</script>
+<script src="../_commun/v2.js"></script>
+<script>var m=['un peu','beaucoup','passionnément','à la folie','un peu','beaucoup','passionnément','à la folie','OUI'],n=0,P=$$('.petale'),W=$('.mot');
+P.forEach(function(p){p.addEventListener('click',function(){if(p.classList.contains('off'))return;p.style.transformOrigin='250px 250px';p.style.transform='rotate('+p.dataset.a+'deg) translate('+(Math.random()*60-30)+'px,-60px) rotate('+(Math.random()*80-40)+'deg)';p.classList.add('off');W.textContent=m[n++];
+if(n===P.length){W.textContent='OUI !';setTimeout(function(){n=0;P.forEach(function(q){q.classList.remove('off');q.style.transform=''})},2600)}})});</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d37413d1bcee4d998ef6651043396a2b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
